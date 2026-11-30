@@ -1,0 +1,58 @@
+name: 内容纠错
+description: 报告内容错误——史实年代、工艺参数、医学信息、矿点坐标等
+labels: ["content"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢纠错。内容类问题的价值排序：**有出处的纠错 > 无出处的纠错 > 主观意见**。
+        提交前请先确认这条内容不属于「已知限制」（见 [开发文档](https://github.com/Rockypapa/transmigrators-guide/blob/main/docs/12-项目开发文档.md)）。
+
+  - type: dropdown
+    id: module
+    attributes:
+      label: 所属模块
+      options:
+        - 王朝知识库（政权 / 君主 / 大事）
+        - 疆域格局图（全球 / 中国详图）
+        - 科技目录（科技节点 / 长文）
+        - 设计图纸
+        - 疾病医学
+        - 求生指南
+        - 矿藏图鉴
+        - 其他
+    validations:
+      required: true
+
+  - type: input
+    id: entry
+    attributes:
+      label: 出错的条目
+      description: 尽量给出条目 id 或准确标题，方便定位
+      placeholder: 例如：technology/steam-engine 或「莒国世系」
+    validations:
+      required: true
+
+  - type: textarea
+    id: current
+    attributes:
+      label: 当前内容哪里不对
+      description: 引用原文，说明错在哪
+    validations:
+      required: true
+
+  - type: textarea
+    id: correct
+    attributes:
+      label: 正确内容与出处
+      description: 给出正确说法，并附资料来源（书名+页码 / 论文 / 权威网站链接）。无出处的修改可能被搁置。
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: 影响范围
+      description: 这个错误是否牵连其他条目？（例如同一批君主年代、同一门类的工艺参数）
+    validations:
+      required: false

@@ -22,7 +22,7 @@
 | 移动端构建（可选） | Android Studio / Xcode，配合 Capacitor |
 
 ```bash
-git clone https://github.com/USERNAME/transmigrators-guide.git
+git clone https://github.com/Rockypapa/transmigrators-guide.git
 cd transmigrators-guide/app
 npm install
 npm run dev          # http://localhost:5173

@@ -1,0 +1,64 @@
+name: 校验
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: 内容门禁 + 类型检查 + 打包
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出代码
+        uses: actions/checkout@v4
+
+      - name: 安装 Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+
+      - name: 安装依赖
+        working-directory: app
+        run: npm ci
+
+      - name: 代码规范
+        working-directory: app
+        run: npm run lint
+
+      - name: 内容门禁
+        working-directory: app
+        run: npm run content:build
+
+      - name: 检查 seed.json 是否与内容源同步
+        run: |
+          if [ -n "$(git status --porcelain app/src/data/seed.json)" ]; then
+            echo "::error::app/src/data/seed.json 与 content/ 不同步。请在本地运行 npm run content:build 并把生成的 seed.json 一起提交。"
+            git --no-pager diff --stat app/src/data/seed.json
+            exit 1
+          fi
+          echo "seed.json 已同步。"
+
+      - name: 生产构建
+        working-directory: app
+        run: npm run build
+
+      - name: 离线性检查（禁止运行时网络请求）
+        run: |
+          # 源码里出现 fetch/XMLHttpRequest/WebSocket 等远程调用基本就意味着破坏离线约束。
+          # 本地 sqlite、blob:、data: 等用法不在此列。
+          if grep -rnE "fetch\(\s*['\"\`]https?://|new WebSocket\(|XMLHttpRequest" app/src --include=*.ts --include=*.tsx; then
+            echo "::error::检测到疑似远程请求调用。本项目要求完全离线。"
+            exit 1
+          fi
+          echo "未发现远程请求。"

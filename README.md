@@ -11,6 +11,8 @@
 ![平台](https://img.shields.io/badge/platform-Android%20%7C%20iOS%20%7C%20Web-0078d4)
 ![React](https://img.shields.io/badge/React-19.3-61dafb)
 ![TypeScript](https://img.shields.io/badge/TypeScript-7.0-3178c6)
+![License](https://img.shields.io/badge/license-MIT-2ea44f)
+![PRs](https://img.shields.io/badge/PRs-welcome-brightgreen)
 
 [项目简介](#-项目简介) · [功能亮点](#-功能亮点) · [快速开始](#-快速开始) · [技术栈](#-技术栈) · [内容体系](#-内容体系) · [路线图](#-路线图) · [免责声明](#-安全边界与免责声明)
 
@@ -268,7 +270,7 @@ npx cap open ios         # Xcode 中构建 IPA
 
 | 你可以做什么 | 从哪开始 |
 |---|---|
-| 报告错误、提新模块想法 | [Issues](https://github.com/USERNAME/transmigrators-guide/issues) |
+| 报告错误、提新模块想法 | [Issues](https://github.com/Rockypapa/transmigrators-guide/issues) |
 | 补充科技 / 医学 / 矿藏条目 | 先读 [内容规范](docs/02-内容规范.md)，再看 `content/` 对应目录的既有条目格式 |
 | 校正历史年代、君主世系、数据出处 | 改 `content/` 源数据，必须附资料来源（见 [资料汇编](docs/04-全球历史资料汇编.md) 的引用体例） |
 | 改进界面、交互、性能 | 改 `app/src/`，提交前跑 `npm run lint` 与 `npm run build` |

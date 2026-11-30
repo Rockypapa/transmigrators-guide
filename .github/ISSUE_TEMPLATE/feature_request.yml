@@ -1,0 +1,61 @@
+name: 功能建议 / 新模块
+description: 提议新模块、新条目类型或交互改进
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        新模块不只是加页面，还要回答一个核心问题：**它在哪个年代可用？** 时间轴是本项目的组织骨架，脱离时代的提议很难落地。
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: 你想解决的问题
+      description: 描述穿越场景下的真实需求，而不是功能本身
+      placeholder: 例如：穿越到唐代想造肥皂，但现有目录没讲碱的来源和皂化温度
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 建议方案
+      description: 数据从哪来、放在哪个板块、大概多少条目
+    validations:
+      required: true
+
+  - type: dropdown
+    id: era
+    attributes:
+      label: 适用时代
+      multiple: true
+      options:
+        - 公元前 3000 年 – 前 1000 年
+        - 公元前 1000 年 – 公元 500 年
+        - 500 – 1500 年
+        - 1500 – 1800 年
+        - 1800 – 1900 年
+        - 1900 – 2000 年
+        - 跨时代通用
+    validations:
+      required: true
+
+  - type: textarea
+    id: sources
+    attributes:
+      label: 可用资料来源
+      description: 你手上有没有能支撑内容的资料？有出处的提议优先
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: 约束确认
+      options:
+        - label: 该功能可以完全离线实现，不需要任何网络请求
+          required: true
+        - label: 该功能不会显著增加常驻耗电
+          required: true
+        - label: 我理解内容需要按固定结构（如八节）编写
+          required: true
