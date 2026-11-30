@@ -194,7 +194,7 @@ npx cap open ios         # Xcode 中构建 IPA
 │  ├─ build-world-land.mjs     # Natural Earth → 海岸线
 │  └─ gen-history-doc.mjs      # 疆域数据 → 资料汇编
 ├─ docs/                       # 提纲、内容规范、交付说明、设计文档
-└─ .workbuddy/                 # 项目工作日志
+└─ .github/                    # Issue / PR 模板与 CI 校验
 ```
 
 ## ✍️ 内容体系

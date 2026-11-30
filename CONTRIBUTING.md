@@ -16,7 +16,7 @@
 
 | 项 | 要求 |
 |---|---|
-| Node.js | ≥ 22（Vite 8 的最低要求） |
+| Node.js | ≥ 20.19，推荐 22 LTS（Vite 8 要求） |
 | npm | ≥ 10 |
 | Git | 任意近期版本 |
 | 移动端构建（可选） | Android Studio / Xcode，配合 Capacitor |
