@@ -147,7 +147,7 @@ git tag v1.0.0
 git push origin v1.0.0
 ```
 
-产出：`TransmigratorGuide-<版本>.apk`（已签名）、`.aab`（已 JAR 签名，可直接传 Play）、`-unsigned.ipa`（iOS 未签名，见下）。版本号由 tag 推导，`versionCode` = 主 × 10000 + 次 × 100 + 修订。
+产出：`TransmigratorGuide-<版本>.apk`（配了证书则已签名，否则为未签名包）、`.aab`（同上，JAR 签名）。版本号由 tag 推导，`versionCode` = 主 × 10000 + 次 × 100 + 修订。
 
 Android 签名需在仓库 Secrets 中配置：
 
@@ -160,7 +160,7 @@ Android 签名需在仓库 Secrets 中配置：
 
 未配置时构建不会失败，只会降级产出未签名包并给出 warning。
 
-**iOS 说明**：没有 Apple 开发者证书时，CI 以 `CODE_SIGNING_ALLOWED=NO` 归档，产出的是**未签名 IPA** —— 只能用于归档、体积验证或后续重签名，无法直接装到真机。要产出可安装的 IPA / 上传 TestFlight，需要在 Secrets 里补开发者证书（`.p12`）与描述文件，并把 workflow 的导出步骤改为 `xcodebuild -exportArchive`。
+**iOS 说明**：CI **不再产出 iOS 包**。macOS runner 排队不可控，且 iOS 产物没有开发者证书时只是未签名归档，实际不可安装；CI 只负责 Android。iOS 请在本地 macOS 上按下方步骤用 Xcode 构建（需 Apple 开发者证书才能装真机或上传 TestFlight）。
 
 **本地打包**
 
