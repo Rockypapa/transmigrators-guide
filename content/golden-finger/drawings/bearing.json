@@ -1,0 +1,29 @@
+{
+  "id": "bearing",
+  "order": 39,
+  "title": "滑动轴承 · 剖视结构",
+  "scale": "单位 mm · 剖视示意",
+  "intro": "轴承把轴托住，让它在油膜或滚动体上转。木轴瓦浸油、青铜轴套、滚珠轴承是三档方案；间隙 0.1–0.3 mm，太小会咬，太大会敲。油孔与油槽决定油能不能进到承压面。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='368' x2='720' y2='368'/><rect class='td-p td-paper-fill' x='100' y='200' width='460' height='40'/><rect class='td-p td-soft' x='300' y='190' width='160' height='60' rx='8'/><path class='td-p' style='fill:url(#__H__)' d='M260 150 L500 150 L500 190 L260 190 Z'/><path class='td-p td-paper-fill' d='M280 170 L480 170 L480 190 L280 190 Z'/><path class='td-p' style='fill:url(#__H__)' d='M260 250 L500 250 L500 290 L260 290 Z'/><path class='td-p td-paper-fill' d='M280 250 L480 250 L480 270 L280 270 Z'/><rect class='td-p td-paper-fill' x='368' y='126' width='24' height='24'/><line class='td-t' x1='380' y1='150' x2='380' y2='170'/><path class='td-t' d='M286 178 L474 178'/><path class='td-t' d='M286 262 L474 262'/><path class='td-t' d='M300 176 C 330 166 350 186 380 176'/><path class='td-t' d='M300 264 C 330 254 350 274 380 264'/><line class='td-dim' x1='500' y1='190' x2='540' y2='190'/><line class='td-dim' x1='540' y1='190' x2='540' y2='210'/><text class='td-txt td-txt-s' x='548' y='204'>间隙</text><circle class='td-p' cx='620' cy='230' r='46'/><circle class='td-t' cx='620' cy='230' r='30'/><circle class='td-p td-paper-fill' cx='620' cy='230' r='10'/><circle class='td-t' cx='620' cy='230' r='6'/><circle class='td-p td-paper-fill' cx='620' cy='192' r='5'/><circle class='td-p td-paper-fill' cx='620' cy='268' r='5'/><circle class='td-p td-paper-fill' cx='582' cy='230' r='5'/><circle class='td-p td-paper-fill' cx='658' cy='230' r='5'/>",
+  "callouts": [
+    { "no": 1, "x": 300, "y": 220, "tx": 240, "ty": 130 },
+    { "no": 2, "x": 300, "y": 166, "tx": 214, "ty": 104 },
+    { "no": 3, "x": 300, "y": 274, "tx": 214, "ty": 322 },
+    { "no": 4, "x": 380, "y": 132, "tx": 380, "ty": 80 },
+    { "no": 5, "x": 380, "y": 178, "tx": 470, "ty": 124 },
+    { "no": 6, "x": 528, "y": 200, "tx": 560, "ty": 160 }
+  ],
+  "parts": [
+    { "no": 1, "name": "轴颈", "spec": "与轴瓦配合的轴段，表面粗糙度越低越耐磨" },
+    { "no": 2, "name": "轴瓦", "spec": "木瓦、青铜套或巴氏合金，承压面开油槽" },
+    { "no": 3, "name": "轴承座", "spec": "铸铁或硬木，固定轴瓦并承受载荷" },
+    { "no": 4, "name": "油孔", "spec": "通到承压面，每班加油 1–2 次" },
+    { "no": 5, "name": "油槽", "spec": "把油分布到整个承压面，避免局部干磨" },
+    { "no": 6, "name": "配合间隙", "spec": "滑动轴承 0.1–0.3 mm，滚动轴承更小" }
+  ],
+  "notes": [
+    "新轴承先空转试温；温度超过 80℃ 说明间隙太小或油不对。",
+    "木轴瓦用硬木端面纹理，浸油后自润滑，适合低速重载。"
+  ]
+}

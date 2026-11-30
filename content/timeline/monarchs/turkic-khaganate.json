@@ -1,0 +1,231 @@
+{
+  "id": "turkic-khaganate",
+  "monarchs": [
+    {
+      "name": "土门",
+      "title": "伊利可汗",
+      "polity": "突厥汗国",
+      "reignStart": 552,
+      "reignEnd": 553,
+      "eraNames": [],
+      "achievements": [
+        "552 年击败柔然，建立突厥汗国，自称伊利可汗。",
+        "与西魏通婚结盟，控制蒙古高原。"
+      ],
+      "evaluation": "突厥汗国的开国可汗。"
+    },
+    {
+      "name": "室点密",
+      "title": "叶护",
+      "polity": "西突厥",
+      "reignStart": 552,
+      "reignEnd": 576,
+      "eraNames": [],
+      "achievements": [
+        "土门之弟，西征中亚，控制丝绸之路北道。",
+        "与萨珊波斯结盟灭嚈哒，奠定西突厥基础。"
+      ],
+      "evaluation": "西突厥的实际奠基者。",
+      "note": "与土门分掌东西，突厥汗国由此形成东西二部格局。"
+    },
+    {
+      "name": "木杆可汗",
+      "title": "可汗",
+      "polity": "突厥汗国",
+      "reignStart": 553,
+      "reignEnd": 572,
+      "eraNames": [],
+      "achievements": [
+        "土门之子，东击契丹，西破嚈哒，北服黠戛斯。",
+        "突厥汗国疆域达到极盛，与北周、北齐并立。"
+      ],
+      "evaluation": "突厥汗国最强势的可汗之一。"
+    },
+    {
+      "name": "佗钵可汗",
+      "title": "可汗",
+      "polity": "突厥汗国",
+      "reignStart": 572,
+      "reignEnd": 581,
+      "eraNames": [],
+      "achievements": [
+        "木杆之弟，继续维持突厥对中原政权的优势。",
+        "北周、北齐争相与其和亲纳贡。"
+      ],
+      "evaluation": "突厥汗国由盛转衰前的最后强势可汗。"
+    },
+    {
+      "name": "沙钵略可汗",
+      "title": "可汗",
+      "polity": "东突厥",
+      "reignStart": 581,
+      "reignEnd": 587,
+      "eraNames": [],
+      "achievements": [
+        "突厥分裂为东西二部后的东突厥首任可汗。",
+        "与隋朝交战，屡遭失败。"
+      ],
+      "evaluation": "东突厥在隋朝压力下由攻转守的君主。"
+    },
+    {
+      "name": "处罗侯",
+      "title": "莫何可汗",
+      "polity": "东突厥",
+      "reignStart": 587,
+      "reignEnd": 588,
+      "eraNames": [],
+      "achievements": [
+        "沙钵略之弟，在位短暂。",
+        "继续与隋朝周旋。"
+      ],
+      "evaluation": "过渡可汗。"
+    },
+    {
+      "name": "都蓝可汗",
+      "title": "可汗",
+      "polity": "东突厥",
+      "reignStart": 588,
+      "reignEnd": 599,
+      "eraNames": [],
+      "achievements": [
+        "与隋朝决裂，多次南下侵扰。",
+        "599 年被部下所杀，东突厥内乱。"
+      ],
+      "evaluation": "东突厥亲隋与反隋势力斗争的失败者。"
+    },
+    {
+      "name": "启民可汗",
+      "title": "可汗",
+      "polity": "东突厥",
+      "reignStart": 599,
+      "reignEnd": 609,
+      "eraNames": [],
+      "achievements": [
+        "受隋朝扶持即位，东突厥成为隋朝藩属。",
+        "率部迁居河套，接受隋朝册封。"
+      ],
+      "evaluation": "突厥对隋称臣的代表人物。"
+    },
+    {
+      "name": "始毕可汗",
+      "title": "可汗",
+      "polity": "东突厥",
+      "reignStart": 609,
+      "reignEnd": 619,
+      "eraNames": [],
+      "achievements": [
+        "启民之子，趁隋末动乱重新崛起。",
+        "615 年雁门之围围困隋炀帝。",
+        "支持刘武周、梁师都等割据势力。"
+      ],
+      "evaluation": "东突厥在隋末再度强盛的关键可汗。"
+    },
+    {
+      "name": "处罗可汗",
+      "title": "可汗",
+      "polity": "东突厥",
+      "reignStart": 619,
+      "reignEnd": 620,
+      "eraNames": [],
+      "achievements": [
+        "始毕之弟，继续介入中原群雄纷争。",
+        "庇护隋炀帝遗孀萧皇后。"
+      ],
+      "evaluation": "短暂在位，突厥干涉中原政策的延续者。"
+    },
+    {
+      "name": "颉利可汗",
+      "title": "可汗",
+      "polity": "东突厥",
+      "reignStart": 620,
+      "reignEnd": 630,
+      "eraNames": [],
+      "achievements": [
+        "626 年渭水之盟逼近长安，迫使唐太宗纳币。",
+        "630 年被唐军李靖击败俘获，东突厥灭亡。"
+      ],
+      "evaluation": "东突厥第一汗国的末代可汗。"
+    },
+    {
+      "name": "骨咄禄",
+      "title": "颉跌利施可汗",
+      "polity": "后突厥",
+      "reignStart": 682,
+      "reignEnd": 694,
+      "eraNames": [],
+      "achievements": [
+        "682 年复兴突厥，建立后突厥汗国。",
+        "以黑沙城为基地，多次击败唐军。"
+      ],
+      "evaluation": "后突厥的复兴者。",
+      "note": "第二突厥汗国（后突厥）建立者。"
+    },
+    {
+      "name": "默啜",
+      "title": "可汗",
+      "polity": "后突厥",
+      "reignStart": 694,
+      "reignEnd": 716,
+      "eraNames": [],
+      "achievements": [
+        "骨咄禄之弟，后突厥极盛期的统治者。",
+        "多次南下侵唐，控制漠北诸部。",
+        "716 年征讨拔曳固时战死。"
+      ],
+      "evaluation": "后突厥最强势的可汗。"
+    },
+    {
+      "name": "毗伽可汗",
+      "title": "可汗",
+      "polity": "后突厥",
+      "reignStart": 716,
+      "reignEnd": 734,
+      "eraNames": [],
+      "achievements": [
+        "默啜之侄，重用暾欲谷，与唐朝修好。",
+        "以突厥文立《阙特勤碑》《毗伽可汗碑》。",
+        "维持后突厥与唐朝的和平贸易。"
+      ],
+      "evaluation": "后突厥文化成就最高的可汗，其碑铭是突厥文最早的文献之一。"
+    },
+    {
+      "name": "伊然可汗",
+      "title": "可汗",
+      "polity": "后突厥",
+      "reignStart": 734,
+      "reignEnd": 739,
+      "eraNames": [],
+      "achievements": [
+        "毗伽之子，在位期间后突厥开始衰落。",
+        "与唐朝保持册封关系。"
+      ],
+      "evaluation": "后突厥衰落期的可汗。"
+    },
+    {
+      "name": "登利可汗",
+      "title": "可汗",
+      "polity": "后突厥",
+      "reignStart": 739,
+      "reignEnd": 741,
+      "eraNames": [],
+      "achievements": [
+        "年幼即位，权臣专权。",
+        "741 年被杀，后突厥陷入内乱。"
+      ],
+      "evaluation": "后突厥瓦解的直接导火索。"
+    },
+    {
+      "name": "乌苏米施可汗",
+      "title": "可汗",
+      "polity": "后突厥",
+      "reignStart": 741,
+      "reignEnd": 743,
+      "eraNames": [],
+      "achievements": [
+        "后突厥末代可汗之一，在内乱中即位。",
+        "743 年被拔悉密等部攻杀，后突厥灭亡。"
+      ],
+      "evaluation": "后突厥汗国的末代君主。"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "france-fifth-republic",
+  "monarchs": [
+    { "name": "夏尔·戴高乐", "title": "总统", "reignStart": 1959, "reignEnd": 1969, "eraNames": [], "achievements": ["主导制定第五共和国宪法，建立半总统制。", "推动法国独立核力量与退出北约军事一体化。", "1968 年五月风暴后公投失败辞职。"], "evaluation": "第五共和国的缔造者，其外交独立与强势领导塑造现代法国。", "events": [{ "year": 1962, "title": "阿尔及利亚独立", "note": "结束殖民战争。" }] },
+    { "name": "弗朗索瓦·密特朗", "title": "总统", "reignStart": 1981, "reignEnd": 1995, "eraNames": [], "achievements": ["法国首位左翼社会党总统，在位十四年。", "推行国有化与社会福利改革，后转向紧缩。", "推动欧洲一体化与《马斯特里赫特条约》。"], "evaluation": "第五共和国在位最久的总统，其欧洲政策影响深远。" },
+    { "name": "雅克·希拉克", "title": "总统", "reignStart": 1995, "reignEnd": 2000, "eraNames": [], "achievements": ["承认法国在二战中驱逐犹太人的责任。", "反对伊拉克战争，提升法国国际声量。", "2000 年推动总统任期缩短为五年。"], "evaluation": "务实而具魅力的政治家，其任期延续至 2007 年。" }
+  ]
+}

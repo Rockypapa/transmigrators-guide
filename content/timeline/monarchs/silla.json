@@ -1,0 +1,255 @@
+{
+  "id": "silla",
+  "monarchs": [
+    {
+      "name": "朴赫居世",
+      "title": "王",
+      "reignStart": -57,
+      "reignEnd": 4,
+      "eraNames": [],
+      "achievements": [
+        "传说为卵生，被推举为徐罗伐（新罗前身）君主。",
+        "奠定朴氏王统与辰韩诸部联盟基础。"
+      ],
+      "evaluation": "新罗开国君主，其传说反映辰韩部落联盟的整合过程。",
+      "note": "建国年代为传统纪年，早期史事含传说成分。"
+    },
+    {
+      "name": "奈勿王",
+      "title": "王",
+      "reignStart": 356,
+      "reignEnd": 402,
+      "eraNames": [],
+      "achievements": [
+        "确立金氏王统，强化王权。",
+        "与高句丽、百济周旋，并向东晋朝贡。"
+      ],
+      "evaluation": "新罗中期王权强化的关键君主。"
+    },
+    {
+      "name": "法兴王",
+      "title": "王",
+      "reignStart": 514,
+      "reignEnd": 540,
+      "eraNames": [],
+      "achievements": [
+        "520 年颁布律令，推行中央集权。",
+        "527 年正式承认佛教，建设兴轮寺。",
+        "吞并金官伽倻，扩展洛东江流域。"
+      ],
+      "evaluation": "新罗律令国家与佛教国家的奠基者。"
+    },
+    {
+      "name": "真兴王",
+      "title": "王",
+      "reignStart": 540,
+      "reignEnd": 576,
+      "eraNames": [{ "name": "建元", "start": 536, "end": 551 }, { "name": "开国", "start": 551, "end": 568 }, { "name": "大昌", "start": 568, "end": 572 }, { "name": "鸿济", "start": 572, "end": 584 }],
+      "achievements": [
+        "征服大伽倻，控制汉江上游。",
+        "562 年吞并伽倻，势力扩展至东海岸。",
+        "巡狩四方，立巡狩碑，宣示王权。"
+      ],
+      "evaluation": "新罗全盛期的开创者，其扩张为统一半岛奠定基础。",
+      "note": "年号为新罗自用纪年，起止有异说。"
+    },
+    {
+      "name": "真平王",
+      "title": "王",
+      "reignStart": 579,
+      "reignEnd": 632,
+      "eraNames": [{ "name": "建福", "start": 584, "end": 634 }],
+      "achievements": [
+        "与隋、唐通好，吸收中原制度。",
+        "加强与中国的外交，为日后联唐灭百济、高句丽布局。"
+      ],
+      "evaluation": "新罗外交转向唐朝的关键君主。",
+      "note": "年号起止有异说。"
+    },
+    {
+      "name": "善德女王",
+      "title": "女王",
+      "reignStart": 632,
+      "reignEnd": 647,
+      "eraNames": [{ "name": "仁平", "start": 634, "end": 647 }],
+      "achievements": [
+        "新罗首位女王，重用金春秋、金庾信。",
+        "建立瞻星台，推动天文与佛教文化。",
+        "与唐朝结盟，准备对百济、高句丽战争。"
+      ],
+      "evaluation": "新罗统一战争前夜的关键统治者。"
+    },
+    {
+      "name": "真德女王",
+      "title": "女王",
+      "reignStart": 647,
+      "reignEnd": 654,
+      "eraNames": [{ "name": "太和", "start": 647, "end": 650 }],
+      "achievements": [
+        "继续亲唐政策，采用唐朝年号。",
+        "国内贵族叛乱频发，王权受到挑战。"
+      ],
+      "evaluation": "过渡时期的女王，其治世为新罗统一战争做最后准备。"
+    },
+    {
+      "name": "武烈王",
+      "title": "王",
+      "reignStart": 654,
+      "reignEnd": 661,
+      "eraNames": [],
+      "achievements": [
+        "金春秋即位，与唐太宗、高宗结盟。",
+        "660 年联唐灭百济，统一战争取得决定性进展。",
+        "661 年去世，统一事业由文武王继承。"
+      ],
+      "evaluation": "新罗统一半岛的主要推动者。"
+    },
+    {
+      "name": "文武王",
+      "title": "王",
+      "reignStart": 661,
+      "reignEnd": 681,
+      "eraNames": [],
+      "achievements": [
+        "668 年联唐灭高句丽，随后击退唐军，实现半岛大部统一。",
+        "设立九州五京，强化中央集权。",
+        "推行户籍与土地制度改革。"
+      ],
+      "evaluation": "统一新罗的建立者，其成功既依赖唐朝也成功摆脱唐朝控制。"
+    },
+    {
+      "name": "神文王",
+      "title": "王",
+      "reignStart": 681,
+      "reignEnd": 692,
+      "eraNames": [],
+      "achievements": [
+        "平定贵族叛乱，巩固统一新罗体制。",
+        "682 年设立国学，推行儒学教育。",
+        "整备地方行政与军事制度。"
+      ],
+      "evaluation": "统一新罗制度建设的完成者。"
+    },
+    {
+      "name": "圣德王",
+      "title": "王",
+      "reignStart": 702,
+      "reignEnd": 737,
+      "eraNames": [],
+      "achievements": [
+        "与唐朝关系密切，多次遣使留学。",
+        "推行佛教与儒学，整顿地方统治。",
+        "在位三十余年，国力稳定。"
+      ],
+      "evaluation": "统一新罗中期最重要的君主之一，其治世被称为「圣代」。"
+    },
+    {
+      "name": "景德王",
+      "title": "王",
+      "reignStart": 742,
+      "reignEnd": 765,
+      "eraNames": [],
+      "achievements": [
+        "改革官制与地方区划，采用汉式地名。",
+        "佛教文化鼎盛，佛国寺、石窟庵在此期兴建。"
+      ],
+      "evaluation": "统一新罗文化黄金时代的君主。"
+    },
+    {
+      "name": "元圣王",
+      "title": "王",
+      "reignStart": 785,
+      "reignEnd": 798,
+      "eraNames": [],
+      "achievements": [
+        "推行科举制度（读书三品科），选拔人才。",
+        "整顿财政与农业。"
+      ],
+      "evaluation": "新罗后期改革君主，科举制度由此确立。"
+    },
+    {
+      "name": "宪德王",
+      "title": "王",
+      "reignStart": 809,
+      "reignEnd": 826,
+      "eraNames": [],
+      "achievements": [
+        "结束王位争夺，恢复秩序。",
+        "加强与中国贸易，张保皋活动于此期。"
+      ],
+      "evaluation": "新罗后期相对稳定的治世。"
+    },
+    {
+      "name": "兴德王",
+      "title": "王",
+      "reignStart": 826,
+      "reignEnd": 836,
+      "eraNames": [],
+      "achievements": [
+        "继续维持与新罗海商网络的联系。",
+        "其死后王位继承混乱，国家走向分裂。"
+      ],
+      "evaluation": "新罗由稳定转向衰落的转折点。"
+    },
+    {
+      "name": "神武王",
+      "title": "王",
+      "reignStart": 839,
+      "reignEnd": 839,
+      "eraNames": [],
+      "achievements": [
+        "以武力夺位，在位仅数月。",
+        "其即位反映新罗后期王权争夺的激烈。"
+      ],
+      "evaluation": "短命君主，新罗进入末期动荡。"
+    },
+    {
+      "name": "宪安王",
+      "title": "王",
+      "reignStart": 857,
+      "reignEnd": 861,
+      "eraNames": [],
+      "achievements": [
+        "试图整顿财政与官僚制度。",
+        "地方豪族与海上势力日益坐大。"
+      ],
+      "evaluation": "新罗末期改革尝试者。"
+    },
+    {
+      "name": "景文王",
+      "title": "王",
+      "reignStart": 861,
+      "reignEnd": 875,
+      "eraNames": [],
+      "achievements": [
+        "与唐朝保持册封关系。",
+        "国内叛乱与地方割据加剧。"
+      ],
+      "evaluation": "新罗末期君主，中央权威持续衰退。"
+    },
+    {
+      "name": "真圣女王",
+      "title": "女王",
+      "reignStart": 887,
+      "reignEnd": 897,
+      "eraNames": [],
+      "achievements": [
+        "新罗末代女王，政治腐败，各地起义频发。",
+        "897 年让位，新罗实际已分裂为后三国。"
+      ],
+      "evaluation": "其治世是新罗瓦解的象征。"
+    },
+    {
+      "name": "敬顺王",
+      "title": "王",
+      "reignStart": 927,
+      "reignEnd": 935,
+      "eraNames": [],
+      "achievements": [
+        "新罗末代君主，935 年降于高丽太祖王建。",
+        "新罗正式灭亡，朝鲜半岛进入高丽时代。"
+      ],
+      "evaluation": "和平让国，结束新罗近千年的历史。"
+    }
+  ]
+}

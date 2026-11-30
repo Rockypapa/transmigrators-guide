@@ -1,0 +1,950 @@
+{
+  "id": "dai-viet",
+  "monarchs": [
+    {
+      "name": "丁部领",
+      "title": "丁先皇",
+      "polity": "丁朝",
+      "reignStart": 968,
+      "reignEnd": 979,
+      "eraNames": [{ "name": "太平", "start": 970, "end": 979 }],
+      "achievements": [
+        "平定「十二使君之乱」，结束交州割据。",
+        "968 年称帝，国号「大瞿越」，定都华闾，建立越南第一个独立王朝。",
+        "确立中央集权与官僚制度，整顿军制。"
+      ],
+      "evaluation": "越南脱离中国郡县统治后第一个统一政权的建立者。",
+      "events": [
+        { "year": 968, "title": "称帝建丁朝", "note": "国号大瞿越，定都华闾。" },
+        { "year": 979, "title": "遇刺", "note": "被宦官杜释刺杀，丁朝陷入内乱。" }
+      ]
+    },
+    {
+      "name": "丁璿",
+      "title": "丁废帝",
+      "polity": "丁朝",
+      "reignStart": 979,
+      "reignEnd": 980,
+      "eraNames": [{ "name": "太平", "start": 979, "end": 980 }],
+      "achievements": [
+        "年幼即位，由太后杨云娥摄政。",
+        "宋军压境，殿前都指挥使黎桓趁机夺权。",
+        "被迫禅位，丁朝灭亡。"
+      ],
+      "evaluation": "幼年失国的末代君主，其禅位使黎桓建立前黎朝。"
+    },
+    {
+      "name": "黎桓",
+      "title": "黎大行",
+      "polity": "前黎朝",
+      "reignStart": 980,
+      "reignEnd": 1005,
+      "eraNames": [{ "name": "天福", "start": 980, "end": 988 }],
+      "achievements": [
+        "981 年白藤江之战大败宋军，迫使宋朝承认越南独立。",
+        "南征占婆，攻陷占婆都城，扩张越南中南部。",
+        "建立前黎朝，整顿军制与地方行政。"
+      ],
+      "evaluation": "前黎朝开国君主，其抗宋胜利巩固了越南独立地位。",
+      "events": [
+        { "year": 981, "title": "白藤江之战", "note": "击败宋军，宋朝承认黎氏政权。" }
+      ]
+    },
+    {
+      "name": "黎龙钺",
+      "title": "黎中宗",
+      "polity": "前黎朝",
+      "reignStart": 1005,
+      "reignEnd": 1005,
+      "eraNames": [],
+      "achievements": [
+        "黎桓长子，即位仅三日即被弟黎龙铤杀害。",
+        "前黎朝宫廷内争由此爆发。"
+      ],
+      "evaluation": "短命君主，其遇弑显示前黎朝继承制度的脆弱。"
+    },
+    {
+      "name": "黎龙铤",
+      "title": "黎卧朝",
+      "polity": "前黎朝",
+      "reignStart": 1005,
+      "reignEnd": 1009,
+      "eraNames": [{ "name": "景瑞", "start": 1008, "end": 1009 }],
+      "achievements": [
+        "弑兄夺位，统治残暴荒淫。",
+        "整顿行政与税收，但民心尽失。",
+        "1009 年去世后，李公蕴被拥立，前黎朝灭亡。"
+      ],
+      "evaluation": "以暴虐著称的末代君主，其失国为李朝建立铺路。"
+    },
+    {
+      "name": "李公蕴",
+      "title": "李太祖",
+      "polity": "李朝",
+      "reignStart": 1009,
+      "reignEnd": 1028,
+      "eraNames": [{ "name": "顺天", "start": 1010, "end": 1028 }],
+      "achievements": [
+        "1010 年迁都升龙（今河内），奠定越南千年首都格局。",
+        "建立李朝，整顿赋税、法律与佛教寺院。",
+        "推行温和统治，稳定越南北部。"
+      ],
+      "evaluation": "李朝开国君主，其迁都升龙对越南历史影响深远。",
+      "events": [
+        { "year": 1010, "title": "迁都升龙", "note": "下《迁都诏》，定都升龙。" }
+      ]
+    },
+    {
+      "name": "李佛玛",
+      "title": "李太宗",
+      "polity": "李朝",
+      "reignStart": 1028,
+      "reignEnd": 1054,
+      "eraNames": [{ "name": "天成", "start": 1028, "end": 1034 }],
+      "achievements": [
+        "平定三王叛乱，巩固李朝统治。",
+        "整顿法律与行政，颁布《刑书》。",
+        "1044 年南征占婆，攻陷占婆都城。"
+      ],
+      "evaluation": "李朝制度建设的奠基者，其治世使王朝走向稳定。"
+    },
+    {
+      "name": "李日尊",
+      "title": "李圣宗",
+      "polity": "李朝",
+      "reignStart": 1054,
+      "reignEnd": 1072,
+      "eraNames": [{ "name": "龙瑞太平", "start": 1054, "end": 1058 }],
+      "achievements": [
+        "1054 年改国号为「大越」，确立越南国号。",
+        "推行儒学与科举，修建文庙。",
+        "与占婆、宋朝保持战争与外交并行的关系。"
+      ],
+      "evaluation": "「大越」国号的确定者，其文治政策推动越南文化发展。"
+    },
+    {
+      "name": "李乾德",
+      "title": "李仁宗",
+      "polity": "李朝",
+      "reignStart": 1072,
+      "reignEnd": 1127,
+      "eraNames": [{ "name": "太宁", "start": 1072, "end": 1076 }],
+      "achievements": [
+        "在位五十余年，李朝国力达到鼎盛。",
+        "1075–1077 年应对宋越战争，随后与宋朝议和。",
+        "南征占婆，拓展越南中南部疆界。"
+      ],
+      "evaluation": "李朝在位最久的君主，其治世维持了越南的独立与繁荣。",
+      "events": [
+        { "year": 1077, "title": "宋越战争", "note": "李常杰防御宋军，双方最终议和。" }
+      ]
+    },
+    {
+      "name": "李阳焕",
+      "title": "李神宗",
+      "polity": "李朝",
+      "reignStart": 1128,
+      "reignEnd": 1138,
+      "eraNames": [{ "name": "天顺", "start": 1128, "end": 1132 }],
+      "achievements": [
+        "李仁宗之侄，由太后与权臣拥立。",
+        "在位期间朝政受外戚与佛教势力影响。"
+      ],
+      "evaluation": "过渡性君主，李朝中央权威开始减弱。"
+    },
+    {
+      "name": "李天祚",
+      "title": "李英宗",
+      "polity": "李朝",
+      "reignStart": 1138,
+      "reignEnd": 1175,
+      "eraNames": [{ "name": "大定", "start": 1140, "end": 1162 }],
+      "achievements": [
+        "年幼即位，由太后摄政。",
+        "平定内部叛乱，维持李朝统治。",
+        "与占婆、高棉发生边境冲突。"
+      ],
+      "evaluation": "守成君主，其治世李朝由盛转衰的迹象渐显。"
+    },
+    {
+      "name": "李龙𤇃",
+      "title": "李高宗",
+      "polity": "李朝",
+      "reignStart": 1175,
+      "reignEnd": 1210,
+      "eraNames": [{ "name": "治平龙应", "start": 1205, "end": 1210 }],
+      "achievements": [
+        "在位三十余年，朝政腐败，地方豪强崛起。",
+        "修建大型佛寺，国库空虚。",
+        "陈氏家族逐渐掌握军权。"
+      ],
+      "evaluation": "李朝衰落的君主，其治世为陈朝篡位创造条件。"
+    },
+    {
+      "name": "李旵",
+      "title": "李惠宗",
+      "polity": "李朝",
+      "reignStart": 1211,
+      "reignEnd": 1224,
+      "eraNames": [{ "name": "建嘉", "start": 1211, "end": 1224 }],
+      "achievements": [
+        "即位后依赖陈氏家族平定叛乱。",
+        "晚年精神失常，朝政由陈守度掌控。",
+        "被迫禅位于幼女李佛金。"
+      ],
+      "evaluation": "李朝末代实权君主，其禅位使陈朝得以建立。"
+    },
+    {
+      "name": "李佛金",
+      "title": "李昭皇（女帝）",
+      "polity": "李朝",
+      "reignStart": 1224,
+      "reignEnd": 1225,
+      "eraNames": [{ "name": "天彰有道", "start": 1224, "end": 1225 }],
+      "achievements": [
+        "越南历史上第一位女皇帝，即位时年仅七岁。",
+        "在陈守度安排下禅位于陈煚，李朝灭亡。",
+        "后成为陈煚皇后。"
+      ],
+      "evaluation": "李朝末代女帝，其禅位标志陈朝建立。"
+    },
+    {
+      "name": "陈煚",
+      "title": "陈太宗",
+      "polity": "陈朝",
+      "reignStart": 1225,
+      "reignEnd": 1258,
+      "eraNames": [{ "name": "建中", "start": 1225, "end": 1232 }],
+      "achievements": [
+        "建立陈朝，定都升龙。",
+        "整顿行政、法律与科举，编纂《国朝刑律》。",
+        "1258 年抵御蒙古第一次入侵后禅位。"
+      ],
+      "evaluation": "陈朝开国君主，其制度建设使越南在蒙古入侵前完成整合。",
+      "events": [
+        { "year": 1258, "title": "蒙古第一次入侵", "note": "陈朝击退蒙古军，随后禅位。" }
+      ]
+    },
+    {
+      "name": "陈晃",
+      "title": "陈圣宗",
+      "polity": "陈朝",
+      "reignStart": 1258,
+      "reignEnd": 1278,
+      "eraNames": [{ "name": "绍隆", "start": 1258, "end": 1272 }],
+      "achievements": [
+        "抵抗蒙古入侵，维持陈朝独立。",
+        "与元朝建立朝贡关系，避免大规模战争。",
+        "整顿宗室与军队制度。"
+      ],
+      "evaluation": "在蒙古压力下维持越南独立的守成君主。"
+    },
+    {
+      "name": "陈昑",
+      "title": "陈仁宗",
+      "polity": "陈朝",
+      "reignStart": 1279,
+      "reignEnd": 1293,
+      "eraNames": [{ "name": "重兴", "start": 1285, "end": 1293 }],
+      "achievements": [
+        "领导 1285 年与 1288 年两次抗元战争。",
+        "1288 年白藤江大捷，击败元朝水军。",
+        "退位后出家为僧，创立竹林禅派。"
+      ],
+      "evaluation": "越南抗元战争的最高领袖，其胜利使陈朝免于灭亡，并开创越南禅宗传统。",
+      "events": [
+        { "year": 1285, "title": "抗元战争", "note": "击退元军第一次大规模入侵。" },
+        { "year": 1288, "title": "白藤江大捷", "note": "陈兴道大败元朝水军。" }
+      ]
+    },
+    {
+      "name": "陈烇",
+      "title": "陈英宗",
+      "polity": "陈朝",
+      "reignStart": 1293,
+      "reignEnd": 1314,
+      "eraNames": [{ "name": "兴隆", "start": 1293, "end": 1314 }],
+      "achievements": [
+        "击退占婆入侵，维护南部边疆。",
+        "发展与元朝、占婆的贸易关系。",
+        "完善陈朝宗室制度。"
+      ],
+      "evaluation": "陈朝盛世君主之一，其治世国力强盛。"
+    },
+    {
+      "name": "陈奣",
+      "title": "陈明宗",
+      "polity": "陈朝",
+      "reignStart": 1314,
+      "reignEnd": 1329,
+      "eraNames": [{ "name": "大庆", "start": 1314, "end": 1323 }],
+      "achievements": [
+        "整顿吏治，提倡儒学。",
+        "与占婆保持和平，国内经济繁荣。",
+        "晚年朝政受权臣影响。"
+      ],
+      "evaluation": "守成君主，陈朝由盛转衰的转折点。"
+    },
+    {
+      "name": "陈旺",
+      "title": "陈宪宗",
+      "polity": "陈朝",
+      "reignStart": 1329,
+      "reignEnd": 1341,
+      "eraNames": [{ "name": "开祐", "start": 1329, "end": 1341 }],
+      "achievements": [
+        "在位期间朝政腐败，土地兼并严重。",
+        "占婆逐渐崛起，南部边境压力增大。"
+      ],
+      "evaluation": "短命君主，其治世陈朝国力明显下滑。"
+    },
+    {
+      "name": "陈皞",
+      "title": "陈裕宗",
+      "polity": "陈朝",
+      "reignStart": 1341,
+      "reignEnd": 1369,
+      "eraNames": [{ "name": "绍丰", "start": 1341, "end": 1357 }],
+      "achievements": [
+        "在位近三十年，沉迷享乐，朝政败坏。",
+        "占婆制蓬峨崛起，多次入侵越南。",
+        "陈朝宗室与地方势力离心。"
+      ],
+      "evaluation": "昏庸君主，其治世使陈朝走向衰亡。"
+    },
+    {
+      "name": "陈暊",
+      "title": "陈艺宗",
+      "polity": "陈朝",
+      "reignStart": 1370,
+      "reignEnd": 1372,
+      "eraNames": [{ "name": "绍庆", "start": 1370, "end": 1372 }],
+      "achievements": [
+        "在陈裕宗死后被拥立，试图挽救陈朝。",
+        "面对占婆入侵，被迫退位为太上皇。"
+      ],
+      "evaluation": "危局中的过渡君主。"
+    },
+    {
+      "name": "陈曔",
+      "title": "陈睿宗",
+      "polity": "陈朝",
+      "reignStart": 1373,
+      "reignEnd": 1377,
+      "eraNames": [{ "name": "隆庆", "start": 1373, "end": 1377 }],
+      "achievements": [
+        "亲征占婆，试图扭转南部危局。",
+        "1377 年在阇盘之战中战死，陈朝大败。"
+      ],
+      "evaluation": "战死沙场的君主，其败亡使陈朝濒临崩溃。",
+      "events": [
+        { "year": 1377, "title": "阇盘之战", "note": "陈睿宗战死，占婆制蓬峨大胜。" }
+      ]
+    },
+    {
+      "name": "陈晛",
+      "title": "陈废帝",
+      "polity": "陈朝",
+      "reignStart": 1377,
+      "reignEnd": 1388,
+      "eraNames": [{ "name": "昌符", "start": 1377, "end": 1388 }],
+      "achievements": [
+        "年幼即位，朝政由胡季犛掌控。",
+        "占婆多次入侵，陈朝丧失大片领土。",
+        "被胡季犛废黜。"
+      ],
+      "evaluation": "傀儡君主，其废立标志胡氏专权。"
+    },
+    {
+      "name": "陈颙",
+      "title": "陈顺宗",
+      "polity": "陈朝",
+      "reignStart": 1388,
+      "reignEnd": 1398,
+      "eraNames": [{ "name": "光泰", "start": 1388, "end": 1398 }],
+      "achievements": [
+        "由胡季犛拥立，完全受其控制。",
+        "被迫禅位于幼子陈𣊫。"
+      ],
+      "evaluation": "胡季犛篡位过程中的傀儡。"
+    },
+    {
+      "name": "陈𣊫",
+      "title": "陈少帝",
+      "polity": "陈朝",
+      "reignStart": 1398,
+      "reignEnd": 1400,
+      "eraNames": [{ "name": "建新", "start": 1398, "end": 1400 }],
+      "achievements": [
+        "年幼即位，胡季犛摄政。",
+        "1400 年被废，陈朝灭亡，胡朝建立。"
+      ],
+      "evaluation": "陈朝末代君主。"
+    },
+    {
+      "name": "胡季犛",
+      "title": "皇帝（胡朝开国）",
+      "polity": "胡朝",
+      "reignStart": 1400,
+      "reignEnd": 1401,
+      "eraNames": [{ "name": "圣元", "start": 1400, "end": 1401 }],
+      "achievements": [
+        "篡陈建胡，国号「大虞」。",
+        "推行限田、纸币、科举改革，试图强化中央集权。",
+        "对外强硬，与明朝关系恶化。"
+      ],
+      "evaluation": "争议巨大的改革者，其激进政策激化矛盾，最终招致明朝入侵。"
+    },
+    {
+      "name": "胡汉苍",
+      "title": "皇帝",
+      "polity": "胡朝",
+      "reignStart": 1401,
+      "reignEnd": 1407,
+      "eraNames": [{ "name": "绍成", "start": 1401, "end": 1407 }],
+      "achievements": [
+        "胡季犛之子，与父共治。",
+        "1407 年明军入侵，胡朝军队溃败，父子被俘。",
+        "胡朝灭亡，越南进入明朝郡县统治时期。"
+      ],
+      "evaluation": "胡朝末代君主，其亡国使越南被明朝直接统治二十年。",
+      "events": [
+        { "year": 1407, "title": "明朝灭胡朝", "note": "明军攻占升龙，胡氏父子被俘。" }
+      ]
+    },
+    {
+      "name": "黎利",
+      "title": "黎太祖",
+      "polity": "后黎朝",
+      "reignStart": 1428,
+      "reignEnd": 1433,
+      "eraNames": [{ "name": "顺天", "start": 1428, "end": 1433 }],
+      "achievements": [
+        "1418 年发动蓝山起义，领导越南抗明战争。",
+        "1427 年迫使明军撤出，恢复越南独立。",
+        "建立后黎朝，定都升龙，颁布《平吴大诰》。"
+      ],
+      "evaluation": "越南民族英雄，其抗明胜利使越南重新独立，后黎朝由此延续三百余年。",
+      "events": [
+        { "year": 1418, "title": "蓝山起义", "note": "黎利起兵抗明。" },
+        { "year": 1427, "title": "明军撤离", "note": "越南恢复独立。" },
+        { "year": 1428, "title": "建立后黎朝", "note": "定都升龙，颁布《平吴大诰》。" }
+      ]
+    },
+    {
+      "name": "黎元龙",
+      "title": "黎太宗",
+      "polity": "后黎朝",
+      "reignStart": 1433,
+      "reignEnd": 1442,
+      "eraNames": [{ "name": "绍平", "start": 1434, "end": 1439 }],
+      "achievements": [
+        "完善科举制度，扩大儒学教育。",
+        "平定地方叛乱，巩固后黎朝统治。",
+        "1442 年突然去世，引发继承危机。"
+      ],
+      "evaluation": "守成君主，其治世为黎圣宗的改革奠定基础。"
+    },
+    {
+      "name": "黎邦基",
+      "title": "黎仁宗",
+      "polity": "后黎朝",
+      "reignStart": 1442,
+      "reignEnd": 1459,
+      "eraNames": [{ "name": "太和", "start": 1443, "end": 1453 }],
+      "achievements": [
+        "年幼即位，由太后与大臣摄政。",
+        "维持后黎朝稳定，发展农业。",
+        "被黎宜民弑杀。"
+      ],
+      "evaluation": "幼年即位的君主，其遇弑引发宫廷政变。"
+    },
+    {
+      "name": "黎宜民",
+      "title": "厉德侯",
+      "polity": "后黎朝",
+      "reignStart": 1459,
+      "reignEnd": 1460,
+      "eraNames": [{ "name": "天兴", "start": 1459, "end": 1460 }],
+      "achievements": [
+        "弑杀黎仁宗夺位。",
+        "统治残暴，一年后被群臣废杀。"
+      ],
+      "evaluation": "篡位暴君，其速亡使黎圣宗得以即位。"
+    },
+    {
+      "name": "黎思诚",
+      "title": "黎圣宗",
+      "polity": "后黎朝",
+      "reignStart": 1460,
+      "reignEnd": 1497,
+      "eraNames": [{ "name": "洪德", "start": 1470, "end": 1497 }],
+      "achievements": [
+        "后黎朝黄金时代的君主，整顿吏治、科举与法律。",
+        "颁布《洪德法典》，编纂《大越史记全书》。",
+        "1471 年攻破占婆都城毗阇耶，占婆从此一蹶不振。",
+        "推崇儒学，使越南文教达到高峰。"
+      ],
+      "evaluation": "后黎朝最伟大的君主，其制度与文化建设深刻塑造了越南传统社会。",
+      "officials": [
+        { "name": "申仁忠", "role": "翰林院承旨", "note": "参与编纂《大越史记全书》。" },
+        { "name": "吴士连", "role": "史官", "note": "《大越史记全书》重要作者。" }
+      ],
+      "events": [
+        { "year": 1471, "title": "攻破占婆", "note": "占婆都城毗阇耶陷落，占婆衰落。" },
+        { "year": 1483, "title": "颁布《洪德法典》", "note": "越南传统法律体系集大成。" }
+      ]
+    },
+    {
+      "name": "黎鏳",
+      "title": "黎宪宗",
+      "polity": "后黎朝",
+      "reignStart": 1497,
+      "reignEnd": 1504,
+      "eraNames": [{ "name": "景统", "start": 1498, "end": 1504 }],
+      "achievements": [
+        "延续黎圣宗制度，维持国力。",
+        "重视农业与科举。"
+      ],
+      "evaluation": "守成君主，后黎朝盛世的尾声。"
+    },
+    {
+      "name": "黎㵮",
+      "title": "黎肃宗",
+      "polity": "后黎朝",
+      "reignStart": 1504,
+      "reignEnd": 1504,
+      "eraNames": [{ "name": "泰贞", "start": 1504, "end": 1504 }],
+      "achievements": [
+        "在位仅六个月，因病去世。",
+        "后黎朝进入激烈的继承斗争。"
+      ],
+      "evaluation": "短命君主，其死标志后黎朝盛世终结。"
+    },
+    {
+      "name": "黎濬",
+      "title": "黎威穆帝",
+      "polity": "后黎朝",
+      "reignStart": 1505,
+      "reignEnd": 1509,
+      "eraNames": [{ "name": "端庆", "start": 1505, "end": 1509 }],
+      "achievements": [
+        "以宗室身份夺位，统治荒淫残暴。",
+        "诛杀宗室大臣，朝政混乱。",
+        "被黎潦起兵推翻。"
+      ],
+      "evaluation": "暴君典型，其统治加速后黎朝衰败。"
+    },
+    {
+      "name": "黎潦",
+      "title": "黎襄翼帝",
+      "polity": "后黎朝",
+      "reignStart": 1509,
+      "reignEnd": 1516,
+      "eraNames": [{ "name": "洪顺", "start": 1509, "end": 1516 }],
+      "achievements": [
+        "推翻黎威穆帝后即位。",
+        "初期整顿朝政，后沉迷享乐。",
+        "1516 年被弑，后黎朝陷入军阀混战。"
+      ],
+      "evaluation": "未能挽救后黎朝衰落的君主。"
+    },
+    {
+      "name": "黎椅",
+      "title": "黎昭宗",
+      "polity": "后黎朝",
+      "reignStart": 1516,
+      "reignEnd": 1522,
+      "eraNames": [{ "name": "光绍", "start": 1516, "end": 1522 }],
+      "achievements": [
+        "在军阀拥立下即位，实权旁落。",
+        "1522 年被莫登庸废黜。"
+      ],
+      "evaluation": "后黎朝衰亡期的傀儡君主。"
+    },
+    {
+      "name": "黎椿",
+      "title": "黎恭皇",
+      "polity": "后黎朝",
+      "reignStart": 1522,
+      "reignEnd": 1527,
+      "eraNames": [{ "name": "统元", "start": 1522, "end": 1527 }],
+      "achievements": [
+        "莫登庸拥立的傀儡皇帝。",
+        "1527 年被废，后黎朝首次灭亡，莫朝建立。"
+      ],
+      "evaluation": "后黎朝前期末代君主。"
+    },
+    {
+      "name": "莫登庸",
+      "title": "莫太祖",
+      "polity": "莫朝",
+      "reignStart": 1527,
+      "reignEnd": 1529,
+      "eraNames": [{ "name": "明德", "start": 1527, "end": 1529 }],
+      "achievements": [
+        "篡黎建莫，定都升龙。",
+        "1530 年退位为太上皇，实际仍掌权。",
+        "面对明朝问责，割地称臣以换取册封。"
+      ],
+      "evaluation": "莫朝开国君主，其篡位使越南进入南北对峙时期。",
+      "events": [
+        { "year": 1527, "title": "篡黎建莫", "note": "后黎朝首次灭亡。" }
+      ]
+    },
+    {
+      "name": "莫登瀛",
+      "title": "莫太宗",
+      "polity": "莫朝",
+      "reignStart": 1530,
+      "reignEnd": 1540,
+      "eraNames": [{ "name": "大正", "start": 1530, "end": 1540 }],
+      "achievements": [
+        "莫登庸之子，即位后面对后黎朝复辟势力。",
+        "与明朝周旋，维持莫朝统治。",
+        "1533 年后黎朝在清化复辟，越南南北分裂。"
+      ],
+      "evaluation": "在南北对峙中维持莫朝政权的君主。"
+    },
+    {
+      "name": "莫福海",
+      "title": "莫宪宗",
+      "polity": "莫朝",
+      "reignStart": 1540,
+      "reignEnd": 1546,
+      "eraNames": [{ "name": "广和", "start": 1540, "end": 1546 }],
+      "achievements": [
+        "维持莫朝对越南北部的控制。",
+        "与后黎朝—郑氏政权持续战争。"
+      ],
+      "evaluation": "莫朝中期的守成君主。"
+    },
+    {
+      "name": "莫福源",
+      "title": "莫宣宗",
+      "polity": "莫朝",
+      "reignStart": 1546,
+      "reignEnd": 1561,
+      "eraNames": [{ "name": "光宝", "start": 1554, "end": 1561 }],
+      "achievements": [
+        "在位期间莫朝内部权力斗争加剧。",
+        "后黎朝郑氏势力不断北伐。"
+      ],
+      "evaluation": "莫朝由盛转衰的君主。"
+    },
+    {
+      "name": "莫茂洽",
+      "title": "莫末帝",
+      "polity": "莫朝",
+      "reignStart": 1561,
+      "reignEnd": 1592,
+      "eraNames": [{ "name": "洪宁", "start": 1590, "end": 1592 }],
+      "achievements": [
+        "年幼即位，朝政由权臣掌控。",
+        "1592 年被后黎朝郑松击败，升龙失守。",
+        "莫朝退守高平，沦为地方势力。"
+      ],
+      "evaluation": "莫朝末代君主，其败亡使后黎朝恢复统治。",
+      "events": [
+        { "year": 1592, "title": "升龙失守", "note": "郑松攻灭莫朝，后黎朝复辟。" }
+      ]
+    },
+    {
+      "name": "黎宁",
+      "title": "黎庄宗",
+      "polity": "后黎朝（中兴）",
+      "reignStart": 1533,
+      "reignEnd": 1548,
+      "eraNames": [{ "name": "元和", "start": 1533, "end": 1548 }],
+      "achievements": [
+        "在阮淦、郑检辅佐下于清化复辟。",
+        "以「后黎中兴」名义对抗莫朝。",
+        "建立南北对峙格局。"
+      ],
+      "evaluation": "后黎朝复辟的开创者，其政权依靠郑氏军阀维持。",
+      "events": [
+        { "year": 1533, "title": "后黎复辟", "note": "黎宁在清化称帝，与莫朝南北对峙。" }
+      ]
+    },
+    {
+      "name": "黎暄",
+      "title": "黎中宗",
+      "polity": "后黎朝（中兴）",
+      "reignStart": 1548,
+      "reignEnd": 1556,
+      "eraNames": [{ "name": "顺平", "start": 1548, "end": 1556 }],
+      "achievements": [
+        "年幼即位，郑检摄政。",
+        "维持清化根据地，与莫朝周旋。"
+      ],
+      "evaluation": "傀儡君主，实权掌握在郑氏手中。"
+    },
+    {
+      "name": "黎维邦",
+      "title": "黎英宗",
+      "polity": "后黎朝（中兴）",
+      "reignStart": 1556,
+      "reignEnd": 1573,
+      "eraNames": [{ "name": "天祐", "start": 1557, "end": 1572 }],
+      "achievements": [
+        "郑检死后，郑松继续辅政。",
+        "整顿军备，准备北伐莫朝。"
+      ],
+      "evaluation": "后黎中兴过程中承前启后的君主。"
+    },
+    {
+      "name": "黎维潭",
+      "title": "黎世宗",
+      "polity": "后黎朝（中兴）",
+      "reignStart": 1573,
+      "reignEnd": 1599,
+      "eraNames": [{ "name": "光兴", "start": 1578, "end": 1599 }],
+      "achievements": [
+        "在郑松辅佐下北伐，1592 年攻灭莫朝。",
+        "恢复后黎朝在升龙的统治。",
+        "但实权完全落入郑氏手中。"
+      ],
+      "evaluation": "后黎朝名义上的中兴之主，实际权力归于郑氏。",
+      "events": [
+        { "year": 1592, "title": "攻灭莫朝", "note": "后黎朝恢复升龙，莫朝退守高平。" }
+      ]
+    },
+    {
+      "name": "黎维新",
+      "title": "黎敬宗",
+      "polity": "后黎朝（中兴）",
+      "reignStart": 1599,
+      "reignEnd": 1619,
+      "eraNames": [{ "name": "弘定", "start": 1601, "end": 1619 }],
+      "achievements": [
+        "在位期间郑氏与阮氏矛盾加剧。",
+        "1600 年阮潢南归顺化，越南逐渐形成南北对峙。",
+        "被郑松逼迫自尽。"
+      ],
+      "evaluation": "后黎朝皇权彻底虚化的君主。",
+      "events": [
+        { "year": 1600, "title": "阮氏南归", "note": "阮潢据顺化，郑阮对峙格局形成。" }
+      ]
+    },
+    {
+      "name": "黎维祺",
+      "title": "黎神宗",
+      "polity": "后黎朝（中兴）",
+      "reignStart": 1619,
+      "reignEnd": 1643,
+      "eraNames": [{ "name": "永祚", "start": 1619, "end": 1629 }],
+      "achievements": [
+        "由郑氏拥立，完全受制于郑主。",
+        "在位期间郑阮战争爆发。"
+      ],
+      "evaluation": "傀儡君主，其治世见证越南南北割据的定型。",
+      "note": "1649–1662 年曾复位，见下条。"
+    },
+    {
+      "name": "黎维祐",
+      "title": "黎真宗",
+      "polity": "后黎朝（中兴）",
+      "reignStart": 1643,
+      "reignEnd": 1649,
+      "eraNames": [{ "name": "福泰", "start": 1643, "end": 1649 }],
+      "achievements": [
+        "年幼即位，郑主摄政。",
+        "在位期间郑阮战争持续。"
+      ],
+      "evaluation": "短命傀儡君主。"
+    },
+    {
+      "name": "黎维祺",
+      "title": "黎神宗（复位）",
+      "polity": "后黎朝（中兴）",
+      "reignStart": 1649,
+      "reignEnd": 1662,
+      "eraNames": [{ "name": "庆德", "start": 1649, "end": 1653 }],
+      "achievements": [
+        "黎真宗死后复位。",
+        "继续在郑主控制下维持后黎朝名义统治。"
+      ],
+      "evaluation": "复位君主，后黎朝皇权仍无实权。",
+      "note": "1619–1643 年曾首次在位。"
+    },
+    {
+      "name": "黎维禑",
+      "title": "黎玄宗",
+      "polity": "后黎朝（中兴）",
+      "reignStart": 1662,
+      "reignEnd": 1671,
+      "eraNames": [{ "name": "景治", "start": 1663, "end": 1671 }],
+      "achievements": [
+        "在位期间郑阮战争暂停，社会相对稳定。",
+        "推崇儒学，整顿科举。"
+      ],
+      "evaluation": "守成君主，其治世后黎朝文化有所恢复。"
+    },
+    {
+      "name": "黎维禬",
+      "title": "黎嘉宗",
+      "polity": "后黎朝（中兴）",
+      "reignStart": 1671,
+      "reignEnd": 1675,
+      "eraNames": [{ "name": "阳德", "start": 1672, "end": 1674 }],
+      "achievements": [
+        "年幼即位，郑主摄政。",
+        "在位短暂，无实权。"
+      ],
+      "evaluation": "傀儡幼主。"
+    },
+    {
+      "name": "黎维祫",
+      "title": "黎熙宗",
+      "polity": "后黎朝（中兴）",
+      "reignStart": 1675,
+      "reignEnd": 1705,
+      "eraNames": [{ "name": "正和", "start": 1680, "end": 1705 }],
+      "achievements": [
+        "在位三十年，郑阮对峙下的和平期。",
+        "佛教与儒学并行发展。",
+        "1705 年禅位于其子。"
+      ],
+      "evaluation": "后黎朝后期在位较久的君主，国家保持表面安定。"
+    },
+    {
+      "name": "黎维禟",
+      "title": "黎裕宗",
+      "polity": "后黎朝（中兴）",
+      "reignStart": 1705,
+      "reignEnd": 1729,
+      "eraNames": [{ "name": "保泰", "start": 1720, "end": 1729 }],
+      "achievements": [
+        "在位期间郑氏内斗加剧，农民起义频发。",
+        "1729 年被郑主废黜。"
+      ],
+      "evaluation": "后黎朝衰亡期的君主，实权完全丧失。"
+    },
+    {
+      "name": "黎维祊",
+      "title": "黎后废帝",
+      "polity": "后黎朝（中兴）",
+      "reignStart": 1729,
+      "reignEnd": 1732,
+      "eraNames": [{ "name": "永庆", "start": 1729, "end": 1732 }],
+      "achievements": [
+        "由郑主拥立，三年后被废。",
+        "后黎朝皇位更替完全由郑氏操控。"
+      ],
+      "evaluation": "短命傀儡君主。"
+    },
+    {
+      "name": "黎维祥",
+      "title": "黎纯宗",
+      "polity": "后黎朝（中兴）",
+      "reignStart": 1732,
+      "reignEnd": 1735,
+      "eraNames": [{ "name": "龙德", "start": 1732, "end": 1735 }],
+      "achievements": [
+        "在位三年，朝政由郑主掌控。",
+        "农民起义与地方割据加剧。"
+      ],
+      "evaluation": "短命君主，后黎朝已名存实亡。"
+    },
+    {
+      "name": "黎维祳",
+      "title": "黎懿宗",
+      "polity": "后黎朝（中兴）",
+      "reignStart": 1735,
+      "reignEnd": 1740,
+      "eraNames": [{ "name": "永佑", "start": 1735, "end": 1740 }],
+      "achievements": [
+        "在位期间郑主专权，社会矛盾激化。",
+        "1740 年被废。"
+      ],
+      "evaluation": "后黎朝末期的傀儡君主。"
+    },
+    {
+      "name": "黎维祧",
+      "title": "黎显宗",
+      "polity": "后黎朝（中兴）",
+      "reignStart": 1740,
+      "reignEnd": 1786,
+      "eraNames": [{ "name": "景兴", "start": 1740, "end": 1786 }],
+      "achievements": [
+        "在位四十六年，后黎朝在位最久的君主。",
+        "西山起义爆发，郑氏政权崩溃。",
+        "1786 年西山军攻入升龙，后黎朝名存实亡。"
+      ],
+      "evaluation": "后黎朝最后一位长期在位的君主，其治世见证西山朝的崛起。",
+      "events": [
+        { "year": 1771, "title": "西山起义", "note": "阮岳三兄弟起兵，越南进入大动荡。" }
+      ]
+    },
+    {
+      "name": "黎维祁",
+      "title": "黎愍宗",
+      "polity": "后黎朝（中兴）",
+      "reignStart": 1786,
+      "reignEnd": 1789,
+      "eraNames": [{ "name": "昭统", "start": 1787, "end": 1789 }],
+      "achievements": [
+        "即位后求助清朝，1788 年清军入越。",
+        "1789 年被西山阮惠击败，流亡中国。",
+        "后黎朝正式灭亡。"
+      ],
+      "evaluation": "后黎朝末代君主，其流亡标志越南后黎朝的终结。",
+      "events": [
+        { "year": 1788, "title": "清军入越", "note": "乾隆帝派孙士毅护送黎维祁复位。" },
+        { "year": 1789, "title": "玉回—栋多之战", "note": "阮惠大败清军，后黎朝灭亡。" }
+      ],
+      "note": "流亡中国后客死北京，葬于河南。"
+    },
+    {
+      "name": "阮岳",
+      "title": "泰德帝",
+      "polity": "西山朝",
+      "reignStart": 1778,
+      "reignEnd": 1788,
+      "eraNames": [{ "name": "泰德", "start": 1778, "end": 1788 }],
+      "achievements": [
+        "西山三兄弟之长，1771 年起兵反抗阮主与郑主。",
+        "1778 年称帝，建立西山朝，据归仁。",
+        "推翻阮主政权，杀死阮福映家族多人。"
+      ],
+      "evaluation": "西山朝开国君主，其起义终结了越南两百年的南北割据。",
+      "events": [
+        { "year": 1778, "title": "建立西山朝", "note": "阮岳称帝，定都归仁。" }
+      ]
+    },
+    {
+      "name": "阮惠",
+      "title": "光中帝",
+      "polity": "西山朝",
+      "reignStart": 1788,
+      "reignEnd": 1792,
+      "eraNames": [{ "name": "光中", "start": 1788, "end": 1792 }],
+      "achievements": [
+        "1789 年玉回—栋多之战大败清军，击退乾隆帝的干预。",
+        "统一越南南北，建立西山朝中央集权。",
+        "推行土地、税收与教育改革，试图重建国家。"
+      ],
+      "evaluation": "越南历史上最杰出的军事统帅之一，其抗清胜利捍卫了越南独立，但早逝使西山朝迅速衰落。",
+      "events": [
+        { "year": 1789, "title": "击退清军", "note": "玉回—栋多大捷，清军退出越南。" }
+      ]
+    },
+    {
+      "name": "阮光缵",
+      "title": "景盛帝",
+      "polity": "西山朝",
+      "reignStart": 1792,
+      "reignEnd": 1802,
+      "eraNames": [{ "name": "景盛", "start": 1792, "end": 1801 }],
+      "achievements": [
+        "阮惠之子，年幼即位，朝政由权臣掌控。",
+        "1802 年被阮福映击败，西山朝灭亡。",
+        "本人被俘处死。"
+      ],
+      "evaluation": "西山朝末代君主，其败亡使阮朝统一越南。",
+      "events": [
+        { "year": 1802, "title": "西山朝灭亡", "note": "阮福映攻破升龙，统一越南。" }
+      ]
+    }
+  ]
+}

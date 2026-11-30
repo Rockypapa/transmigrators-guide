@@ -1,0 +1,280 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900" role="img" aria-label="手搓直流发电机结构、电路与 Type-C 引脚图">
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#d8d2c2" stroke-width="0.6"/>
+    </pattern>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#e8e1d1"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#8a7f6a" stroke-width="1.2"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#2b3a4a"/>
+    </marker>
+    <marker id="redArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#c0392b"/>
+    </marker>
+  </defs>
+
+  <rect width="1440" height="900" fill="#f7f3e8"/>
+  <rect width="1440" height="900" fill="url(#grid)" opacity="0.55"/>
+
+  <style>
+    .ink { fill: #1c2a3a; }
+    .muted { fill: #5b6878; }
+    .red { fill: #c0392b; }
+    .blue { fill: #1f5f9e; }
+    .green { fill: #1e7a5a; }
+    .panel { fill: #fffdf6; stroke: #b9b09c; stroke-width: 1.5; }
+    .ptitle { font: 700 17px "Microsoft YaHei", "PingFang SC", sans-serif; fill: #1c2a3a; }
+    .h { font: 700 14px "Microsoft YaHei", "PingFang SC", sans-serif; fill: #1c2a3a; }
+    .h.red { fill: #c0392b; }
+    .h.blue { fill: #1f5f9e; }
+    .xs.red { fill: #c0392b; }
+    .xs.blue { fill: #1f5f9e; }
+    .t { font: 13px "Microsoft YaHei", "PingFang SC", sans-serif; fill: #1c2a3a; }
+    .s { font: 11px "Microsoft YaHei", "PingFang SC", sans-serif; fill: #5b6878; }
+    .xs { font: 9.5px "Microsoft YaHei", "PingFang SC", sans-serif; fill: #5b6878; }
+    .mono { font: 11px "Cascadia Mono", Consolas, monospace; fill: #1c2a3a; }
+    .wire { stroke: #1c2a3a; stroke-width: 2; fill: none; }
+    .wireR { stroke: #c0392b; stroke-width: 3; fill: none; }
+    .wireB { stroke: #1c2a3a; stroke-width: 3; fill: none; }
+    .dash { stroke: #2b3a4a; stroke-width: 1; stroke-dasharray: 5 4; fill: none; }
+    .box { fill: #fffdf6; stroke: #2b3a4a; stroke-width: 1.4; }
+  </style>
+
+  <!-- ================= 标题 ================= -->
+  <text x="36" y="42" class="ptitle" style="font-size:24px">手搓直流发电机 · 5V / 0.5A · Type-C 输出</text>
+  <text x="36" y="68" class="s">2 极 12 槽 12 换向片 · 400–500 r/min · 空载 9–18V DC · 换向器已把交流整成直流，不需要整流桥</text>
+  <line x1="36" y1="80" x2="1404" y2="80" stroke="#b9b09c" stroke-width="1"/>
+
+  <!-- ================= A. 发电机 ================= -->
+  <rect x="30" y="96" width="600" height="774" rx="12" class="panel"/>
+  <text x="50" y="126" class="ptitle">A. 2 极 12 槽直流发电机（剖视）</text>
+
+  <!-- 定子外圈 -->
+  <circle cx="300" cy="440" r="212" fill="none" stroke="#8a7f6a" stroke-width="2"/>
+  <circle cx="300" cy="440" r="178" fill="none" stroke="#8a7f6a" stroke-width="1" stroke-dasharray="4 4"/>
+  <!-- 磁极 N/S：左右两段弧形 -->
+  <path d="M300 250 A190 190 0 0 0 300 630" fill="none" stroke="#c0392b" stroke-width="28" stroke-linecap="round" opacity="0.9"/>
+  <path d="M300 250 A190 190 0 0 1 300 630" fill="none" stroke="#1f5f9e" stroke-width="28" stroke-linecap="round" opacity="0.9"/>
+  <text x="170" y="448" class="h red" style="font-size:20px">N</text>
+  <text x="412" y="448" class="h blue" style="font-size:20px">S</text>
+  <text x="300" y="230" class="xs" text-anchor="middle">弧形磁极 ×2 · 气隙 1.0–1.5 mm</text>
+
+  <!-- 转子 -->
+  <circle cx="300" cy="440" r="150" fill="#e9eef4" stroke="#2b3a4a" stroke-width="2"/>
+  <circle cx="300" cy="440" r="62" fill="#d7dee7" stroke="#2b3a4a" stroke-width="1.2"/>
+  <!-- 12 个线圈：环向排列 -->
+  <g>
+    <rect x="291" y="306" width="18" height="62" rx="7" fill="#f3c9a8" stroke="#8a5a2b" stroke-width="1.2" transform="rotate(0 300 440)"/>
+    <rect x="291" y="306" width="18" height="62" rx="7" fill="#f3c9a8" stroke="#8a5a2b" stroke-width="1.2" transform="rotate(30 300 440)"/>
+    <rect x="291" y="306" width="18" height="62" rx="7" fill="#f3c9a8" stroke="#8a5a2b" stroke-width="1.2" transform="rotate(60 300 440)"/>
+    <rect x="291" y="306" width="18" height="62" rx="7" fill="#f3c9a8" stroke="#8a5a2b" stroke-width="1.2" transform="rotate(90 300 440)"/>
+    <rect x="291" y="306" width="18" height="62" rx="7" fill="#f3c9a8" stroke="#8a5a2b" stroke-width="1.2" transform="rotate(120 300 440)"/>
+    <rect x="291" y="306" width="18" height="62" rx="7" fill="#f3c9a8" stroke="#8a5a2b" stroke-width="1.2" transform="rotate(150 300 440)"/>
+    <rect x="291" y="306" width="18" height="62" rx="7" fill="#f3c9a8" stroke="#8a5a2b" stroke-width="1.2" transform="rotate(180 300 440)"/>
+    <rect x="291" y="306" width="18" height="62" rx="7" fill="#f3c9a8" stroke="#8a5a2b" stroke-width="1.2" transform="rotate(210 300 440)"/>
+    <rect x="291" y="306" width="18" height="62" rx="7" fill="#f3c9a8" stroke="#8a5a2b" stroke-width="1.2" transform="rotate(240 300 440)"/>
+    <rect x="291" y="306" width="18" height="62" rx="7" fill="#f3c9a8" stroke="#8a5a2b" stroke-width="1.2" transform="rotate(270 300 440)"/>
+    <rect x="291" y="306" width="18" height="62" rx="7" fill="#f3c9a8" stroke="#8a5a2b" stroke-width="1.2" transform="rotate(300 300 440)"/>
+    <rect x="291" y="306" width="18" height="62" rx="7" fill="#f3c9a8" stroke="#8a5a2b" stroke-width="1.2" transform="rotate(330 300 440)"/>
+  </g>
+  <circle cx="300" cy="440" r="24" fill="#fffdf6" stroke="#2b3a4a" stroke-width="2"/>
+  <circle cx="300" cy="440" r="9" fill="#2b3a4a"/>
+  <text x="300" y="606" class="s" text-anchor="middle">12 槽转子 · 12 线圈 × 50 匝</text>
+  <text x="300" y="626" class="s" text-anchor="middle">双并联路 · 0.6–0.7 mm 铜线</text>
+
+  <!-- 气隙标注 -->
+  <line x1="300" y1="262" x2="300" y2="246" stroke="#c0392b" stroke-width="1.4" marker-end="url(#redArrow)"/>
+  <text x="312" y="262" class="xs red">气隙</text>
+
+  <!-- 转子直径标注 -->
+  <line x1="150" y1="660" x2="450" y2="660" stroke="#2b3a4a" stroke-width="1" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <text x="300" y="680" class="s" text-anchor="middle">转子 Ø80 mm · 长 60 mm</text>
+
+  <!-- 轴与换向器 -->
+  <line x1="450" y1="440" x2="568" y2="440" stroke="#2b3a4a" stroke-width="6"/>
+  <rect x="500" y="418" width="62" height="44" rx="4" fill="#e8e1d1" stroke="#2b3a4a" stroke-width="1.4"/>
+  <g stroke="#8a5a2b" stroke-width="3">
+    <line x1="507" y1="420" x2="507" y2="460"/>
+    <line x1="515" y1="420" x2="515" y2="460"/>
+    <line x1="523" y1="420" x2="523" y2="460"/>
+    <line x1="531" y1="420" x2="531" y2="460"/>
+    <line x1="539" y1="420" x2="539" y2="460"/>
+    <line x1="547" y1="420" x2="547" y2="460"/>
+    <line x1="555" y1="420" x2="555" y2="460"/>
+  </g>
+  <text x="531" y="404" class="s" text-anchor="middle">换向器 12 片</text>
+  <!-- 电刷 -->
+  <rect x="518" y="392" width="26" height="18" rx="3" fill="#4a4a4a" stroke="#1c2a3a" stroke-width="1.2"/>
+  <rect x="518" y="470" width="26" height="18" rx="3" fill="#4a4a4a" stroke="#1c2a3a" stroke-width="1.2"/>
+  <line x1="531" y1="392" x2="531" y2="360" class="wire"/>
+  <line x1="531" y1="488" x2="531" y2="520" class="wire"/>
+  <circle cx="531" cy="360" r="4" fill="#c0392b"/>
+  <circle cx="531" cy="520" r="4" fill="#1c2a3a"/>
+  <text x="558" y="364" class="xs red">+</text>
+  <text x="558" y="524" class="xs">−</text>
+  <text x="531" y="548" class="xs" text-anchor="middle">电刷 ×2 · 压力 0.5–1 N</text>
+
+  <!-- 手摇与增速 -->
+  <circle cx="120" cy="700" r="38" fill="none" stroke="#2b3a4a" stroke-width="2"/>
+  <circle cx="120" cy="700" r="8" fill="#2b3a4a"/>
+  <line x1="120" y1="700" x2="150" y2="672" stroke="#2b3a4a" stroke-width="3"/>
+  <line x1="150" y1="672" x2="168" y2="672" stroke="#8a5a2b" stroke-width="5" stroke-linecap="round"/>
+  <text x="120" y="758" class="s" text-anchor="middle">手摇 80–100 r/min</text>
+  <text x="220" y="700" class="s">→ 1:5 增速 →</text>
+  <text x="220" y="720" class="s">400–500 r/min</text>
+  <path d="M160 700 C 210 700 230 700 260 700" class="dash" marker-end="url(#arrow)"/>
+
+  <!-- 参数小表 -->
+  <rect x="50" y="790" width="560" height="62" rx="8" fill="#f1ecdf" stroke="#b9b09c"/>
+  <text x="62" y="812" class="s">估算：E ≈ 20 × Φ × N（V, Wb, r/min）</text>
+  <text x="62" y="832" class="s">Φ=1.5 mWb、N=450 → 空载 13.5 V；天然磁石 Φ≈0.3 mWb → 只有 2.7 V</text>
+
+  <!-- ================= B. 电路链 ================= -->
+  <rect x="650" y="96" width="330" height="774" rx="12" class="panel"/>
+  <text x="670" y="126" class="ptitle">B. 电路链</text>
+  <text x="670" y="148" class="s">换向器输出已是脉动直流，不需要整流桥</text>
+
+  <!-- 发电机符号 -->
+  <circle cx="815" cy="196" r="34" fill="#fffdf6" stroke="#2b3a4a" stroke-width="2"/>
+  <text x="815" y="203" class="h" text-anchor="middle">G</text>
+  <text x="815" y="250" class="s" text-anchor="middle">空载 9–18 V DC</text>
+
+  <line x1="815" y1="230" x2="815" y2="272" class="wire" marker-end="url(#arrow)"/>
+
+  <rect x="675" y="274" width="280" height="58" rx="7" class="box"/>
+  <text x="815" y="296" class="h" text-anchor="middle">滤波</text>
+  <text x="815" y="316" class="s" text-anchor="middle">4700–10000 µF / 25 V</text>
+
+  <line x1="815" y1="332" x2="815" y2="372" class="wire" marker-end="url(#arrow)"/>
+
+  <rect x="675" y="374" width="280" height="72" rx="7" class="box"/>
+  <text x="815" y="396" class="h" text-anchor="middle">稳压到 5.1 V</text>
+  <text x="815" y="416" class="s" text-anchor="middle">LM2596 降压模块</text>
+  <text x="815" y="434" class="s" text-anchor="middle">或 7805 + 散热片（输入 ≥7.5 V）</text>
+
+  <line x1="815" y1="446" x2="815" y2="486" class="wire" marker-end="url(#arrow)"/>
+
+  <rect x="675" y="488" width="280" height="54" rx="7" class="box"/>
+  <text x="815" y="510" class="h" text-anchor="middle">保险丝 1 A</text>
+  <text x="815" y="530" class="s" text-anchor="middle">防短路 · 限流</text>
+
+  <line x1="815" y1="542" x2="815" y2="582" class="wire" marker-end="url(#arrow)"/>
+
+  <rect x="675" y="584" width="280" height="86" rx="7" class="box" stroke="#c0392b" stroke-width="2"/>
+  <text x="815" y="608" class="h" text-anchor="middle">Type-C 母座</text>
+  <text x="815" y="628" class="s" text-anchor="middle">VBUS +5 V / GND 0 V</text>
+  <text x="815" y="646" class="s" text-anchor="middle">CC1 / CC2 各 56 kΩ 到 VBUS</text>
+  <text x="815" y="664" class="s" text-anchor="middle">四组 VBUS、四组 GND 全并</text>
+
+  <line x1="815" y1="670" x2="815" y2="710" class="wire" marker-end="url(#arrow)"/>
+
+  <rect x="675" y="712" width="280" height="54" rx="7" class="box"/>
+  <text x="815" y="734" class="h" text-anchor="middle">假负载测试</text>
+  <text x="815" y="754" class="s" text-anchor="middle">5.0–5.2 V → 再接手机</text>
+
+  <!-- 底线说明 -->
+  <rect x="670" y="790" width="290" height="62" rx="8" fill="#f1ecdf" stroke="#b9b09c"/>
+  <text x="682" y="812" class="s"><tspan class="red">红 = +5V</tspan> · <tspan>黑 = 0V</tspan></text>
+  <text x="682" y="832" class="s">口诀：先滤波、再稳压、后保险、最后手机</text>
+
+  <!-- ================= C. Type-C 引脚 ================= -->
+  <rect x="1000" y="96" width="410" height="774" rx="12" class="panel"/>
+  <text x="1020" y="126" class="ptitle">C. Type-C 母座引脚</text>
+  <text x="1020" y="148" class="s">正反插对称 · 供电只需 VBUS / GND / CC</text>
+
+  <!-- 母座外形 -->
+  <rect x="1030" y="176" width="350" height="96" rx="14" fill="#e9eef4" stroke="#2b3a4a" stroke-width="2"/>
+  <rect x="1046" y="192" width="318" height="64" rx="8" fill="#fffdf6" stroke="#8a7f6a"/>
+  <!-- 上排 A1..A12 -->
+  <g>
+    <rect x="1052" y="200" width="18" height="16" rx="2" fill="#1c2a3a"/>
+    <rect x="1076" y="200" width="18" height="16" rx="2" fill="#d9d9d9"/>
+    <rect x="1100" y="200" width="18" height="16" rx="2" fill="#d9d9d9"/>
+    <rect x="1124" y="200" width="18" height="16" rx="2" fill="#c0392b"/>
+    <rect x="1148" y="200" width="18" height="16" rx="2" fill="#1f5f9e"/>
+    <rect x="1172" y="200" width="18" height="16" rx="2" fill="#b9b09c"/>
+    <rect x="1196" y="200" width="18" height="16" rx="2" fill="#b9b09c"/>
+    <rect x="1220" y="200" width="18" height="16" rx="2" fill="#d9d9d9"/>
+    <rect x="1244" y="200" width="18" height="16" rx="2" fill="#c0392b"/>
+    <rect x="1268" y="200" width="18" height="16" rx="2" fill="#d9d9d9"/>
+    <rect x="1292" y="200" width="18" height="16" rx="2" fill="#d9d9d9"/>
+    <rect x="1316" y="200" width="18" height="16" rx="2" fill="#1c2a3a"/>
+  </g>
+  <!-- 下排 B12..B1（镜像） -->
+  <g>
+    <rect x="1052" y="232" width="18" height="16" rx="2" fill="#1c2a3a"/>
+    <rect x="1076" y="232" width="18" height="16" rx="2" fill="#d9d9d9"/>
+    <rect x="1100" y="232" width="18" height="16" rx="2" fill="#d9d9d9"/>
+    <rect x="1124" y="232" width="18" height="16" rx="2" fill="#c0392b"/>
+    <rect x="1148" y="232" width="18" height="16" rx="2" fill="#1f5f9e"/>
+    <rect x="1172" y="232" width="18" height="16" rx="2" fill="#b9b09c"/>
+    <rect x="1196" y="232" width="18" height="16" rx="2" fill="#b9b09c"/>
+    <rect x="1220" y="232" width="18" height="16" rx="2" fill="#d9d9d9"/>
+    <rect x="1244" y="232" width="18" height="16" rx="2" fill="#c0392b"/>
+    <rect x="1268" y="232" width="18" height="16" rx="2" fill="#d9d9d9"/>
+    <rect x="1292" y="232" width="18" height="16" rx="2" fill="#d9d9d9"/>
+    <rect x="1316" y="232" width="18" height="16" rx="2" fill="#1c2a3a"/>
+  </g>
+  <text x="1061" y="192" class="xs" text-anchor="middle">A1</text>
+  <text x="1133" y="192" class="xs" text-anchor="middle">A4</text>
+  <text x="1157" y="192" class="xs" text-anchor="middle">A5</text>
+  <text x="1253" y="192" class="xs" text-anchor="middle">A9</text>
+  <text x="1325" y="192" class="xs" text-anchor="middle">A12</text>
+  <text x="1061" y="262" class="xs" text-anchor="middle">B1</text>
+  <text x="1133" y="262" class="xs" text-anchor="middle">B4</text>
+  <text x="1157" y="262" class="xs" text-anchor="middle">B5</text>
+  <text x="1253" y="262" class="xs" text-anchor="middle">B9</text>
+  <text x="1325" y="262" class="xs" text-anchor="middle">B12</text>
+
+  <!-- 图例 -->
+  <rect x="1030" y="290" width="14" height="14" fill="#c0392b"/><text x="1052" y="302" class="s">VBUS = 正极 +5V</text>
+  <rect x="1200" y="290" width="14" height="14" fill="#1c2a3a"/><text x="1222" y="302" class="s">GND = 负极 0V</text>
+  <rect x="1030" y="314" width="14" height="14" fill="#1f5f9e"/><text x="1052" y="326" class="s">CC1 / CC2（56kΩ 上拉到 VBUS）</text>
+  <rect x="1200" y="314" width="14" height="14" fill="#b9b09c"/><text x="1222" y="326" class="s">D+ / D− / SBU（悬空）</text>
+
+  <!-- 接线表 -->
+  <rect x="1030" y="350" width="350" height="288" rx="8" fill="#f1ecdf" stroke="#b9b09c"/>
+  <text x="1044" y="374" class="h red">+5V 正极：VBUS</text>
+  <text x="1044" y="394" class="mono">A4 · A9 · B4 · B9</text>
+  <text x="1044" y="412" class="xs">四脚全部并联，经 1A 保险丝</text>
+
+  <text x="1044" y="440" class="h">0V 负极：GND</text>
+  <text x="1044" y="460" class="mono">A1 · A12 · B1 · B12</text>
+  <text x="1044" y="478" class="xs">四脚全部并联，接电源负极</text>
+
+  <text x="1044" y="506" class="h blue">CC 识别电阻</text>
+  <text x="1044" y="526" class="mono">A5 (CC1) → 56kΩ → VBUS</text>
+  <text x="1044" y="544" class="mono">B5 (CC2) → 56kΩ → VBUS</text>
+  <text x="1044" y="562" class="xs">56kΩ = 500mA；22kΩ = 1.5A；10kΩ = 3A</text>
+
+  <text x="1044" y="590" class="h">数据脚</text>
+  <text x="1044" y="610" class="mono">A6/B6 = D+，A7/B7 = D−</text>
+  <text x="1044" y="628" class="xs">只供电可悬空；短接 D+/D− 会请求更大电流</text>
+
+  <!-- 电阻示意 -->
+  <text x="1044" y="662" class="h blue">CC 上拉示意</text>
+  <line x1="1044" y1="682" x2="1360" y2="682" class="wireR"/>
+  <text x="1362" y="686" class="xs red">VBUS</text>
+  <line x1="1080" y1="682" x2="1080" y2="706" class="wire"/>
+  <path d="M1080 706 l8 0 l4 8 l8 -16 l8 16 l8 -16 l8 16 l4 -8 l8 0" fill="none" stroke="#1f5f9e" stroke-width="2"/>
+  <line x1="1136" y1="706" x2="1136" y2="730" class="wire"/>
+  <text x="1146" y="714" class="xs blue">56k</text>
+  <text x="1146" y="730" class="xs blue">CC1</text>
+  <line x1="1200" y1="682" x2="1200" y2="706" class="wire"/>
+  <path d="M1200 706 l8 0 l4 8 l8 -16 l8 16 l8 -16 l8 16 l4 -8 l8 0" fill="none" stroke="#1f5f9e" stroke-width="2"/>
+  <line x1="1256" y1="706" x2="1256" y2="730" class="wire"/>
+  <text x="1266" y="714" class="xs blue">56k</text>
+  <text x="1266" y="730" class="xs blue">CC2</text>
+
+  <!-- 警告 -->
+  <rect x="1030" y="748" width="350" height="100" rx="8" fill="#fbe9e7" stroke="#c0392b" stroke-width="1.5"/>
+  <text x="1044" y="772" class="h red">接线警告</text>
+  <text x="1044" y="792" class="s">只接一侧 VBUS/GND：Type-C 插反会断电</text>
+  <text x="1044" y="810" class="s">Type-C 2014 年才出现，母座和线只能用随身件</text>
+  <text x="1044" y="828" class="s">不要用线色判断正负，用万用表通断档实测</text>
+
+  <!-- 页脚 -->
+  <text x="36" y="888" class="xs">穿越者指南 · 求生指南「电与器」配套图纸 · 单位 mm · 低压直流，但电瓶与锂电池仍有起火风险</text>
+</svg>

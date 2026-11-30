@@ -1,0 +1,29 @@
+{
+  "id": "kiln",
+  "order": 44,
+  "title": "倒焰窑 · 纵剖结构",
+  "scale": "单位 m · 纵剖示意",
+  "intro": "火膛在窑室下方或前方，火焰先上后折，倒焰穿过坯体再经烟囱排出。窑室容积 1–2 m³，升温 ≤100℃/h 防裂；测温孔看火色判断温度，陶 950–1050℃，瓷 1250–1300℃。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='368' x2='720' y2='368'/><path class='td-p' style='fill:url(#__H__)' d='M150 330 L150 180 Q 150 120 220 108 Q 380 84 540 108 Q 610 120 610 180 L610 330 Z'/><path class='td-p td-paper-fill' d='M184 330 L184 190 Q 184 148 240 140 Q 380 120 520 140 Q 576 148 576 190 L576 330 Z'/><rect class='td-p td-soft' x='230' y='230' width='300' height='100'/><line class='td-t' x1='230' y1='250' x2='530' y2='250'/><line class='td-t' x1='230' y1='280' x2='530' y2='280'/><line class='td-t' x1='230' y1='310' x2='530' y2='310'/><rect class='td-p td-paper-fill' x='250' y='160' width='26' height='58'/><rect class='td-p td-paper-fill' x='300' y='160' width='26' height='58'/><rect class='td-p td-paper-fill' x='350' y='160' width='26' height='58'/><rect class='td-p td-paper-fill' x='400' y='160' width='26' height='58'/><rect class='td-p td-paper-fill' x='450' y='160' width='26' height='58'/><path class='td-p' style='fill:url(#__H__)' d='M230 330 L530 330 L530 356 L230 356 Z'/><path class='td-p td-paper-fill' d='M260 330 L500 330 L500 346 L260 346 Z'/><path class='td-p td-paper-fill' d='M150 300 L110 300 L110 340 L150 340 Z'/><path class='td-p td-paper-fill' d='M610 300 L650 300 L650 340 L610 340 Z'/><rect class='td-p td-paper-fill' x='350' y='84' width='60' height='24'/><path class='td-p td-paper-fill' d='M360 84 L360 40 L400 40 L400 84 Z'/><path class='td-t' d='M280 340 C 300 320 340 320 360 340'/><path class='td-t' d='M400 340 C 420 320 460 320 480 340'/><circle class='td-p td-paper-fill' cx='490' cy='190' r='9'/><circle class='td-p td-paper-fill' cx='490' cy='220' r='9'/>",
+  "callouts": [
+    { "no": 1, "x": 380, "y": 200, "tx": 380, "ty": 70 },
+    { "no": 2, "x": 300, "y": 342, "tx": 230, "ty": 398 },
+    { "no": 3, "x": 380, "y": 340, "tx": 440, "ty": 398 },
+    { "no": 4, "x": 380, "y": 54, "tx": 452, "ty": 40 },
+    { "no": 5, "x": 130, "y": 320, "tx": 90, "ty": 280 },
+    { "no": 6, "x": 490, "y": 205, "tx": 590, "ty": 220 }
+  ],
+  "parts": [
+    { "no": 1, "name": "窑室", "spec": "容积 1–2 m³，内壁耐火砖，拱顶或穹顶" },
+    { "no": 2, "name": "火膛", "spec": "烧柴/烧煤，火焰经火道进入窑室" },
+    { "no": 3, "name": "窑箅", "spec": "铸铁或耐火砖条，承坯并让火焰通过" },
+    { "no": 4, "name": "烟囱", "spec": "高 3–6 m，提供抽力；可加闸板调温" },
+    { "no": 5, "name": "窑门", "spec": "装坯/出窑开口，耐火砖封堵，留测温孔" },
+    { "no": 6, "name": "测温孔", "spec": "看火色或插热电偶，判断升温与保温" }
+  ],
+  "notes": [
+    "新窑先慢火烘 2–3 天去潮，否则第一窑就裂。",
+    "升温速率 ≤100℃/h；降温也要慢，急冷会炸坯。"
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "id": "norway-kingdom",
+  "monarchs": [
+    {
+      "name": "金发哈拉尔",
+      "title": "挪威国王",
+      "reignStart": 872,
+      "reignEnd": 930,
+      "eraNames": [],
+      "achievements": [
+        "872 年哈弗斯峡湾战役后统一挪威。",
+        "建立挪威王权与税收制度。"
+      ],
+      "evaluation": "挪威统一王国的奠基者。",
+      "note": "早期挪威王年多来自萨迦，含传说成分。"
+    },
+    {
+      "name": "奥拉夫二世",
+      "title": "挪威国王",
+      "reignStart": 1015,
+      "reignEnd": 1028,
+      "eraNames": [],
+      "achievements": [
+        "推动挪威基督教化。",
+        "1028 年被克努特大帝驱逐，1030 年战死。",
+        "被尊为挪威主保圣人。"
+      ],
+      "evaluation": "挪威宗教与国家认同的关键君主。"
+    },
+    {
+      "name": "哈拉尔三世",
+      "title": "挪威国王",
+      "reignStart": 1046,
+      "reignEnd": 1066,
+      "eraNames": [],
+      "achievements": [
+        "曾在拜占庭服役，1046 年回国即位。",
+        "1066 年斯坦福桥战役阵亡。"
+      ],
+      "evaluation": "维京时代最后一位强势挪威国王。"
+    },
+    {
+      "name": "斯韦雷",
+      "title": "挪威国王",
+      "reignStart": 1184,
+      "reignEnd": 1202,
+      "eraNames": [],
+      "achievements": [
+        "以内战崛起，建立挪威中央集权。",
+        "与教会冲突，强化王权。"
+      ],
+      "evaluation": "挪威内战时代的关键君主。"
+    },
+    {
+      "name": "哈康四世",
+      "title": "挪威国王",
+      "reignStart": 1217,
+      "reignEnd": 1263,
+      "eraNames": [],
+      "achievements": [
+        "结束挪威内战，建立稳定王权。",
+        "1263 年赫布里底战役后去世。"
+      ],
+      "evaluation": "挪威中世纪黄金时代的君主。"
+    },
+    {
+      "name": "玛格丽特一世",
+      "title": "挪威女王",
+      "reignStart": 1387,
+      "reignEnd": 1412,
+      "eraNames": [],
+      "achievements": [
+        "建立卡尔马联合，挪威与丹麦、瑞典共主。",
+        "维持挪威王位继承。"
+      ],
+      "evaluation": "卡尔马联合时期挪威的统治者。"
+    },
+    {
+      "name": "克里斯蒂安四世",
+      "title": "挪威国王",
+      "reignStart": 1588,
+      "reignEnd": 1648,
+      "eraNames": [],
+      "achievements": [
+        "推动挪威城市与矿业发展。",
+        "建立克里斯蒂安尼亚（奥斯陆）。"
+      ],
+      "evaluation": "丹挪联合时期挪威发展的推动者。"
+    },
+    {
+      "name": "弗雷德里克六世",
+      "title": "挪威国王",
+      "reignStart": 1808,
+      "reignEnd": 1814,
+      "eraNames": [],
+      "achievements": [
+        "拿破仑战争后《基尔条约》将挪威割让给瑞典。",
+        "挪威 1814 年制定宪法。"
+      ],
+      "evaluation": "挪威脱离丹麦前夜的君主。"
+    },
+    {
+      "name": "卡尔十四世·约翰",
+      "title": "挪威国王",
+      "reignStart": 1814,
+      "reignEnd": 1844,
+      "eraNames": [],
+      "achievements": [
+        "瑞典—挪威联合的挪威国王。",
+        "接受挪威 1814 年宪法。"
+      ],
+      "evaluation": "瑞典—挪威联合的开创者。"
+    },
+    {
+      "name": "奥斯卡二世",
+      "title": "挪威国王",
+      "reignStart": 1872,
+      "reignEnd": 1905,
+      "eraNames": [],
+      "achievements": [
+        "推动挪威工业化与议会政治。",
+        "1905 年挪威独立公投后联合解体。"
+      ],
+      "evaluation": "瑞典—挪威联合的末代君主。"
+    },
+    {
+      "name": "哈康七世",
+      "title": "挪威国王",
+      "reignStart": 1905,
+      "reignEnd": 1957,
+      "eraNames": [],
+      "achievements": [
+        "1905 年挪威独立后被选为国王。",
+        "二战期间流亡英国，领导抵抗运动。"
+      ],
+      "evaluation": "现代挪威独立与抵抗的象征。"
+    },
+    {
+      "name": "奥拉夫五世",
+      "title": "挪威国王",
+      "reignStart": 1957,
+      "reignEnd": 1991,
+      "eraNames": [],
+      "achievements": [
+        "推动挪威福利国家与石油经济。",
+        "深受国民爱戴。"
+      ],
+      "evaluation": "战后挪威现代国家的象征君主。"
+    },
+    {
+      "name": "哈拉尔五世",
+      "title": "挪威国王",
+      "reignStart": 1991,
+      "reignEnd": 2000,
+      "eraNames": [],
+      "achievements": [
+        "1991 年即位。",
+        "推动挪威国际人道主义形象。"
+      ],
+      "evaluation": "挪威当代君主。",
+      "note": "在位至今，本条按政权数据下限 2000 年截断。"
+    }
+  ]
+}

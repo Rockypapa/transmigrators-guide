@@ -1,0 +1,30 @@
+{
+  "id": "battery-voltaic",
+  "order": 36,
+  "title": "伏打电堆 · 结构",
+  "scale": "单位 cm · 剖视示意",
+  "intro": "铜片与锌片交替叠放，中间夹浸盐水的布，一组约 0.7–0.8 V；串联几十组可点亮小灯或驱动电报。盐水浓度 10–20%，布不能干，干了电压就掉。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='368' x2='720' y2='368'/><rect class='td-p td-paper-fill' x='250' y='112' width='220' height='228' rx='6'/><rect class='td-p' style='fill:url(#__H__)' x='270' y='132' width='180' height='12'/><rect class='td-p td-soft' x='270' y='144' width='180' height='8'/><rect class='td-p td-paper-fill' x='270' y='152' width='180' height='12'/><rect class='td-p' style='fill:url(#__H__)' x='270' y='164' width='180' height='12'/><rect class='td-p td-soft' x='270' y='176' width='180' height='8'/><rect class='td-p td-paper-fill' x='270' y='184' width='180' height='12'/><rect class='td-p' style='fill:url(#__H__)' x='270' y='196' width='180' height='12'/><rect class='td-p td-soft' x='270' y='208' width='180' height='8'/><rect class='td-p td-paper-fill' x='270' y='216' width='180' height='12'/><rect class='td-p' style='fill:url(#__H__)' x='270' y='228' width='180' height='12'/><rect class='td-p td-soft' x='270' y='240' width='180' height='8'/><rect class='td-p td-paper-fill' x='270' y='248' width='180' height='12'/><rect class='td-p' style='fill:url(#__H__)' x='270' y='260' width='180' height='12'/><rect class='td-p td-soft' x='270' y='272' width='180' height='8'/><rect class='td-p td-paper-fill' x='270' y='280' width='180' height='12'/><rect class='td-p' style='fill:url(#__H__)' x='270' y='292' width='180' height='12'/><rect class='td-p td-soft' x='270' y='304' width='180' height='8'/><rect class='td-p td-paper-fill' x='270' y='312' width='180' height='12'/><line class='td-p' x1='360' y1='132' x2='360' y2='96'/><circle class='td-p td-paper-fill' cx='360' cy='90' r='8'/><line class='td-p' x1='360' y1='324' x2='360' y2='356'/><circle class='td-p td-paper-fill' cx='360' cy='360' r='8'/><path class='td-t' d='M360 90 C 300 70 220 90 200 140'/><path class='td-t' d='M360 360 C 440 380 520 350 540 300'/><rect class='td-p td-paper-fill' x='570' y='120' width='90' height='18'/><rect class='td-p' style='fill:url(#__H__)' x='570' y='138' width='90' height='18'/><rect class='td-p td-soft' x='570' y='156' width='90' height='10'/><rect class='td-p td-paper-fill' x='570' y='166' width='90' height='18'/><rect class='td-p' style='fill:url(#__H__)' x='570' y='184' width='90' height='18'/><text class='td-txt td-txt-s' x='615' y='232' text-anchor='middle'>Cu / Zn / 布</text><line class='td-dim' x1='250' y1='350' x2='470' y2='350'/><text class='td-txt td-txt-s' x='360' y='382' text-anchor='middle'>叠层 20–60 组</text>",
+  "callouts": [
+    { "no": 1, "x": 300, "y": 138, "tx": 216, "ty": 118 },
+    { "no": 2, "x": 300, "y": 158, "tx": 216, "ty": 188 },
+    { "no": 3, "x": 300, "y": 148, "tx": 216, "ty": 252 },
+    { "no": 4, "x": 360, "y": 90, "tx": 360, "ty": 48 },
+    { "no": 5, "x": 360, "y": 250, "tx": 486, "ty": 290 },
+    { "no": 6, "x": 468, "y": 128, "tx": 540, "ty": 94 }
+  ],
+  "parts": [
+    { "no": 1, "name": "铜片", "spec": "直径 8–12 cm，厚 1–2 mm，表面洁净" },
+    { "no": 2, "name": "锌片", "spec": "与铜片同径，厚 1–2 mm，避免氧化层" },
+    { "no": 3, "name": "盐水布", "spec": "棉布浸 10–20% 食盐水，保持湿润" },
+    { "no": 4, "name": "接线端", "spec": "铜线接顶端铜片，锌端为负极" },
+    { "no": 5, "name": "叠层", "spec": "Cu/Zn/布循环叠放，20–60 组串联" },
+    { "no": 6, "name": "绝缘夹", "spec": "木架或玻璃缸固定，防止短路" }
+  ],
+  "notes": [
+    "右侧为 Cu/Zn/布 叠层放大，便于看清三明治结构。",
+    "布干了电压骤降；不用时拆开，铜锌接触会迅速腐蚀。",
+    "盐水会爬盐、腐蚀接线；端子要高于液面并擦干。"
+  ]
+}

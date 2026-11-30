@@ -1,0 +1,144 @@
+{
+  "id": "portugal-republic",
+  "monarchs": [
+    {
+      "name": "曼努埃尔·德·阿里亚加",
+      "title": "共和国总统",
+      "reignStart": 1911,
+      "reignEnd": 1915,
+      "eraNames": [],
+      "achievements": [
+        "葡萄牙第一共和国首任总统。",
+        "推动政教分离与共和制度。",
+        "任内政局动荡，多次更换内阁。"
+      ],
+      "evaluation": "葡萄牙共和国的开创者。",
+      "note": "共和国为共和政体，总统与总理为实际统治者；本条按总统与关键总理收录。"
+    },
+    {
+      "name": "特奥菲洛·布拉加",
+      "title": "共和国总统",
+      "reignStart": 1915,
+      "reignEnd": 1916,
+      "eraNames": [],
+      "achievements": [
+        "诗人与政治家，试图稳定第一共和国。",
+        "任内葡萄牙参加第一次世界大战。"
+      ],
+      "evaluation": "第一共和国动荡期的总统。"
+    },
+    {
+      "name": "西多尼奥·派斯",
+      "title": "共和国总统",
+      "reignStart": 1918,
+      "reignEnd": 1918,
+      "eraNames": [],
+      "achievements": [
+        "1917 年军事政变上台，实行威权统治。",
+        "1918 年被刺杀。"
+      ],
+      "evaluation": "第一共和国威权化尝试的代表。"
+    },
+    {
+      "name": "安东尼奥·卡莫纳",
+      "title": "共和国总统",
+      "reignStart": 1926,
+      "reignEnd": 1951,
+      "eraNames": [],
+      "achievements": [
+        "1926 年军事政变后掌权，1932 年建立「新国家」体制。",
+        "长期担任总统，实权逐渐让与萨拉查。",
+        "1951 年去世。"
+      ],
+      "evaluation": "葡萄牙威权体制的名义元首。"
+    },
+    {
+      "name": "安东尼奥·德·奥利维拉·萨拉查",
+      "title": "总理",
+      "reignStart": 1932,
+      "reignEnd": 1968,
+      "eraNames": [],
+      "achievements": [
+        "1932 年任总理，建立「新国家」威权体制。",
+        "推行经济稳定与殖民地维持政策。",
+        "1968 年因健康原因下台。"
+      ],
+      "evaluation": "葡萄牙历史上执政最久的威权领导人。"
+    },
+    {
+      "name": "马塞洛·卡埃塔诺",
+      "title": "总理",
+      "reignStart": 1968,
+      "reignEnd": 1974,
+      "eraNames": [],
+      "achievements": [
+        "继承萨拉查，试图有限自由化。",
+        "坚持殖民战争，1974 年康乃馨革命中被推翻。"
+      ],
+      "evaluation": "葡萄牙威权体制的末代总理。"
+    },
+    {
+      "name": "安东尼奥·德·斯皮诺拉",
+      "title": "共和国总统",
+      "reignStart": 1974,
+      "reignEnd": 1974,
+      "eraNames": [],
+      "achievements": [
+        "1974 年康乃馨革命后任总统。",
+        "主张温和路线，与左翼军人冲突，同年辞职。"
+      ],
+      "evaluation": "葡萄牙民主转型初期的过渡总统。"
+    },
+    {
+      "name": "弗朗西斯科·达科斯塔·戈麦斯",
+      "title": "共和国总统",
+      "reignStart": 1974,
+      "reignEnd": 1976,
+      "eraNames": [],
+      "achievements": [
+        "革命委员会时期总统。",
+        "推动非殖民化与制宪会议。"
+      ],
+      "evaluation": "葡萄牙民主转型的过渡元首。"
+    },
+    {
+      "name": "安东尼奥·拉马尔霍·埃亚内斯",
+      "title": "共和国总统",
+      "reignStart": 1976,
+      "reignEnd": 1986,
+      "eraNames": [],
+      "achievements": [
+        "首任民选总统。",
+        "推动民主巩固与加入欧共体谈判。",
+        "两届任期。"
+      ],
+      "evaluation": "葡萄牙民主制度巩固的关键总统。"
+    },
+    {
+      "name": "马里奥·苏亚雷斯",
+      "title": "共和国总统",
+      "reignStart": 1986,
+      "reignEnd": 1996,
+      "eraNames": [],
+      "achievements": [
+        "推动葡萄牙加入欧洲共同体（1986）。",
+        "两届总统，强化民主与欧洲一体化。"
+      ],
+      "evaluation": "葡萄牙欧洲化与民主巩固的代表。"
+    },
+    {
+      "name": "若热·桑帕约",
+      "title": "共和国总统",
+      "reignStart": 1996,
+      "reignEnd": 2000,
+      "eraNames": [],
+      "achievements": [
+        "1996 年当选总统。",
+        "推动社会团结与东帝汶独立外交。",
+        "2006 年卸任。"
+      ],
+      "evaluation": "葡萄牙现代共和国的稳健元首。",
+      "note": "任期至 2006 年，本条按政权数据下限 2000 年截断。"
+    }
+  ]
+}

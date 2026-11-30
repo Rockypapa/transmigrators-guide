@@ -1,0 +1,29 @@
+{
+  "id": "threshing",
+  "order": 8,
+  "title": "风选扇车 · 侧视结构",
+  "scale": "单位 cm · 侧视示意（风扇与筛箱）",
+  "intro": "脱粒后的混合物从上方喂入，风扇横吹，轻壳糠秕被吹到后端，饱粒从前口落下。风门开度与摇速决定分级：风太大把粮吹走，风太小糠吹不净。没有扇车时，用簸箕顺风扬场也能做，只是慢。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='368' x2='720' y2='368'/><path class='td-p td-paper-fill' d='M110 340 L110 230 L290 230 L290 340 Z'/><circle class='td-p' cx='200' cy='285' r='54'/><circle class='td-t' cx='200' cy='285' r='44'/><line class='td-t' x1='200' y1='241' x2='200' y2='329'/><line class='td-t' x1='156' y1='285' x2='244' y2='285'/><line class='td-t' x1='169' y1='254' x2='231' y2='316'/><line class='td-t' x1='231' y1='254' x2='169' y2='316'/><path class='td-p' d='M254 285 L330 285'/><path class='td-p td-paper-fill' d='M330 275 L344 275 L344 295 L330 295 Z'/><line class='td-t' x1='344' y1='285' x2='368' y2='285'/><path class='td-p td-paper-fill' d='M320 110 L450 110 L486 190 L284 190 Z'/><rect class='td-p td-paper-fill' x='330' y='190' width='92' height='12'/><path class='td-p td-paper-fill' d='M284 202 L486 202 L540 340 L230 340 Z'/><path class='td-t' d='M286 240 L484 240'/><path class='td-p' d='M234 340 L196 360'/><circle class='td-p td-paper-fill' cx='188' cy='362' r='4'/><circle class='td-p td-paper-fill' cx='202' cy='362' r='4'/><path class='td-p' d='M540 300 L604 320'/><path class='td-w' d='M480 256 C 508 246 538 266 568 256'/><path class='td-w' d='M480 286 C 512 276 544 296 574 286'/><path class='td-w' d='M480 316 C 510 306 540 326 570 316'/>",
+  "callouts": [
+    { "no": 1, "x": 200, "y": 285, "tx": 92, "ty": 162 },
+    { "no": 2, "x": 352, "y": 285, "tx": 404, "ty": 372 },
+    { "no": 3, "x": 386, "y": 146, "tx": 386, "ty": 72 },
+    { "no": 4, "x": 376, "y": 196, "tx": 500, "ty": 158 },
+    { "no": 5, "x": 244, "y": 344, "tx": 146, "ty": 400 },
+    { "no": 6, "x": 566, "y": 306, "tx": 650, "ty": 352 }
+  ],
+  "parts": [
+    { "no": 1, "name": "风扇", "spec": "木轴 4–6 叶，直径 80–110 cm，装在风道内" },
+    { "no": 2, "name": "摇柄", "spec": "曲柄半径 25–35 cm，一人匀速摇动" },
+    { "no": 3, "name": "喂料斗", "spec": "上口约 100×60 cm，下口有插板控制流量" },
+    { "no": 4, "name": "风门", "spec": "调节板，按籽粒大小控制风量" },
+    { "no": 5, "name": "前出粮口", "spec": "饱粒在此落下，接箩筐或麻袋" },
+    { "no": 6, "name": "后出糠口", "spec": "轻壳与糠秕被吹到后端，另接布袋" }
+  ],
+  "notes": [
+    "先空转试风，再用一小把谷子调风门；籽粒被吹走就是风太大。",
+    "轴承处加木蜡或动物脂，摇起来轻，转速才稳。"
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "tuhuoqiang",
+  "order": 5,
+  "title": "突火枪 · 剖视结构",
+  "scale": "单位 cm · 纵剖示意",
+  "intro": "一根巨竹就是枪管：后段填火药，前段装子窠（碎瓷、铁砂），火捻从竹壁的孔里引出。点燃后燃气把子窠整束推出去，射程 30–100 步，响声与火光本身就是武器的一半。竹管必须选直、壁厚、无裂纹的老竹，外面加箍防炸膛。",
+  "view": "0 0 760 420",
+  "body": "<path class='td-p' style='fill:url(#__H__)' d='M200 182 L560 182 L560 195 L200 195 Z'/><path class='td-p' style='fill:url(#__H__)' d='M200 265 L560 265 L560 278 L200 278 Z'/><line class='td-t' x1='300' y1='182' x2='300' y2='195'/><line class='td-t' x1='300' y1='265' x2='300' y2='278'/><line class='td-t' x1='400' y1='182' x2='400' y2='195'/><line class='td-t' x1='400' y1='265' x2='400' y2='278'/><line class='td-t' x1='500' y1='182' x2='500' y2='195'/><line class='td-t' x1='500' y1='265' x2='500' y2='278'/><path class='td-p' style='fill:url(#__H__)' d='M404 196 L540 196 L540 264 L404 264 Z'/><circle class='td-p td-paper-fill' cx='232' cy='230' r='7'/><circle class='td-p td-paper-fill' cx='266' cy='230' r='7'/><circle class='td-p td-paper-fill' cx='300' cy='230' r='7'/><circle class='td-p td-paper-fill' cx='334' cy='230' r='7'/><circle class='td-p td-paper-fill' cx='368' cy='230' r='7'/><rect class='td-p td-paper-fill' x='274' y='176' width='13' height='25' rx='2'/><rect class='td-p td-paper-fill' x='274' y='259' width='13' height='25' rx='2'/><rect class='td-p td-paper-fill' x='374' y='176' width='13' height='25' rx='2'/><rect class='td-p td-paper-fill' x='374' y='259' width='13' height='25' rx='2'/><rect class='td-p td-paper-fill' x='474' y='176' width='13' height='25' rx='2'/><rect class='td-p td-paper-fill' x='474' y='259' width='13' height='25' rx='2'/><path class='td-t' d='M460 182 C 450 162 470 148 460 128'/><path class='td-p td-paper-fill' d='M558 206 L700 214 L700 246 L558 254 Z'/><line class='td-t' x1='560' y1='206' x2='560' y2='254'/><line class='td-t' x1='600' y1='230' x2='690' y2='230'/><line class='td-dim' x1='200' y1='284' x2='200' y2='372'/><line class='td-dim' x1='700' y1='252' x2='700' y2='372'/><line class='td-dim' x1='200' y1='372' x2='700' y2='372' marker-start='url(#__A__)' marker-end='url(#__A__)'/><text class='td-txt td-txt-s' x='450' y='398' text-anchor='middle'>全长 90–120</text>",
+  "callouts": [
+    {
+      "no": 1,
+      "x": 250,
+      "y": 278,
+      "tx": 250,
+      "ty": 342
+    },
+    {
+      "no": 2,
+      "x": 300,
+      "y": 184,
+      "tx": 300,
+      "ty": 112
+    },
+    {
+      "no": 3,
+      "x": 470,
+      "y": 230,
+      "tx": 520,
+      "ty": 342
+    },
+    {
+      "no": 4,
+      "x": 334,
+      "y": 230,
+      "tx": 356,
+      "ty": 342
+    },
+    {
+      "no": 5,
+      "x": 458,
+      "y": 140,
+      "tx": 392,
+      "ty": 96
+    },
+    {
+      "no": 6,
+      "x": 640,
+      "y": 230,
+      "tx": 660,
+      "ty": 328
+    }
+  ],
+  "parts": [
+    {
+      "no": 1,
+      "name": "巨竹管",
+      "spec": "三年生毛竹，长 90–120、内径 3–5、壁厚 1.2–2；必须直、无裂纹、无虫孔"
+    },
+    {
+      "no": 2,
+      "name": "竹节 / 竹箍",
+      "spec": "节间每隔 25–30 一道麻绳或藤箍，浸桐油；炸膛多数从节间裂开"
+    },
+    {
+      "no": 3,
+      "name": "火药",
+      "spec": "硝 75 : 硫 10 : 炭 15，研细拌匀；每发 30–60 g，装药后轻压实"
+    },
+    {
+      "no": 4,
+      "name": "子窠",
+      "spec": "碎瓷片、铁砂、石子，径 5–10 mm；与药之间用薄纸隔开，防止受潮"
+    },
+    {
+      "no": 5,
+      "name": "火捻",
+      "spec": "棉纸卷硝水晒干，插入竹壁引火孔；孔位距尾端 10–15，平时塞木塞"
+    },
+    {
+      "no": 6,
+      "name": "木柄",
+      "spec": "硬木，长 30–40、径 5–7；插入竹尾 10–12 并用销钉锁死"
+    }
+  ],
+  "notes": [
+    "竹管只能一次性或数次使用：每放 3–5 发必须检查内壁，出现纵向裂纹立即报废。",
+    "装药过实、子窠过密都会炸膛。古人用「爆而不裂」为标准，宁可打不远。",
+    "雨天火药吸潮失效——这既是缺陷，也是南宋军队普遍配发的原因之一（便宜、可大量造）。"
+  ]
+}

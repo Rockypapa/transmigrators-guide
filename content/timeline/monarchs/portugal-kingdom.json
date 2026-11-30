@@ -1,0 +1,258 @@
+{
+  "id": "portugal-kingdom",
+  "monarchs": [
+    {
+      "name": "阿方索一世",
+      "title": "葡萄牙国王",
+      "reignStart": 1139,
+      "reignEnd": 1185,
+      "eraNames": [],
+      "achievements": [
+        "1139 年奥里基战役后称王，建立葡萄牙王国。",
+        "1147 年收复里斯本，驱逐摩尔人。",
+        "被教宗承认为独立王国。"
+      ],
+      "evaluation": "葡萄牙王国的开国君主。"
+    },
+    {
+      "name": "桑乔一世",
+      "title": "葡萄牙国王",
+      "reignStart": 1185,
+      "reignEnd": 1211,
+      "eraNames": [],
+      "achievements": [
+        "推动收复失地运动向南推进。",
+        "建立葡萄牙早期城市自治制度。"
+      ],
+      "evaluation": "葡萄牙早期扩张的君主。"
+    },
+    {
+      "name": "迪尼什一世",
+      "title": "葡萄牙国王",
+      "reignStart": 1279,
+      "reignEnd": 1325,
+      "eraNames": [],
+      "achievements": [
+        "推动农业、矿业与海洋贸易。",
+        "1290 年创建葡萄牙第一所大学。",
+        "被称为「农夫国王」。"
+      ],
+      "evaluation": "葡萄牙国家建设与文化发展的奠基者。"
+    },
+    {
+      "name": "若昂一世",
+      "title": "葡萄牙国王",
+      "reignStart": 1385,
+      "reignEnd": 1433,
+      "eraNames": [],
+      "achievements": [
+        "1385 年阿尔茹巴罗塔战役击败卡斯蒂利亚，建立阿维斯王朝。",
+        "与英国签订《温莎条约》，建立长期同盟。",
+        "支持航海探索，攻占休达。"
+      ],
+      "evaluation": "葡萄牙海洋扩张的开创者。"
+    },
+    {
+      "name": "杜阿尔特一世",
+      "title": "葡萄牙国王",
+      "reignStart": 1433,
+      "reignEnd": 1438,
+      "eraNames": [],
+      "achievements": [
+        "继续非洲探险与休达防御。",
+        "在位短暂，其死引发摄政危机。"
+      ],
+      "evaluation": "葡萄牙航海扩张的过渡君主。"
+    },
+    {
+      "name": "阿方索五世",
+      "title": "葡萄牙国王",
+      "reignStart": 1438,
+      "reignEnd": 1481,
+      "eraNames": [],
+      "achievements": [
+        "征服丹吉尔、阿尔卡塞尔·塞格尔等北非据点。",
+        "被称为「非洲人」。",
+        "推动大西洋岛屿殖民。"
+      ],
+      "evaluation": "葡萄牙非洲扩张的代表君主。"
+    },
+    {
+      "name": "若昂二世",
+      "title": "葡萄牙国王",
+      "reignStart": 1481,
+      "reignEnd": 1495,
+      "eraNames": [],
+      "achievements": [
+        "1488 年迪亚士绕过好望角。",
+        "1494 年与西班牙签订《托德西利亚斯条约》，划分殖民势力范围。",
+        "被称为「完美君主」。"
+      ],
+      "evaluation": "葡萄牙通往印度航路的关键奠基者。"
+    },
+    {
+      "name": "曼努埃尔一世",
+      "title": "葡萄牙国王",
+      "reignStart": 1495,
+      "reignEnd": 1521,
+      "eraNames": [],
+      "achievements": [
+        "1498 年达·伽马抵达印度，开辟东方航路。",
+        "1500 年卡布拉尔抵达巴西。",
+        "葡萄牙帝国达到鼎盛，里斯本成为全球贸易中心。"
+      ],
+      "evaluation": "葡萄牙海洋帝国的黄金时代君主。"
+    },
+    {
+      "name": "若昂三世",
+      "title": "葡萄牙国王",
+      "reignStart": 1521,
+      "reignEnd": 1557,
+      "eraNames": [],
+      "achievements": [
+        "推动巴西殖民与印度贸易。",
+        "1536 年引入宗教裁判所。",
+        "支持耶稣会传教。"
+      ],
+      "evaluation": "葡萄牙帝国制度化的君主。"
+    },
+    {
+      "name": "塞巴斯蒂昂",
+      "title": "葡萄牙国王",
+      "reignStart": 1557,
+      "reignEnd": 1578,
+      "eraNames": [],
+      "achievements": [
+        "亲政后热衷十字军远征。",
+        "1578 年三王战役中战死，无嗣，引发王位危机。"
+      ],
+      "evaluation": "葡萄牙帝国由盛转衰的转折点。"
+    },
+    {
+      "name": "若昂四世",
+      "title": "葡萄牙国王",
+      "reignStart": 1640,
+      "reignEnd": 1656,
+      "eraNames": [],
+      "achievements": [
+        "1640 年领导葡萄牙脱离西班牙独立，建立布拉干萨王朝。",
+        "恢复葡萄牙王权与殖民地。"
+      ],
+      "evaluation": "葡萄牙复国与布拉干萨王朝的开创者。"
+    },
+    {
+      "name": "若昂五世",
+      "title": "葡萄牙国王",
+      "reignStart": 1706,
+      "reignEnd": 1750,
+      "eraNames": [],
+      "achievements": [
+        "巴西黄金推动葡萄牙宫廷奢华。",
+        "大兴土木，修建马夫拉宫。",
+        "加强王权与宗教权威。"
+      ],
+      "evaluation": "葡萄牙绝对君主制的代表。"
+    },
+    {
+      "name": "若泽一世",
+      "title": "葡萄牙国王",
+      "reignStart": 1750,
+      "reignEnd": 1777,
+      "eraNames": [],
+      "achievements": [
+        "重用庞巴尔侯爵，推行启蒙改革。",
+        "1755 年里斯本大地震后重建城市。",
+        "驱逐耶稣会，改革教育与经济。"
+      ],
+      "evaluation": "葡萄牙启蒙专制的代表时期。"
+    },
+    {
+      "name": "玛丽亚一世",
+      "title": "葡萄牙女王",
+      "reignStart": 1777,
+      "reignEnd": 1816,
+      "eraNames": [],
+      "achievements": [
+        "首位葡萄牙女王。",
+        "晚年精神失常，由儿子若昂摄政。",
+        "拿破仑入侵时王室迁往巴西。"
+      ],
+      "evaluation": "葡萄牙王室迁巴西时期的君主。",
+      "note": "1792 年后由若昂摄政；1816 年去世。"
+    },
+    {
+      "name": "若昂六世",
+      "title": "葡萄牙国王",
+      "reignStart": 1816,
+      "reignEnd": 1826,
+      "eraNames": [],
+      "achievements": [
+        "1808–1821 年驻巴西，1815 年建立葡萄牙—巴西—阿尔加维联合王国。",
+        "1821 年返回葡萄牙，接受立宪制。",
+        "1825 年承认巴西独立。"
+      ],
+      "evaluation": "葡萄牙帝国转型期的君主。"
+    },
+    {
+      "name": "玛丽亚二世",
+      "title": "葡萄牙女王",
+      "reignStart": 1826,
+      "reignEnd": 1853,
+      "eraNames": [],
+      "achievements": [
+        "经历自由战争，确立立宪君主制。",
+        "推动教育、公共卫生与交通现代化。"
+      ],
+      "evaluation": "葡萄牙自由主义的胜利象征。",
+      "note": "1834 年前经历内战与摄政。"
+    },
+    {
+      "name": "佩德罗五世",
+      "title": "葡萄牙国王",
+      "reignStart": 1853,
+      "reignEnd": 1861,
+      "eraNames": [],
+      "achievements": [
+        "推动铁路与公共教育。",
+        "霍乱流行中去世。"
+      ],
+      "evaluation": "葡萄牙现代化改革的推动者。"
+    },
+    {
+      "name": "路易斯一世",
+      "title": "葡萄牙国王",
+      "reignStart": 1861,
+      "reignEnd": 1889,
+      "eraNames": [],
+      "achievements": [
+        "推动文化事业与海洋研究。",
+        "葡萄牙非洲殖民扩张。"
+      ],
+      "evaluation": "葡萄牙立宪君主制稳定期的君主。"
+    },
+    {
+      "name": "卡洛斯一世",
+      "title": "葡萄牙国王",
+      "reignStart": 1889,
+      "reignEnd": 1908,
+      "eraNames": [],
+      "achievements": [
+        "面临共和运动与财政危机。",
+        "1908 年在里斯本被共和派刺杀。"
+      ],
+      "evaluation": "葡萄牙君主制危机的象征。"
+    },
+    {
+      "name": "曼努埃尔二世",
+      "title": "葡萄牙国王",
+      "reignStart": 1908,
+      "reignEnd": 1910,
+      "eraNames": [],
+      "achievements": [
+        "末代葡萄牙国王。",
+        "1910 年十月革命后被废，葡萄牙共和国建立。"
+      ],
+      "evaluation": "葡萄牙君主制的终结者。"
+    }
+  ]
+}

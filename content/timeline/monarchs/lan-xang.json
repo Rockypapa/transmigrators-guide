@@ -1,0 +1,311 @@
+{
+  "id": "lan-xang",
+  "monarchs": [
+    {
+      "name": "法昂",
+      "title": "国王",
+      "reignStart": 1354,
+      "reignEnd": 1373,
+      "eraNames": [],
+      "achievements": [
+        "1354 年统一老挝诸邦，建立澜沧王国（「百万大象之国」）。",
+        "引入上座部佛教，迎请柬埔寨高僧与佛经，奠定老挝佛教国家基础。",
+        "定都琅勃拉邦，建立中央集权与法典。"
+      ],
+      "evaluation": "老挝历史上第一个统一王国的建立者，其佛教政策塑造了老挝文化认同。",
+      "events": [
+        { "year": 1354, "title": "建立澜沧王国", "note": "法昂统一老挝，定都琅勃拉邦。" }
+      ]
+    },
+    {
+      "name": "桑森泰",
+      "title": "国王",
+      "reignStart": 1373,
+      "reignEnd": 1416,
+      "eraNames": [],
+      "achievements": [
+        "法昂之子，统治四十余年，稳定王国政局。",
+        "整顿行政与军事，加强对地方领主的控制。",
+        "发展农业与贸易，澜沧国力增强。"
+      ],
+      "evaluation": "澜沧王国的巩固者，其长期统治使王国从征服转向治理。"
+    },
+    {
+      "name": "兰坎登",
+      "title": "国王",
+      "reignStart": 1416,
+      "reignEnd": 1428,
+      "eraNames": [],
+      "achievements": [
+        "桑森泰之子，维持与越南、暹罗的和平关系。",
+        "推动佛教寺院建设。"
+      ],
+      "evaluation": "守成君主，其治世较为平稳。"
+    },
+    {
+      "name": "蓬玛塔",
+      "title": "国王",
+      "reignStart": 1428,
+      "reignEnd": 1429,
+      "eraNames": [],
+      "achievements": [
+        "兰坎登之子，即位后即陷入王族内争。",
+        "在位一年被谋杀。"
+      ],
+      "evaluation": "澜沧王位争夺期的短命君主。"
+    },
+    {
+      "name": "尤空",
+      "title": "国王",
+      "reignStart": 1429,
+      "reignEnd": 1430,
+      "eraNames": [],
+      "achievements": [
+        "以政变夺位，统治不到一年。",
+        "被地方贵族推翻。"
+      ],
+      "evaluation": "短命篡位者，其治世显示澜沧王权的脆弱。"
+    },
+    {
+      "name": "空坎",
+      "title": "国王",
+      "reignStart": 1430,
+      "reignEnd": 1432,
+      "eraNames": [],
+      "achievements": [
+        "王族内争中的过渡君主。",
+        "在位两年即被废黜。"
+      ],
+      "evaluation": "澜沧「混乱时代」的君主之一。"
+    },
+    {
+      "name": "坎登",
+      "title": "国王",
+      "reignStart": 1432,
+      "reignEnd": 1432,
+      "eraNames": [],
+      "achievements": [
+        "在位仅数月，王位更替频繁。",
+        "其治世反映澜沧宫廷的激烈斗争。"
+      ],
+      "evaluation": "短命君主，澜沧进入长达十年的内乱。"
+    },
+    {
+      "name": "卢赛",
+      "title": "国王",
+      "reignStart": 1432,
+      "reignEnd": 1433,
+      "eraNames": [],
+      "achievements": [
+        "在内乱中即位，依靠权臣支持。",
+        "在位一年被推翻。"
+      ],
+      "evaluation": "过渡性君主。"
+    },
+    {
+      "name": "凯布阿班",
+      "title": "国王",
+      "reignStart": 1433,
+      "reignEnd": 1436,
+      "eraNames": [],
+      "achievements": [
+        "结束短暂内乱，恢复王位继承秩序。",
+        "加强中央对地方的控制。"
+      ],
+      "evaluation": "力图稳定政局的君主。"
+    },
+    {
+      "name": "坎蓬",
+      "title": "国王",
+      "reignStart": 1436,
+      "reignEnd": 1441,
+      "eraNames": [],
+      "achievements": [
+        "继续整顿内政，恢复国力。",
+        "为猜也查卡帕的长期统治奠定基础。"
+      ],
+      "evaluation": "守成君主，其治世使澜沧走出内乱。"
+    },
+    {
+      "name": "猜也查卡帕",
+      "title": "国王",
+      "reignStart": 1441,
+      "reignEnd": 1479,
+      "eraNames": [],
+      "achievements": [
+        "在位近四十年，澜沧进入稳定发展期。",
+        "与越南黎朝、暹罗阿瑜陀耶保持外交关系。",
+        "推动佛教与国家行政制度的发展。"
+      ],
+      "evaluation": "澜沧中期最重要的君主之一，其长期统治带来和平与繁荣。",
+      "note": "越南史籍称其为「摩诃·富·罗阇」，曾与黎圣宗发生冲突。"
+    },
+    {
+      "name": "苏瓦纳班朗",
+      "title": "国王",
+      "reignStart": 1479,
+      "reignEnd": 1485,
+      "eraNames": [],
+      "achievements": [
+        "即位后抵御越南黎圣宗的入侵。",
+        "维护澜沧独立，但国力受损。"
+      ],
+      "evaluation": "在越南扩张压力下维持王国存续的君主。",
+      "events": [
+        { "year": 1479, "title": "越南入侵", "note": "黎圣宗攻入琅勃拉邦，澜沧迁都避战。" }
+      ]
+    },
+    {
+      "name": "拉森泰",
+      "title": "国王",
+      "reignStart": 1485,
+      "reignEnd": 1495,
+      "eraNames": [],
+      "achievements": [
+        "恢复国力，重建都城。",
+        "与越南恢复朝贡关系，换取和平。"
+      ],
+      "evaluation": "战后重建的君主。"
+    },
+    {
+      "name": "松普",
+      "title": "国王",
+      "reignStart": 1495,
+      "reignEnd": 1500,
+      "eraNames": [],
+      "achievements": [
+        "在位期间政局稳定。",
+        "加强佛教寺院建设。"
+      ],
+      "evaluation": "守成君主。"
+    },
+    {
+      "name": "维苏纳腊",
+      "title": "国王",
+      "reignStart": 1500,
+      "reignEnd": 1520,
+      "eraNames": [],
+      "achievements": [
+        "推动上座部佛教复兴，修建维苏寺（Wat Visoun）。",
+        "加强与暹罗、越南的贸易与外交。",
+        "为澜沧文化黄金时代奠定基础。"
+      ],
+      "evaluation": "澜沧佛教与文化建设的重要君主。"
+    },
+    {
+      "name": "波提萨拉腊",
+      "title": "国王",
+      "reignStart": 1520,
+      "reignEnd": 1547,
+      "eraNames": [],
+      "achievements": [
+        "澜沧黄金时代的君主，推崇佛教，禁止鬼神崇拜。",
+        "与暹罗阿瑜陀耶联姻，提升澜沧区域地位。",
+        "营建万象，加强对湄公河中游的控制。"
+      ],
+      "evaluation": "澜沧最著名的君主之一，其宗教与外交政策影响深远。",
+      "events": [
+        { "year": 1520, "title": "营建万象", "note": "万象逐渐成为澜沧政治中心之一。" }
+      ]
+    },
+    {
+      "name": "赛塔提拉",
+      "title": "国王",
+      "reignStart": 1547,
+      "reignEnd": 1571,
+      "eraNames": [],
+      "achievements": [
+        "波提萨拉腊之子，曾为清迈国王，后兼领澜沧。",
+        "抵抗缅甸东吁王朝入侵，1548 年击退缅军。",
+        "1563 年迁都万象，以加强对湄公河中游的防御。",
+        "修建塔銮（Pha That Luang），成为老挝国家象征。"
+      ],
+      "evaluation": "澜沧民族英雄，其抗缅与佛教建设使其成为老挝最受尊崇的君主。",
+      "events": [
+        { "year": 1548, "title": "击退缅军", "note": "澜沧成功抵御东吁王朝入侵。" },
+        { "year": 1563, "title": "迁都万象", "note": "政治中心南移，便于抵御缅甸。" },
+        { "year": 1566, "title": "修建塔銮", "note": "万象塔銮成为老挝佛教象征。" }
+      ]
+    },
+    {
+      "name": "森苏林",
+      "title": "国王",
+      "reignStart": 1571,
+      "reignEnd": 1575,
+      "eraNames": [],
+      "achievements": [
+        "赛塔提拉之弟，即位后面对缅甸再度入侵。",
+        "1575 年万象陷落，澜沧沦为缅甸属国。"
+      ],
+      "evaluation": "亡国危机中的君主，其治世标志澜沧进入缅甸宗主权下。"
+    },
+    {
+      "name": "沃拉旺",
+      "title": "国王",
+      "reignStart": 1575,
+      "reignEnd": 1579,
+      "eraNames": [],
+      "achievements": [
+        "由缅甸扶植即位，统治期间澜沧受制于东吁王朝。",
+        "试图维持佛教与传统制度。"
+      ],
+      "evaluation": "缅甸宗主权下的傀儡君主。"
+    },
+    {
+      "name": "森苏林",
+      "title": "国王",
+      "reignStart": 1579,
+      "reignEnd": 1582,
+      "eraNames": [],
+      "achievements": [
+        "复位后继续在缅甸与暹罗之间周旋。",
+        "1582 年去世，澜沧再度陷入继承危机。"
+      ],
+      "evaluation": "力图维持王国独立的复辟君主。",
+      "note": "1571–1575 年曾首次在位。"
+    },
+    {
+      "name": "南塔拉",
+      "title": "国王",
+      "reignStart": 1582,
+      "reignEnd": 1583,
+      "eraNames": [],
+      "achievements": [
+        "年幼即位，由权臣摄政。",
+        "在位一年被废，澜沧进入长期分裂。"
+      ],
+      "evaluation": "澜沧分裂前的最后一位幼主。"
+    },
+    {
+      "name": "苏里亚旺萨",
+      "title": "国王",
+      "reignStart": 1637,
+      "reignEnd": 1694,
+      "eraNames": [],
+      "achievements": [
+        "结束长期内乱，重建澜沧统一。",
+        "在位半个多世纪，澜沧进入政治稳定与文化繁荣期。",
+        "与荷兰东印度公司建立贸易关系，老挝见于欧洲文献。"
+      ],
+      "evaluation": "澜沧后期最伟大的君主，其治世被称为老挝的「黄金时代」。",
+      "note": "1583–1637 年间澜沧王统记载残缺，本世系略去该段。"
+    },
+    {
+      "name": "赛塔提拉二世",
+      "title": "国王",
+      "reignStart": 1700,
+      "reignEnd": 1707,
+      "eraNames": [],
+      "achievements": [
+        "苏里亚旺萨之孙，在越南支持下争夺王位。",
+        "1707 年澜沧正式分裂为琅勃拉邦、万象、占巴塞三国。",
+        "本人统治万象王国，澜沧统一王国终结。"
+      ],
+      "evaluation": "澜沧末代统一君主，其治世标志老挝进入三国并立时期。",
+      "events": [
+        { "year": 1707, "title": "澜沧分裂", "note": "王国分为琅勃拉邦、万象、占巴塞。" }
+      ],
+      "note": "1694–1700 年澜沧王位空悬，贵族与邻国各自拥立。"
+    }
+  ]
+}

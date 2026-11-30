@@ -1,0 +1,191 @@
+{
+  "id": "xiongnu",
+  "monarchs": [
+    {
+      "name": "头曼单于",
+      "title": "单于",
+      "reignStart": -220,
+      "reignEnd": -209,
+      "eraNames": [],
+      "achievements": [
+        "匈奴第一个有记载的最高首领，统一蒙古高原诸部。",
+        "与秦朝对峙，修筑头曼城。",
+        "被其子冒顿弑杀。"
+      ],
+      "evaluation": "匈奴国家的奠基者，其即位年为约数。",
+      "note": "即位年不详，此处为约数。"
+    },
+    {
+      "name": "冒顿单于",
+      "title": "单于",
+      "reignStart": -209,
+      "reignEnd": -174,
+      "eraNames": [],
+      "achievements": [
+        "弑父自立，建立匈奴帝国。",
+        "东灭东胡，西破月氏，控制西域与蒙古高原。",
+        "前 200 年白登之围围困汉高祖，迫使汉朝和亲。"
+      ],
+      "evaluation": "匈奴最著名的单于，其军事扩张奠定草原帝国规模。"
+    },
+    {
+      "name": "老上单于",
+      "title": "单于",
+      "reignStart": -174,
+      "reignEnd": -161,
+      "eraNames": [],
+      "achievements": [
+        "冒顿之子，继续对汉朝施压。",
+        "西击月氏，杀月氏王，控制西域。",
+        "接受汉朝和亲与岁贡。"
+      ],
+      "evaluation": "匈奴帝国的强势单于。"
+    },
+    {
+      "name": "军臣单于",
+      "title": "单于",
+      "reignStart": -161,
+      "reignEnd": -126,
+      "eraNames": [],
+      "achievements": [
+        "在位期间匈奴与汉朝大规模战争爆发。",
+        "前 133 年马邑之谋后，汉匈全面开战。"
+      ],
+      "evaluation": "匈奴由盛转衰的转折期君主。"
+    },
+    {
+      "name": "伊稚斜单于",
+      "title": "单于",
+      "reignStart": -126,
+      "reignEnd": -114,
+      "eraNames": [],
+      "achievements": [
+        "夺取单于位，与汉朝连年交战。",
+        "前 119 年漠北之战败于卫青、霍去病，远遁漠北。"
+      ],
+      "evaluation": "匈奴失去漠南与河西走廊的关键君主。"
+    },
+    {
+      "name": "乌维单于",
+      "title": "单于",
+      "reignStart": -114,
+      "reignEnd": -105,
+      "eraNames": [],
+      "achievements": [
+        "伊稚斜之子，试图恢复与汉朝的和亲关系。",
+        "匈奴势力退居漠北。"
+      ],
+      "evaluation": "匈奴衰落期的守成单于。"
+    },
+    {
+      "name": "且鞮侯单于",
+      "title": "单于",
+      "reignStart": -101,
+      "reignEnd": -96,
+      "eraNames": [],
+      "achievements": [
+        "释放汉使苏武，但苏武拒绝投降，被流放北海。",
+        "与汉朝在车师、楼兰等地争夺西域。"
+      ],
+      "evaluation": "匈奴与汉朝外交博弈中的单于。"
+    },
+    {
+      "name": "狐鹿姑单于",
+      "title": "单于",
+      "reignStart": -96,
+      "reignEnd": -85,
+      "eraNames": [],
+      "achievements": [
+        "继续与汉朝争夺西域。",
+        "前 90 年燕然山之战后双方均损耗严重。"
+      ],
+      "evaluation": "长期战争使匈奴国力进一步削弱。"
+    },
+    {
+      "name": "壶衍鞮单于",
+      "title": "单于",
+      "reignStart": -85,
+      "reignEnd": -68,
+      "eraNames": [],
+      "achievements": [
+        "年幼即位，内部权力斗争加剧。",
+        "前 71 年遭汉与乌孙联军攻击，损失惨重。"
+      ],
+      "evaluation": "匈奴属部开始瓦解。"
+    },
+    {
+      "name": "虚闾权渠单于",
+      "title": "单于",
+      "reignStart": -68,
+      "reignEnd": -60,
+      "eraNames": [],
+      "achievements": [
+        "试图稳定内部，与汉朝争夺车师。",
+        "死后匈奴爆发五单于争立。"
+      ],
+      "evaluation": "其死标志匈奴第一次大分裂。"
+    },
+    {
+      "name": "握衍朐鞮单于",
+      "title": "单于",
+      "reignStart": -60,
+      "reignEnd": -58,
+      "eraNames": [],
+      "achievements": [
+        "以暴力夺位，暴虐统治。",
+        "被呼韩邪等部众推翻，自杀。"
+      ],
+      "evaluation": "匈奴内战的导火索人物。"
+    },
+    {
+      "name": "呼韩邪单于",
+      "title": "单于",
+      "reignStart": -58,
+      "reignEnd": -31,
+      "eraNames": [],
+      "achievements": [
+        "前 53 年归附汉朝，南匈奴成为汉朝藩属。",
+        "前 33 年迎娶王昭君，汉匈和亲。",
+        "重建匈奴与中原的和平关系。"
+      ],
+      "evaluation": "匈奴史上最重要的和亲单于，其归汉改变草原格局。"
+    },
+    {
+      "name": "郅支单于",
+      "title": "单于",
+      "reignStart": -56,
+      "reignEnd": -36,
+      "eraNames": [],
+      "achievements": [
+        "呼韩邪之兄，与南匈奴对立，西迁康居。",
+        "前 36 年被汉将陈汤攻杀于郅支城。"
+      ],
+      "evaluation": "北匈奴西迁前的关键人物。",
+      "note": "与呼韩邪并立，在位年重叠。"
+    },
+    {
+      "name": "复株累若鞮单于",
+      "title": "单于",
+      "reignStart": -31,
+      "reignEnd": -20,
+      "eraNames": [],
+      "achievements": [
+        "呼韩邪之子，继续对汉称臣。",
+        "娶王昭君，维持和亲关系。"
+      ],
+      "evaluation": "南匈奴亲汉路线的延续者。"
+    },
+    {
+      "name": "呼都而尸道皋若鞮单于",
+      "title": "单于",
+      "reignStart": 18,
+      "reignEnd": 46,
+      "eraNames": [],
+      "achievements": [
+        "新莽至东汉初年的匈奴单于，趁中原动乱扩张。",
+        "支持卢芳等割据势力，与东汉对抗。"
+      ],
+      "evaluation": "匈奴在东汉初年再度强盛的君主。"
+    }
+  ]
+}

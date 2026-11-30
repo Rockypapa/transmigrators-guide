@@ -1,0 +1,29 @@
+{
+  "id": "wheel",
+  "order": 27,
+  "title": "轮轴 · 侧视与剖视",
+  "scale": "单位 cm · 左：侧视 右：剖视",
+  "intro": "圆轮把滑动摩擦变成滚动摩擦，轮轴把载荷传到地面。轮毂、辐条与轮辋的配合决定承重；铁箍要热套，轮毂与轴之间留 0.5–1 mm 间隙并持续润滑。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='368' x2='720' y2='368'/><circle class='td-p' cx='250' cy='220' r='110'/><circle class='td-t' cx='250' cy='220' r='94'/><circle class='td-p td-paper-fill' cx='250' cy='220' r='22'/><circle class='td-t' cx='250' cy='220' r='10'/><line class='td-t' x1='250' y1='110' x2='250' y2='330'/><line class='td-t' x1='140' y1='220' x2='360' y2='220'/><line class='td-t' x1='172' y1='142' x2='328' y2='298'/><line class='td-t' x1='328' y1='142' x2='172' y2='298'/><line class='td-t' x1='210' y1='116' x2='290' y2='324'/><line class='td-t' x1='290' y1='116' x2='210' y2='324'/><circle class='td-p' cx='250' cy='220' r='102'/><rect class='td-p td-soft' x='410' y='196' width='290' height='48' rx='6'/><rect class='td-p td-paper-fill' x='492' y='176' width='54' height='88' rx='4'/><rect class='td-p td-soft' x='506' y='188' width='26' height='64'/><line class='td-t' x1='546' y1='190' x2='600' y2='150'/><line class='td-t' x1='546' y1='250' x2='600' y2='290'/><line class='td-t' x1='492' y1='190' x2='430' y2='150'/><line class='td-t' x1='492' y1='250' x2='430' y2='290'/><path class='td-p td-paper-fill' d='M600 138 L632 138 L632 302 L600 302 Z'/><path class='td-p td-paper-fill' d='M430 138 L462 138 L462 302 L430 302 Z'/><line class='td-dim' x1='250' y1='336' x2='250' y2='380'/><line class='td-dim' x1='360' y1='220' x2='400' y2='220'/><text class='td-txt td-txt-s' x='250' y='404' text-anchor='middle'>轮径 80–150</text><text class='td-txt td-txt-s' x='560' y='370' text-anchor='middle'>轴径 8–15</text>",
+  "callouts": [
+    { "no": 1, "x": 250, "y": 114, "tx": 250, "ty": 66 },
+    { "no": 2, "x": 290, "y": 160, "tx": 354, "ty": 122 },
+    { "no": 3, "x": 250, "y": 220, "tx": 178, "ty": 300 },
+    { "no": 4, "x": 560, "y": 220, "tx": 628, "ty": 330 },
+    { "no": 5, "x": 620, "y": 220, "tx": 686, "ty": 160 },
+    { "no": 6, "x": 440, "y": 220, "tx": 382, "ty": 168 }
+  ],
+  "parts": [
+    { "no": 1, "name": "轮辋", "spec": "硬木分段拼接，外圆要正，接缝错开" },
+    { "no": 2, "name": "轮辐", "spec": "6–12 根，榫入轮毂，受力方向加粗" },
+    { "no": 3, "name": "轮毂", "spec": "整块硬木，轴孔与轴配合 0.5–1 mm" },
+    { "no": 4, "name": "车轴", "spec": "硬木或铁轴，载荷大时用铁轴" },
+    { "no": 5, "name": "铁箍", "spec": "过盈 1–2 mm，热套后冷水收缩" },
+    { "no": 6, "name": "轴套", "spec": "铁套或硬木套，磨损后可更换" }
+  ],
+  "notes": [
+    "铁箍热套前把轮辋外圆修到比箍内径大 1–2 mm。",
+    "重载车轮的轮辐要略向后倾，受力更稳。"
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "id": "achaemenid",
+  "monarchs": [
+    {
+      "name": "居鲁士二世",
+      "title": "大王",
+      "reignStart": -559,
+      "reignEnd": -530,
+      "eraNames": [],
+      "achievements": ["统一波斯诸部，击败米底、吕底亚与新巴比伦。", "释放巴比伦之囚，允许犹太人重建圣殿。", "建立行省制与驿道体系，实行相对宽容的统治。"],
+      "evaluation": "波斯帝国的奠基者，被希腊人与犹太人分别视为伟大君主与解放者。",
+      "events": [
+        { "year": -539, "title": "灭新巴比伦", "note": "和平进入巴比伦。" },
+        { "year": -530, "title": "征斯基泰阵亡", "note": "死于中亚战场。" }
+      ]
+    },
+    {
+      "name": "冈比西斯二世",
+      "title": "大王",
+      "reignStart": -530,
+      "reignEnd": -522,
+      "eraNames": [],
+      "achievements": ["征服埃及，建立第27王朝。", "传说精神失常，公元前 522 年死于回国途中。"],
+      "evaluation": "扩张有功而统治残暴，其死引发波斯内乱。"
+    },
+    {
+      "name": "大流士一世",
+      "title": "大王",
+      "reignStart": -522,
+      "reignEnd": -486,
+      "eraNames": [],
+      "achievements": ["平定内乱，重建帝国秩序。", "确立行省制、贡赋制与御道，铸造大流克金币。", "远征希腊，马拉松战役失败。", "刻贝希斯敦铭文，宣扬功业。"],
+      "evaluation": "波斯帝国制度的设计师，其行政体系被后世帝国借鉴。",
+      "events": [
+        { "year": -490, "title": "马拉松战役", "note": "波斯军被雅典击败。" },
+        { "year": -486, "title": "去世", "note": "薛西斯继位。" }
+      ]
+    },
+    {
+      "name": "薛西斯一世",
+      "title": "大王",
+      "reignStart": -486,
+      "reignEnd": -465,
+      "eraNames": [],
+      "achievements": ["公元前 480 年远征希腊，温泉关获胜但萨拉米斯海战失败。", "镇压埃及与巴比伦叛乱。", "被宫廷政变刺杀。"],
+      "evaluation": "其远征失败标志波斯向西扩张的极限。"
+    },
+    {
+      "name": "阿尔塔薛西斯一世",
+      "title": "大王",
+      "reignStart": -465,
+      "reignEnd": -424,
+      "eraNames": [],
+      "achievements": ["与希腊城邦签订《卡里阿斯和约》，结束波希战争。", "帝国进入相对稳定期。"],
+      "evaluation": "务实的外交君主，以金钱与外交维持波斯在希腊世界的影响力。"
+    },
+    {
+      "name": "薛西斯二世",
+      "title": "大王",
+      "reignStart": -424,
+      "reignEnd": -424,
+      "eraNames": [],
+      "achievements": ["在位仅四十五天，被同父异母兄弟谋杀。"],
+      "evaluation": "短暂的宫廷过渡。"
+    },
+    {
+      "name": "大流士二世",
+      "title": "大王",
+      "reignStart": -424,
+      "reignEnd": -404,
+      "eraNames": [],
+      "achievements": ["维持帝国统治，干预希腊伯罗奔尼撒战争。", "埃及一度脱离帝国。"],
+      "evaluation": "帝国由盛转衰的开始。"
+    },
+    {
+      "name": "阿尔塔薛西斯二世",
+      "title": "大王",
+      "reignStart": -404,
+      "reignEnd": -358,
+      "eraNames": [],
+      "achievements": ["在位四十五年，平定小居鲁士叛乱（《长征记》背景）。", "与希腊城邦签订《大王和约》，重获小亚细亚控制权。"],
+      "evaluation": "长寿而善于权谋，但帝国地方总督势力坐大。"
+    },
+    {
+      "name": "阿尔塔薛西斯三世",
+      "title": "大王",
+      "reignStart": -358,
+      "reignEnd": -338,
+      "eraNames": [],
+      "achievements": ["重新征服埃及，镇压各地叛乱。", "被宫廷宦官毒杀。"],
+      "evaluation": "铁腕统治者，其死使帝国迅速陷入继承危机。"
+    },
+    {
+      "name": "阿尔塞斯",
+      "title": "大王",
+      "reignStart": -338,
+      "reignEnd": -336,
+      "eraNames": [],
+      "achievements": ["被宦官拥立，两年后被毒杀。"],
+      "evaluation": "傀儡君主，帝国已无力应对马其顿崛起。"
+    },
+    {
+      "name": "大流士三世",
+      "title": "大王",
+      "reignStart": -336,
+      "reignEnd": -330,
+      "eraNames": [],
+      "achievements": ["末代波斯皇帝，伊苏斯与高加米拉战役接连败于亚历山大。", "逃亡途中被部下杀死，阿契美尼德王朝灭亡。"],
+      "evaluation": "悲剧性的末代君主，其失败标志波斯帝国被希腊化帝国取代。",
+      "events": [{ "year": -330, "title": "帝国灭亡", "note": "大流士三世被杀，亚历山大控制波斯。" }]
+    }
+  ]
+}

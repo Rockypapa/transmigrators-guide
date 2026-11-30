@@ -1,0 +1,7 @@
+{
+  "id": "russia-federation",
+  "monarchs": [
+    { "name": "鲍里斯·叶利钦", "title": "总统", "reignStart": 1991, "reignEnd": 1999, "eraNames": [], "achievements": ["苏联解体后出任俄罗斯联邦首任总统。", "推行休克疗法与私有化，经济急剧转型。", "1994 年发动第一次车臣战争，1999 年辞职。"], "evaluation": "俄罗斯转型的关键人物，其改革带来自由化也造成社会动荡。", "events": [{ "year": 1993, "title": "宪政危机", "note": "炮打白宫，确立总统制宪法。" }] },
+    { "name": "弗拉基米尔·普京", "title": "总统", "reignStart": 2000, "reignEnd": 2000, "eraNames": [], "achievements": ["1999 年出任代总统，2000 年正式当选。", "发动第二次车臣战争，强化中央集权。"], "evaluation": "其统治延续至 21 世纪，重塑俄罗斯政治格局。" }
+  ]
+}

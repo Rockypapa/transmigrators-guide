@@ -1,0 +1,134 @@
+{
+  "id": "inca",
+  "monarchs": [
+    {
+      "name": "曼科·卡帕克",
+      "title": "萨帕·印卡",
+      "reignStart": 1200,
+      "reignEnd": 1230,
+      "eraNames": [],
+      "achievements": ["传说中的印加王朝奠基者，库斯科城的建立者。", "其事迹主要来自口述传统与殖民时期编年史，历史性存疑。"],
+      "evaluation": "神话化的开国君主，象征印加王权的起源。",
+      "note": "早期印加君主年代为后世推算，存在较大争议。"
+    },
+    {
+      "name": "辛奇·罗卡",
+      "title": "萨帕·印卡",
+      "reignStart": 1230,
+      "reignEnd": 1260,
+      "eraNames": [],
+      "achievements": ["扩张库斯科周边，奠定印加早期疆域。"],
+      "evaluation": "早期扩张者，史料有限。",
+      "note": "年代为估算。"
+    },
+    {
+      "name": "略克·尤潘基",
+      "title": "萨帕·印卡",
+      "reignStart": 1260,
+      "reignEnd": 1290,
+      "eraNames": [],
+      "achievements": ["继续向外扩张，征服邻近部落。"],
+      "evaluation": "史料有限的早期君主。",
+      "note": "年代为估算。"
+    },
+    {
+      "name": "迈塔·卡帕克",
+      "title": "萨帕·印卡",
+      "reignStart": 1290,
+      "reignEnd": 1320,
+      "eraNames": [],
+      "achievements": ["加强对库斯科谷地的控制，传说修建水利工程。"],
+      "evaluation": "印加国家形成期的重要君主。",
+      "note": "年代为估算。"
+    },
+    {
+      "name": "卡帕克·尤潘基",
+      "title": "萨帕·印卡",
+      "reignStart": 1320,
+      "reignEnd": 1350,
+      "eraNames": [],
+      "achievements": ["向的的喀喀湖方向扩张。"],
+      "evaluation": "早期扩张君主，史料有限。",
+      "note": "年代为估算。"
+    },
+    {
+      "name": "印卡·罗卡",
+      "title": "萨帕·印卡",
+      "reignStart": 1350,
+      "reignEnd": 1380,
+      "eraNames": [],
+      "achievements": ["改革印加宗教与教育制度，强化库斯科中心地位。"],
+      "evaluation": "制度奠基者之一。",
+      "note": "年代为估算。"
+    },
+    {
+      "name": "亚瓦尔·瓦卡克",
+      "title": "萨帕·印卡",
+      "reignStart": 1380,
+      "reignEnd": 1410,
+      "eraNames": [],
+      "achievements": ["传说其统治期印加遭外敌入侵，被迫退守。"],
+      "evaluation": "印加扩张前的低谷期君主。",
+      "note": "年代为估算。"
+    },
+    {
+      "name": "维拉科查",
+      "title": "萨帕·印卡",
+      "reignStart": 1410,
+      "reignEnd": 1438,
+      "eraNames": [],
+      "achievements": ["传说在昌卡人入侵时退隐，其子帕查库特克扭转战局。"],
+      "evaluation": "印加帝国崛起前的过渡君主。",
+      "note": "年代为估算，事迹多含传说。"
+    },
+    {
+      "name": "帕查库特克",
+      "title": "萨帕·印卡",
+      "reignStart": 1438,
+      "reignEnd": 1471,
+      "eraNames": [],
+      "achievements": ["击退昌卡人，开启印加大规模扩张。", "重建库斯科，修建马丘比丘等工程。", "建立印加行政、道路与驿站体系。"],
+      "evaluation": "印加帝国的真正奠基者，其制度与建筑遗产是安第斯文明的高峰。",
+      "events": [{ "year": 1438, "title": "击败昌卡人", "note": "印加由王国转向帝国。" }]
+    },
+    {
+      "name": "图帕克·印卡·尤潘基",
+      "title": "萨帕·印卡",
+      "reignStart": 1471,
+      "reignEnd": 1493,
+      "eraNames": [],
+      "achievements": ["征服奇穆王国，将帝国扩展至厄瓜多尔与智利中部。", "完善道路网与米塔劳役制度。"],
+      "evaluation": "印加最伟大的征服者之一，帝国疆域在其手中达到极盛。",
+      "events": [{ "year": 1470, "title": "征服奇穆", "note": "控制秘鲁北部海岸。" }]
+    },
+    {
+      "name": "瓦伊纳·卡帕克",
+      "title": "萨帕·印卡",
+      "reignStart": 1493,
+      "reignEnd": 1527,
+      "eraNames": [],
+      "achievements": ["帝国疆域达到最大，北至哥伦比亚南部。", "晚年因天花等欧洲疾病去世，帝国陷入继承内战。"],
+      "evaluation": "印加最后一位强势君主，其死后帝国迅速崩溃。",
+      "events": [{ "year": 1527, "title": "病逝", "note": "瓦斯卡与阿塔瓦尔帕争夺继承权。" }]
+    },
+    {
+      "name": "瓦斯卡",
+      "title": "萨帕·印卡",
+      "reignStart": 1527,
+      "reignEnd": 1532,
+      "eraNames": [],
+      "achievements": ["合法继承人，与弟弟阿塔瓦尔帕爆发内战。", "1532 年被阿塔瓦尔帕击败并杀害。"],
+      "evaluation": "印加内战的失败者，其死亡使帝国无力抵抗西班牙人。"
+    },
+    {
+      "name": "阿塔瓦尔帕",
+      "title": "萨帕·印卡",
+      "reignStart": 1532,
+      "reignEnd": 1533,
+      "eraNames": [],
+      "achievements": ["赢得继承内战后成为印加君主。", "1532 年卡哈马卡被皮萨罗俘获，1533 年被处死，印加帝国灭亡。"],
+      "evaluation": "悲剧性的末代君主，其被俘与死亡标志西班牙征服安第斯世界的开始。",
+      "events": [{ "year": 1532, "title": "卡哈马卡事件", "note": "皮萨罗以极少兵力俘获阿塔瓦尔帕。" }]
+    }
+  ]
+}

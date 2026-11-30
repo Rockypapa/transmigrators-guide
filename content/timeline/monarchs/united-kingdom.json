@@ -1,0 +1,14 @@
+{
+  "id": "united-kingdom",
+  "monarchs": [
+    { "name": "乔治三世", "title": "国王", "reignStart": 1801, "reignEnd": 1820, "eraNames": [], "achievements": ["1801 年联合王国成立后继续在位。", "拿破仑战争中英国成为反法同盟核心。", "晚年精神失常，由摄政王处理政务。"], "evaluation": "英国全球霸权形成期的君主。" },
+    { "name": "乔治四世", "title": "国王", "reignStart": 1820, "reignEnd": 1830, "eraNames": [], "achievements": ["摄政时期以奢靡与文化赞助著称。", "推动天主教解放法案。"], "evaluation": "生活方式饱受批评，但政治改革有所推进。" },
+    { "name": "威廉四世", "title": "国王", "reignStart": 1830, "reignEnd": 1837, "eraNames": [], "achievements": ["1832 年改革法案扩大选举权。", "废除奴隶制（1833）。"], "evaluation": "议会改革与废奴的签署者。" },
+    { "name": "维多利亚", "title": "女王", "reignStart": 1837, "reignEnd": 1901, "eraNames": [], "achievements": ["在位六十三年，英国工业、帝国与全球影响力达到顶峰。", "1876 年加冕为印度女皇。", "维多利亚时代成为道德、家庭与帝国观念的象征。"], "evaluation": "英国历史上最具代表性的君主，其时代以她命名。", "events": [{ "year": 1851, "title": "万国工业博览会", "note": "展示英国工业霸权。" }, { "year": 1876, "title": "印度女皇", "note": "帝国达到极盛。" }] },
+    { "name": "爱德华七世", "title": "国王", "reignStart": 1901, "reignEnd": 1910, "eraNames": [], "achievements": ["推动英法协约（1904），改善英国外交处境。", "以社交与外交手腕著称。"], "evaluation": "短暂而重要的爱德华时代。" },
+    { "name": "乔治五世", "title": "国王", "reignStart": 1910, "reignEnd": 1936, "eraNames": [], "achievements": ["一战期间维持君主制稳定。", "1917 年将王室姓氏改为温莎。", "经历大英帝国向英联邦转型。"], "evaluation": "危机中的稳定者。" },
+    { "name": "爱德华八世", "title": "国王", "reignStart": 1936, "reignEnd": 1936, "eraNames": [], "achievements": ["为迎娶辛普森夫人而退位，在位不足一年。", "引发宪政危机。"], "evaluation": "「不爱江山爱美人」的君主。" },
+    { "name": "乔治六世", "title": "国王", "reignStart": 1936, "reignEnd": 1952, "eraNames": [], "achievements": ["二战期间与民众共同坚守伦敦，成为精神象征。", "见证大英帝国解体与英联邦形成。"], "evaluation": "战时君主，其坚毅形象广受尊敬。" },
+    { "name": "伊丽莎白二世", "title": "女王", "reignStart": 1952, "reignEnd": 2000, "eraNames": [], "achievements": ["在位七十余年，是英国历史上在位最久的君主。", "见证帝国解体、英联邦扩张与英国加入欧共体。", "以宪政中立与公共职责著称。"], "evaluation": "现代英国的国家象征，其统治跨越冷战后半期与全球化时代。" }
+  ]
+}

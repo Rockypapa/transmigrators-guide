@@ -1,0 +1,164 @@
+{
+  "id": "british-australia",
+  "monarchs": [
+    {
+      "name": "阿瑟·菲利普",
+      "title": "总督",
+      "polity": "殖民地总督",
+      "reignStart": 1788,
+      "reignEnd": 1792,
+      "eraNames": [],
+      "achievements": [
+        "第一舰队抵达杰克逊港，建立悉尼殖民地。",
+        "处理早期移民与原住民关系，维持殖民地生存。"
+      ],
+      "evaluation": "澳大利亚英国殖民地的开创者。",
+      "note": "殖民地总督代表英国王室行使权力，不是君主。"
+    },
+    {
+      "name": "约翰·亨特",
+      "title": "总督",
+      "polity": "殖民地总督",
+      "reignStart": 1795,
+      "reignEnd": 1800,
+      "eraNames": [],
+      "achievements": [
+        "鼓励农业与探险，稳定殖民地粮食供应。",
+        "与军官团（新南威尔士军团）矛盾激化。"
+      ],
+      "evaluation": "殖民地早期的守成总督。"
+    },
+    {
+      "name": "菲利普·吉德利·金",
+      "title": "总督",
+      "polity": "殖民地总督",
+      "reignStart": 1800,
+      "reignEnd": 1806,
+      "eraNames": [],
+      "achievements": [
+        "推动殖民地经济与公共建设。",
+        "支持探险活动，派遣船只勘察海岸。"
+      ],
+      "evaluation": "殖民地早期建设的重要推动者。"
+    },
+    {
+      "name": "威廉·布莱",
+      "title": "总督",
+      "polity": "殖民地总督",
+      "reignStart": 1806,
+      "reignEnd": 1808,
+      "eraNames": [],
+      "achievements": [
+        "严厉打击朗姆酒贸易与军官特权。",
+        "1808 年「朗姆酒叛乱」中被新南威尔士军团逮捕。"
+      ],
+      "evaluation": "因改革过激而被推翻的总督。"
+    },
+    {
+      "name": "拉克伦·麦夸里",
+      "title": "总督",
+      "polity": "殖民地总督",
+      "reignStart": 1810,
+      "reignEnd": 1821,
+      "eraNames": [],
+      "achievements": [
+        "大规模公共建设，兴建道路、医院、教堂。",
+        "推动殖民地货币与金融改革。",
+        "改善囚犯待遇，但也因开支过大受批评。"
+      ],
+      "evaluation": "澳大利亚殖民地早期最重要的总督之一。"
+    },
+    {
+      "name": "托马斯·布里斯班",
+      "title": "总督",
+      "polity": "殖民地总督",
+      "reignStart": 1821,
+      "reignEnd": 1825,
+      "eraNames": [],
+      "achievements": [
+        "推动科学观测与土地探索。",
+        "改革殖民地行政与司法。"
+      ],
+      "evaluation": "科学与行政改革型总督。"
+    },
+    {
+      "name": "拉尔夫·达林",
+      "title": "总督",
+      "polity": "殖民地总督",
+      "reignStart": 1825,
+      "reignEnd": 1831,
+      "eraNames": [],
+      "achievements": [
+        "强化总督权力，扩张殖民地边界。",
+        "与殖民地议会及自由移民冲突不断。"
+      ],
+      "evaluation": "专制风格引发早期殖民地自治运动。"
+    },
+    {
+      "name": "理查德·伯克",
+      "title": "总督",
+      "polity": "殖民地总督",
+      "reignStart": 1831,
+      "reignEnd": 1837,
+      "eraNames": [],
+      "achievements": [
+        "推动殖民地自治与司法改革。",
+        "制定原住民保护政策，但收效有限。"
+      ],
+      "evaluation": "殖民地自治与改革的重要推动者。"
+    },
+    {
+      "name": "乔治·吉普斯",
+      "title": "总督",
+      "polity": "殖民地总督",
+      "reignStart": 1838,
+      "reignEnd": 1846,
+      "eraNames": [],
+      "achievements": [
+        "处理殖民地土地与移民问题。",
+        "推动殖民地财政与教育发展。"
+      ],
+      "evaluation": "殖民地扩张期的行政管理者。"
+    },
+    {
+      "name": "查尔斯·菲茨罗伊",
+      "title": "总督",
+      "polity": "殖民地总督",
+      "reignStart": 1846,
+      "reignEnd": 1855,
+      "eraNames": [],
+      "achievements": [
+        "任内澳大利亚各殖民地逐步建立责任政府。",
+        "处理交通与公共建设事务。"
+      ],
+      "evaluation": "澳大利亚殖民地自治过渡期的总督。"
+    },
+    {
+      "name": "亨利·帕克斯",
+      "title": "殖民地总理（新南威尔士）",
+      "polity": "殖民地总理",
+      "reignStart": 1872,
+      "reignEnd": 1891,
+      "eraNames": [],
+      "achievements": [
+        "五度出任新南威尔士总理，推动教育与铁路建设。",
+        "倡导澳大利亚殖民地联邦化。"
+      ],
+      "evaluation": "澳大利亚联邦运动的重要先驱。",
+      "note": "任期非连续；殖民地总理为实际行政首脑，非君主。"
+    },
+    {
+      "name": "乔治·里德",
+      "title": "殖民地总理（新南威尔士）",
+      "polity": "殖民地总理",
+      "reignStart": 1894,
+      "reignEnd": 1899,
+      "eraNames": [],
+      "achievements": [
+        "推动财政改革与联邦运动。",
+        "1899 年卸任后参与联邦制宪。"
+      ],
+      "evaluation": "联邦成立前的新南威尔士重要政治人物。"
+    }
+  ]
+}

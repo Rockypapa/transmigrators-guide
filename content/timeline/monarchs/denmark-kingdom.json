@@ -1,0 +1,192 @@
+{
+  "id": "denmark-kingdom",
+  "monarchs": [
+    {
+      "name": "蓝牙哈拉尔",
+      "title": "丹麦国王",
+      "reignStart": 958,
+      "reignEnd": 986,
+      "eraNames": [],
+      "achievements": [
+        "统一丹麦，接受基督教。",
+        "耶灵石铭文记录其功业。",
+        "征服挪威部分地区。"
+      ],
+      "evaluation": "丹麦国家与基督教化的奠基者。"
+    },
+    {
+      "name": "八字胡斯文",
+      "title": "丹麦国王",
+      "reignStart": 986,
+      "reignEnd": 1014,
+      "eraNames": [],
+      "achievements": [
+        "征服英格兰，建立北海帝国基础。",
+        "推动丹麦与北欧政治整合。"
+      ],
+      "evaluation": "丹麦北海帝国扩张的开创者。"
+    },
+    {
+      "name": "克努特大帝",
+      "title": "丹麦国王、英格兰国王",
+      "reignStart": 1018,
+      "reignEnd": 1035,
+      "eraNames": [],
+      "achievements": [
+        "建立包括英格兰、丹麦、挪威的北海帝国。",
+        "推行英格兰与丹麦的法律整合。",
+        "被后世称为「大帝」。"
+      ],
+      "evaluation": "北欧中世纪最强盛的君主。"
+    },
+    {
+      "name": "瓦尔德马一世",
+      "title": "丹麦国王",
+      "reignStart": 1157,
+      "reignEnd": 1182,
+      "eraNames": [],
+      "achievements": [
+        "结束丹麦内战，重建王权。",
+        "与教会合作，推动国家整合。"
+      ],
+      "evaluation": "丹麦中世纪复兴的奠基者。"
+    },
+    {
+      "name": "瓦尔德马二世",
+      "title": "丹麦国王",
+      "reignStart": 1202,
+      "reignEnd": 1241,
+      "eraNames": [],
+      "achievements": [
+        "征服爱沙尼亚，建立波罗的海霸权。",
+        "1225 年《日德兰法典》颁布。",
+        "被称为「胜利者」。"
+      ],
+      "evaluation": "丹麦中世纪鼎盛期的君主。"
+    },
+    {
+      "name": "玛格丽特一世",
+      "title": "丹麦女王",
+      "reignStart": 1387,
+      "reignEnd": 1412,
+      "eraNames": [],
+      "achievements": [
+        "通过联姻与政治手段建立卡尔马联合。",
+        "统一丹麦、挪威、瑞典。",
+        "北欧中世纪最强势的女性统治者。"
+      ],
+      "evaluation": "卡尔马联合的缔造者。"
+    },
+    {
+      "name": "克里斯蒂安三世",
+      "title": "丹麦国王",
+      "reignStart": 1534,
+      "reignEnd": 1559,
+      "eraNames": [],
+      "achievements": [
+        "推行宗教改革，确立路德宗为国教。",
+        "加强王权，没收教会财产。"
+      ],
+      "evaluation": "丹麦宗教改革的关键君主。"
+    },
+    {
+      "name": "克里斯蒂安四世",
+      "title": "丹麦国王",
+      "reignStart": 1588,
+      "reignEnd": 1648,
+      "eraNames": [],
+      "achievements": [
+        "大兴土木，建设哥本哈根。",
+        "参与三十年战争，但损失惨重。",
+        "推动海外贸易与殖民。"
+      ],
+      "evaluation": "丹麦文化建筑与帝国扩张的代表君主。"
+    },
+    {
+      "name": "弗雷德里克三世",
+      "title": "丹麦国王",
+      "reignStart": 1648,
+      "reignEnd": 1670,
+      "eraNames": [],
+      "achievements": [
+        "1660 年建立绝对君主制。",
+        "从瑞典手中夺回部分领土。"
+      ],
+      "evaluation": "丹麦绝对君主制的建立者。"
+    },
+    {
+      "name": "克里斯蒂安七世",
+      "title": "丹麦国王",
+      "reignStart": 1766,
+      "reignEnd": 1808,
+      "eraNames": [],
+      "achievements": [
+        "精神疾病期间由宫廷权臣执政。",
+        "1770 年代斯特鲁恩塞改革。"
+      ],
+      "evaluation": "丹麦启蒙改革与宫廷政治的时期。"
+    },
+    {
+      "name": "弗雷德里克六世",
+      "title": "丹麦国王",
+      "reignStart": 1808,
+      "reignEnd": 1839,
+      "eraNames": [],
+      "achievements": [
+        "拿破仑战争中与法国结盟，1814 年失去挪威。",
+        "推行农业与教育改革。"
+      ],
+      "evaluation": "丹麦帝国收缩与改革并存的君主。"
+    },
+    {
+      "name": "克里斯蒂安九世",
+      "title": "丹麦国王",
+      "reignStart": 1863,
+      "reignEnd": 1906,
+      "eraNames": [],
+      "achievements": [
+        "1864 年普丹战争失去石勒苏益格—荷尔斯泰因。",
+        "其子女联姻欧洲多国王室，被称为「欧洲岳父」。"
+      ],
+      "evaluation": "丹麦近代领土收缩与王室国际化的代表。"
+    },
+    {
+      "name": "克里斯蒂安十世",
+      "title": "丹麦国王",
+      "reignStart": 1912,
+      "reignEnd": 1947,
+      "eraNames": [],
+      "achievements": [
+        "一战与二战期间维持丹麦中立与抵抗象征。",
+        "1940 年德国占领后留在哥本哈根。"
+      ],
+      "evaluation": "丹麦现代史上最具象征意义的君主。"
+    },
+    {
+      "name": "弗雷德里克九世",
+      "title": "丹麦国王",
+      "reignStart": 1947,
+      "reignEnd": 1972,
+      "eraNames": [],
+      "achievements": [
+        "推动丹麦福利国家与北约成员身份。",
+        "1953 年新宪法允许女性继承王位。"
+      ],
+      "evaluation": "战后丹麦民主与福利国家的象征。"
+    },
+    {
+      "name": "玛格丽特二世",
+      "title": "丹麦女王",
+      "reignStart": 1972,
+      "reignEnd": 2000,
+      "eraNames": [],
+      "achievements": [
+        "1972 年即位。",
+        "推动丹麦文化与环保议题。",
+        "2024 年退位。"
+      ],
+      "evaluation": "丹麦现代君主制的代表。",
+      "note": "在位至 2024 年，本条按政权数据下限 2000 年截断。"
+    }
+  ]
+}

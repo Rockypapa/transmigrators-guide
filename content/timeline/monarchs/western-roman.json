@@ -1,0 +1,105 @@
+{
+  "id": "western-roman",
+  "monarchs": [
+    {
+      "name": "霍诺留",
+      "title": "西罗马皇帝",
+      "reignStart": 395,
+      "reignEnd": 423,
+      "eraNames": [],
+      "achievements": [
+        "狄奥多西一世死后分治，统治西罗马。",
+        "410 年西哥特人阿拉里克攻陷罗马，帝国威信受重创。",
+        "长期居于拉文纳，军政多依赖斯提里科等将领。"
+      ],
+      "evaluation": "西罗马衰亡期的皇帝，其治世见证帝国防线崩溃。"
+    },
+    {
+      "name": "约安尼斯",
+      "title": "西罗马皇帝（僭位）",
+      "reignStart": 423,
+      "reignEnd": 425,
+      "eraNames": [],
+      "achievements": [
+        "霍诺留死后被拥立为帝。",
+        "425 年被东罗马军队击败处死。"
+      ],
+      "evaluation": "西罗马帝位争夺中的短命僭主。",
+      "note": "未获东罗马承认。"
+    },
+    {
+      "name": "瓦伦提尼安三世",
+      "title": "西罗马皇帝",
+      "reignStart": 425,
+      "reignEnd": 455,
+      "eraNames": [],
+      "achievements": [
+        "幼年即位，由母后与埃提乌斯辅政。",
+        "451 年沙隆之战阻止匈人西进。",
+        "455 年被杀，汪达尔人随即劫掠罗马。"
+      ],
+      "evaluation": "西罗马最后一位较长期在位的皇帝。"
+    },
+    {
+      "name": "佩特罗尼乌斯·马克西穆斯",
+      "title": "西罗马皇帝",
+      "reignStart": 455,
+      "reignEnd": 455,
+      "eraNames": [],
+      "achievements": [
+        "瓦伦提尼安三世死后被拥立。",
+        "在位仅两个多月，汪达尔人攻入罗马时被杀。"
+      ],
+      "evaluation": "西罗马瓦解期的短命皇帝。"
+    },
+    {
+      "name": "阿维图斯",
+      "title": "西罗马皇帝",
+      "reignStart": 455,
+      "reignEnd": 456,
+      "eraNames": [],
+      "achievements": [
+        "高卢贵族出身，由西哥特人支持即位。",
+        "456 年被废，退位为主教。"
+      ],
+      "evaluation": "蛮族势力扶植的皇帝。"
+    },
+    {
+      "name": "马约里安",
+      "title": "西罗马皇帝",
+      "reignStart": 457,
+      "reignEnd": 461,
+      "eraNames": [],
+      "achievements": [
+        "试图改革财政、重建军队。",
+        "461 年被里西默废黜处死。"
+      ],
+      "evaluation": "西罗马末期少有的改革型皇帝。"
+    },
+    {
+      "name": "安特米乌斯",
+      "title": "西罗马皇帝",
+      "reignStart": 467,
+      "reignEnd": 472,
+      "eraNames": [],
+      "achievements": [
+        "由东罗马推举即位，试图收复北非。",
+        "472 年罗马内战中被杀。"
+      ],
+      "evaluation": "东西罗马最后合作尝试的失败者。"
+    },
+    {
+      "name": "罗慕路斯·奥古斯都",
+      "title": "西罗马皇帝",
+      "reignStart": 475,
+      "reignEnd": 476,
+      "eraNames": [],
+      "achievements": [
+        "末代西罗马皇帝，年幼即位。",
+        "476 年被奥多亚塞废黜，西罗马帝国灭亡。"
+      ],
+      "evaluation": "西罗马帝国的末代皇帝，其被废被视为中世纪的开端。",
+      "note": "476 年事件后意大利由奥多亚塞统治，名义上臣属东罗马。"
+    }
+  ]
+}

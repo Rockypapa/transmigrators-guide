@@ -1,0 +1,16 @@
+{
+  "id": "france-kingdom",
+  "monarchs": [
+    { "name": "于格·卡佩", "title": "国王", "reignStart": 987, "reignEnd": 996, "eraNames": [], "achievements": ["建立卡佩王朝，法国王权由此延续八百余年。", "其统治范围仅限巴黎周边，但王朝韧性极强。"], "evaluation": "法国王统的奠基者。" },
+    { "name": "腓力二世（奥古斯都）", "title": "国王", "reignStart": 1180, "reignEnd": 1223, "eraNames": [], "achievements": ["夺取诺曼底、安茹等英格兰在法领地。", "布汶战役（1214）确立法国西欧强国地位。", "扩建巴黎，修建卢浮宫。"], "evaluation": "卡佩王朝最伟大的君主之一。" },
+    { "name": "路易九世（圣路易）", "title": "国王", "reignStart": 1226, "reignEnd": 1270, "eraNames": [], "achievements": ["第七、第八次十字军东征，被俘后获释。", "推行司法改革，禁止私战，被誉为公正君主。", "死后被封圣。"], "evaluation": "中世纪法国理想君主的典范。" },
+    { "name": "腓力四世（美男子）", "title": "国王", "reignStart": 1285, "reignEnd": 1314, "eraNames": [], "achievements": ["与教宗卜尼法斯八世冲突，召开三级会议。", "1309 年将教廷迁至阿维尼翁。", "摧毁圣殿骑士团。"], "evaluation": "强化王权、削弱教权的关键君主。" },
+    { "name": "查理七世", "title": "国王", "reignStart": 1422, "reignEnd": 1461, "eraNames": [], "achievements": ["在圣女贞德帮助下收复奥尔良，完成百年战争反攻。", "建立常备军与达伊税，强化中央集权。"], "evaluation": "百年战争的最终胜利者。" },
+    { "name": "弗朗索瓦一世", "title": "国王", "reignStart": 1515, "reignEnd": 1547, "eraNames": [], "achievements": ["意大利战争中马里尼亚诺战役获胜。", "赞助文艺复兴艺术，邀请达·芬奇入法。", "与哈布斯堡争霸。"], "evaluation": "法国文艺复兴的推动者。" },
+    { "name": "亨利四世", "title": "国王", "reignStart": 1589, "reignEnd": 1610, "eraNames": [], "achievements": ["结束宗教战争，颁布《南特敕令》给予新教宽容。", "恢复经济，被刺杀。"], "evaluation": "以宽容与务实著称的波旁开国君主。" },
+    { "name": "路易十三", "title": "国王", "reignStart": 1610, "reignEnd": 1643, "eraNames": [], "achievements": ["重用黎塞留，强化中央集权、打击贵族。", "参与三十年战争，削弱哈布斯堡。"], "evaluation": "黎塞留阴影下的君主，但其统治奠定绝对君主制基础。" },
+    { "name": "路易十四", "title": "国王（太阳王）", "reignStart": 1643, "reignEnd": 1715, "eraNames": [], "achievements": ["在位七十二年，法国绝对君主制的顶峰。", "营建凡尔赛宫，控制贵族。", "多次战争与撤销《南特敕令》使国力透支。"], "evaluation": "欧洲绝对君主制的象征，其荣耀与代价同样巨大。", "events": [{ "year": 1685, "title": "撤销《南特敕令》", "note": "新教徒大量外逃。" }] },
+    { "name": "路易十五", "title": "国王", "reignStart": 1715, "reignEnd": 1774, "eraNames": [], "achievements": ["七年战争失败，丧失加拿大与印度殖民地。", "宫廷奢靡，财政危机加深。"], "evaluation": "「我死后哪怕洪水滔天」的传说形象，反映旧制度衰败。" },
+    { "name": "路易十六", "title": "国王", "reignStart": 1774, "reignEnd": 1792, "eraNames": [], "achievements": ["支持美国独立，加剧财政危机。", "1789 年召开三级会议，引发法国大革命。", "1793 年被处死。"], "evaluation": "善良而优柔的末代君主，其死标志旧制度终结。" }
+  ]
+}

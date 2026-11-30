@@ -1,0 +1,9 @@
+{
+  "id": "great-britain",
+  "monarchs": [
+    { "name": "安妮女王", "title": "女王", "reignStart": 1707, "reignEnd": 1714, "eraNames": [], "achievements": ["1707 年英格兰与苏格兰合并，成为大不列颠首位君主。", "西班牙王位继承战争中英国获胜，取得直布罗陀。"], "evaluation": "联合王国的象征性开国君主。" },
+    { "name": "乔治一世", "title": "国王", "reignStart": 1714, "reignEnd": 1727, "eraNames": [], "achievements": ["汉诺威王朝首位君主，英语不佳，政务多交内阁。", "内阁首相制开始成形。"], "evaluation": "君主权力进一步虚化的时期。" },
+    { "name": "乔治二世", "title": "国王", "reignStart": 1727, "reignEnd": 1760, "eraNames": [], "achievements": ["奥地利王位继承战争与七年战争中英国取胜。", "1759 年「奇迹之年」奠定全球霸权。"], "evaluation": "英国迈向全球帝国的关键时期。" },
+    { "name": "乔治三世", "title": "国王", "reignStart": 1760, "reignEnd": 1801, "eraNames": [], "achievements": ["在位期间失去北美十三殖民地。", "工业革命与帝国扩张同时推进。"], "evaluation": "其统治跨越英国由大西洋帝国转向全球帝国的转折。", "note": "1801 年联合王国成立后继续在位至 1820 年。" }
+  ]
+}

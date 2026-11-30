@@ -1,0 +1,44 @@
+{
+  "id": "france-second-republic",
+  "monarchs": [
+    {
+      "name": "阿尔封斯·德·拉马丁",
+      "title": "临时政府首脑",
+      "reignStart": 1848,
+      "reignEnd": 1848,
+      "eraNames": [],
+      "achievements": [
+        "1848 年二月革命后领导临时政府。",
+        "推动普选与废除殖民地奴隶制。",
+        "六月起义后失去影响力。"
+      ],
+      "evaluation": "第二共和国初期的理想主义领袖。",
+      "note": "第二共和国为共和政体，无君主；本条按实际政治领袖收录。"
+    },
+    {
+      "name": "路易-欧仁·卡芬雅克",
+      "title": "行政首脑",
+      "reignStart": 1848,
+      "reignEnd": 1848,
+      "eraNames": [],
+      "achievements": [
+        "1848 年六月镇压巴黎工人起义。",
+        "以铁腕维持秩序，但失去左翼支持。"
+      ],
+      "evaluation": "第二共和国秩序派的代表。"
+    },
+    {
+      "name": "路易-拿破仑·波拿巴",
+      "title": "共和国总统",
+      "reignStart": 1848,
+      "reignEnd": 1852,
+      "eraNames": [],
+      "achievements": [
+        "1848 年当选首任总统。",
+        "1851 年发动政变，解散议会。",
+        "1852 年称帝，建立第二帝国。"
+      ],
+      "evaluation": "第二共和国的终结者与第二帝国的建立者。"
+    }
+  ]
+}

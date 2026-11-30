@@ -1,0 +1,1058 @@
+{
+  "meta": {
+    "name": "中国朝代谱",
+    "note": "纪年说明：负数表示公元前。'约'表示年代为学界估算，存争议。政权并立时期（如辽/宋、金/宋）并列收录。",
+    "regions": [
+      "中原",
+      "河北",
+      "山东",
+      "关中",
+      "河套",
+      "河西走廊",
+      "西域",
+      "蒙古高原",
+      "辽东",
+      "东北",
+      "巴蜀",
+      "荆楚",
+      "江南",
+      "闽越",
+      "岭南",
+      "云贵",
+      "青藏高原"
+    ]
+  },
+  "dynasties": [
+    {
+      "id": "xia",
+      "name": "夏",
+      "start": -2070,
+      "end": -1600,
+      "capital": "阳城→斟鄩（今河南登封、偃师一带，存疑）",
+      "founder": "启（禹之子，废禅启用世袭）",
+      "royal": "姒姓",
+      "summary": "文献记载的第一个世袭王朝，二里头遗址或为其中晚期都城。部落联盟方国格局，王权有限。",
+      "events": [
+        {
+          "year": -2070,
+          "title": "禹传于启",
+          "note": "禅让制终结，'家天下'开端",
+          "importance": 5
+        },
+        {
+          "year": -1950,
+          "title": "太康失国",
+          "note": "后羿代夏，王权首次倾覆（年代为约）",
+          "importance": 3
+        },
+        {
+          "year": -1600,
+          "title": "鸣条之战",
+          "note": "商汤败夏桀，夏亡",
+          "importance": 5
+        }
+      ]
+    },
+    {
+      "id": "shang",
+      "name": "商",
+      "start": -1600,
+      "end": -1046,
+      "capital": "亳→殷（今河南安阳）",
+      "founder": "汤",
+      "royal": "子姓",
+      "summary": "青铜文明高峰，甲骨文为现存最早成熟文字。王畿直接统治 + 诸侯服属的方国联盟。",
+      "events": [
+        {
+          "year": -1600,
+          "title": "汤灭夏建商",
+          "note": "青铜礼器与甲骨占卜体系成熟",
+          "importance": 5
+        },
+        {
+          "year": -1300,
+          "title": "盘庚迁殷",
+          "note": "此后 273 年商都未迁，殷墟即此期遗存（约）",
+          "importance": 3
+        },
+        {
+          "year": -1046,
+          "title": "牧野之战",
+          "note": "周武王联军一日破商，纣王鹿台自焚",
+          "importance": 5
+        }
+      ]
+    },
+    {
+      "id": "xizhou",
+      "name": "西周",
+      "start": -1046,
+      "end": -771,
+      "capital": "镐京（今陕西西安）",
+      "founder": "周武王姬发",
+      "royal": "姬姓",
+      "summary": "封建亲戚、以藩屏周。分封 + 宗法 + 礼乐三件套，奠定华夏文明基本盘。",
+      "events": [
+        {
+          "year": -1046,
+          "title": "武王克商",
+          "note": "分封 71 国，姬姓独居 53",
+          "importance": 5
+        },
+        {
+          "year": -1042,
+          "title": "周公东征",
+          "note": "平定三监之乱，制礼作乐",
+          "importance": 4
+        },
+        {
+          "year": -841,
+          "title": "国人暴动",
+          "note": "共和行政——中国确切纪年自此年开始",
+          "importance": 4
+        },
+        {
+          "year": -771,
+          "title": "犬戎破镐京",
+          "note": "幽王死于骊山下，西周亡",
+          "importance": 5
+        }
+      ]
+    },
+    {
+      "id": "chunqiu",
+      "name": "春秋",
+      "start": -770,
+      "end": -476,
+      "capital": "洛邑（今河南洛阳）",
+      "founder": "周平王（东周始）",
+      "royal": "姬姓（周王室衰微，政在诸侯）",
+      "summary": "东周前半。王纲解纽，礼乐征伐自诸侯出，尊王攘夷，五霸更迭。",
+      "events": [
+        {
+          "year": -770,
+          "title": "平王东迁",
+          "note": "王室权威崩塌，春秋开局",
+          "importance": 4
+        },
+        {
+          "year": -651,
+          "title": "葵丘会盟",
+          "note": "齐桓公称霸顶点",
+          "importance": 3
+        },
+        {
+          "year": -536,
+          "title": "子产铸刑书",
+          "note": "中国第一部公布成文法",
+          "importance": 3
+        },
+        {
+          "year": -473,
+          "title": "越灭吴",
+          "note": "勾践称霸，春秋收官",
+          "importance": 3
+        },
+        {
+          "year": -551,
+          "title": "孔子生",
+          "note": "儒学奠基之年",
+          "importance": 4
+        }
+      ]
+    },
+    {
+      "id": "zhanguo",
+      "name": "战国",
+      "start": -475,
+      "end": -221,
+      "capital": "洛邑",
+      "founder": "周王（名存实亡）",
+      "royal": "姬姓；七雄：齐、楚、燕、韩、赵、魏、秦",
+      "summary": "东周后半。兼并战争 + 变法图强 + 百家争鸣，华夏文明青春期总爆发。",
+      "events": [
+        {
+          "year": -453,
+          "title": "三家分晋",
+          "note": "战国格局开幕",
+          "importance": 4
+        },
+        {
+          "year": -356,
+          "title": "商鞅变法",
+          "note": "秦国军国主义转型，制度碾压起点",
+          "importance": 4
+        },
+        {
+          "year": -260,
+          "title": "长平之战",
+          "note": "白起坑降卒四十万，赵亡国征兆",
+          "importance": 4
+        },
+        {
+          "year": -221,
+          "title": "秦灭六国",
+          "note": "华夏首次大一统",
+          "importance": 5
+        }
+      ]
+    },
+    {
+      "id": "qin",
+      "name": "秦",
+      "start": -221,
+      "end": -207,
+      "capital": "咸阳（今陕西咸阳）",
+      "founder": "始皇帝嬴政",
+      "royal": "嬴姓",
+      "summary": "第一个中央集权帝国：郡县、书同文、车同轨、统一度量衡。二世而亡，制度传万世。",
+      "events": [
+        {
+          "year": -221,
+          "title": "始皇称帝",
+          "note": "废分封行郡县，天下 36 郡",
+          "importance": 5
+        },
+        {
+          "year": -214,
+          "title": "北筑长城、南平百越",
+          "note": "设岭南三郡，版图南扩",
+          "importance": 3
+        },
+        {
+          "year": -213,
+          "title": "焚书",
+          "note": "民间藏诗书百家语者黥为城旦",
+          "importance": 3
+        },
+        {
+          "year": -209,
+          "title": "陈胜吴广起义",
+          "note": "王侯将相宁有种乎",
+          "importance": 4
+        },
+        {
+          "year": -207,
+          "title": "秦亡",
+          "note": "巨鹿之战破秦军主力，刘邦入关",
+          "importance": 5
+        }
+      ]
+    },
+    {
+      "id": "xihan",
+      "name": "西汉",
+      "start": -202,
+      "end": 8,
+      "capital": "长安（今陕西西安）",
+      "founder": "汉高祖刘邦",
+      "royal": "刘姓",
+      "summary": "布衣将相之局。休养生息 + 北击匈奴 + 凿空西域，开辟丝绸之路，独尊儒术。",
+      "events": [
+        {
+          "year": -202,
+          "title": "垓下之战",
+          "note": "项羽乌江自刎，汉定天下",
+          "importance": 5
+        },
+        {
+          "year": -154,
+          "title": "七国之乱",
+          "note": "削藩战争，中央集权胜出",
+          "importance": 3
+        },
+        {
+          "year": -138,
+          "title": "张骞出使西域",
+          "note": "丝绸之路凿空",
+          "importance": 4
+        },
+        {
+          "year": -121,
+          "title": "河西大捷",
+          "note": "霍去病断匈奴右臂，置河西四郡",
+          "importance": 3
+        },
+        {
+          "year": -60,
+          "title": "设西域都护府",
+          "note": "西域正式纳入汉帝国版图",
+          "importance": 4
+        },
+        {
+          "year": 8,
+          "title": "王莽篡汉",
+          "note": "西汉终",
+          "importance": 5
+        }
+      ]
+    },
+    {
+      "id": "xin",
+      "name": "新",
+      "start": 9,
+      "end": 23,
+      "capital": "常安（长安）",
+      "founder": "王莽",
+      "royal": "王",
+      "summary": "外戚禅让的短命王朝。王莽改制（王田、私属、五均六筦）复古失败，天下大乱。",
+      "events": [
+        {
+          "year": 9,
+          "title": "王莽称帝",
+          "note": "托古改制，触怒豪强与百姓",
+          "importance": 4
+        },
+        {
+          "year": 17,
+          "title": "绿林赤眉并起",
+          "note": "天下大乱开始",
+          "importance": 3
+        },
+        {
+          "year": 23,
+          "title": "昆阳之战",
+          "note": "刘秀以少胜多，新朝崩溃",
+          "importance": 4
+        }
+      ]
+    },
+    {
+      "id": "donghan",
+      "name": "东汉",
+      "start": 25,
+      "end": 220,
+      "capital": "洛阳",
+      "founder": "汉光武帝刘秀",
+      "royal": "刘姓",
+      "summary": "光武中兴。造纸、佛教东传、西域经略；末年外戚宦官交替专权，黄巾一起而崩。",
+      "events": [
+        {
+          "year": 25,
+          "title": "刘秀称帝",
+          "note": "柔道治国，光武中兴",
+          "importance": 5
+        },
+        {
+          "year": 73,
+          "title": "班超使西域",
+          "note": "以三十六骑定西域，丝路重开",
+          "importance": 3
+        },
+        {
+          "year": 105,
+          "title": "蔡伦造纸",
+          "note": "纸张普及的知识革命起点",
+          "importance": 4
+        },
+        {
+          "year": 184,
+          "title": "黄巾起义",
+          "note": "苍天已死黄天当立",
+          "importance": 4
+        },
+        {
+          "year": 190,
+          "title": "董卓迁都",
+          "note": "东汉名存实亡",
+          "importance": 3
+        },
+        {
+          "year": 220,
+          "title": "曹丕篡汉",
+          "note": "东汉亡，三国开局",
+          "importance": 5
+        }
+      ]
+    },
+    {
+      "id": "sanguo",
+      "name": "三国",
+      "start": 220,
+      "end": 280,
+      "capital": "魏洛阳 / 蜀成都 / 吴建业（今南京）",
+      "founder": "曹丕 / 刘备 / 孙权",
+      "royal": "曹、刘、孙三姓并立",
+      "summary": "魏蜀吴鼎立。屯田制、士族崛起、南方开发的第一次高潮。",
+      "events": [
+        {
+          "year": 220,
+          "title": "曹丕建魏",
+          "note": "东汉禅让，三国序幕",
+          "importance": 3
+        },
+        {
+          "year": 221,
+          "title": "刘备称帝",
+          "note": "汉中之王，成都继汉统"
+        },
+        {
+          "year": 229,
+          "title": "孙权称帝",
+          "note": "三国正式鼎立"
+        },
+        {
+          "year": 228,
+          "title": "诸葛亮北伐",
+          "note": "六出祁山，鞠躬尽瘁",
+          "importance": 3
+        },
+        {
+          "year": 263,
+          "title": "魏灭蜀",
+          "note": "邓艾阴平奇兵",
+          "importance": 3
+        },
+        {
+          "year": 280,
+          "title": "西晋灭吴",
+          "note": "天下重归统一",
+          "importance": 4
+        }
+      ]
+    },
+    {
+      "id": "xijin",
+      "name": "西晋",
+      "start": 266,
+      "end": 316,
+      "capital": "洛阳",
+      "founder": "晋武帝司马炎",
+      "royal": "司马姓",
+      "summary": "篡魏平吴短暂统一。门阀政治 + 分封宗王埋雷，八王之乱后神州沉陆。",
+      "events": [
+        {
+          "year": 266,
+          "title": "司马炎篡魏",
+          "note": "魏晋禅让剧本重演"
+        },
+        {
+          "year": 280,
+          "title": "灭吴统一",
+          "note": "三国归晋",
+          "importance": 4
+        },
+        {
+          "year": 291,
+          "title": "八王之乱",
+          "note": "宗王内战十六年，国力耗尽",
+          "importance": 4
+        },
+        {
+          "year": 311,
+          "title": "永嘉之乱",
+          "note": "匈奴刘曜破洛阳，中原板荡",
+          "importance": 4
+        },
+        {
+          "year": 316,
+          "title": "西晋亡",
+          "note": "长安陷落",
+          "importance": 5
+        }
+      ]
+    },
+    {
+      "id": "dongjin",
+      "name": "东晋十六国",
+      "start": 317,
+      "end": 420,
+      "capital": "建康（今南京）",
+      "founder": "晋元帝司马睿",
+      "royal": "司马姓（南朝开端）；北方十六国各族迭兴",
+      "summary": "衣冠南渡，王与马共天下。北方陷入五胡十六国混战，门阀士族守护江南文明火种。",
+      "events": [
+        {
+          "year": 317,
+          "title": "东晋建立",
+          "note": "王导辅政，共天下格局",
+          "importance": 3
+        },
+        {
+          "year": 383,
+          "title": "淝水之战",
+          "note": "谢玄八万破前秦百万，草木皆兵典故",
+          "importance": 4
+        },
+        {
+          "year": 420,
+          "title": "刘裕代晋",
+          "note": "南朝宋始",
+          "importance": 4
+        }
+      ]
+    },
+    {
+      "id": "nanbeichao",
+      "name": "南北朝",
+      "start": 420,
+      "end": 589,
+      "capital": "南朝：建康 / 北朝：平城→洛阳→邺",
+      "founder": "刘裕（宋）/ 拓跋珪（北魏）",
+      "royal": "南朝刘、萧、陈；北朝拓跋、元、高、宇文",
+      "summary": "南北对峙。北魏汉化改革、均田制、佛教鼎盛；南方经济开发加速，隋统一前夜。",
+      "events": [
+        {
+          "year": 439,
+          "title": "北魏统一北方",
+          "note": "北朝开场",
+          "importance": 3
+        },
+        {
+          "year": 494,
+          "title": "孝文帝迁都洛阳",
+          "note": "全面汉化：易服、改姓、通婚",
+          "importance": 4
+        },
+        {
+          "year": 502,
+          "title": "梁武帝即位",
+          "note": "南朝文化巅峰，舍身入佛"
+        },
+        {
+          "year": 577,
+          "title": "北周统一北方",
+          "note": "关陇集团崛起",
+          "importance": 3
+        },
+        {
+          "year": 589,
+          "title": "隋灭陈",
+          "note": "三百年分裂终局",
+          "importance": 5
+        }
+      ]
+    },
+    {
+      "id": "sui",
+      "name": "隋",
+      "start": 581,
+      "end": 618,
+      "capital": "大兴（长安）→ 东都洛阳",
+      "founder": "隋文帝杨坚",
+      "royal": "杨姓",
+      "summary": "再造统一。开皇之治、大运河、科举雏形——一个把后世千年制度一次写完的短命王朝。",
+      "events": [
+        {
+          "year": 581,
+          "title": "杨坚篡周",
+          "note": "北周静帝禅让"
+        },
+        {
+          "year": 589,
+          "title": "灭陈统一",
+          "note": "结束近四百年分裂",
+          "importance": 5
+        },
+        {
+          "year": 605,
+          "title": "开凿大运河",
+          "note": "贯通南北经济大动脉",
+          "importance": 4
+        },
+        {
+          "year": 611,
+          "title": "隋末大乱",
+          "note": "三征高句丽 + 徭役，群雄并起",
+          "importance": 4
+        },
+        {
+          "year": 618,
+          "title": "江都之变",
+          "note": "宇文化及弑炀帝，隋亡",
+          "importance": 5
+        }
+      ]
+    },
+    {
+      "id": "tang",
+      "name": "唐",
+      "start": 618,
+      "end": 907,
+      "capital": "长安（今西安）",
+      "founder": "唐高祖李渊",
+      "royal": "李姓",
+      "summary": "中华文明黄金时代。贞观开元、万国来朝、诗歌盛唐；安史之乱后藩镇割据，黄巢起义致命一击。",
+      "events": [
+        {
+          "year": 618,
+          "title": "李渊建唐",
+          "note": "定都长安",
+          "importance": 5
+        },
+        {
+          "year": 626,
+          "title": "玄武门之变",
+          "note": "李世民夺位，贞观开启",
+          "importance": 4
+        },
+        {
+          "year": 640,
+          "title": "灭高昌设安西都护府",
+          "note": "西域纳入版图",
+          "importance": 3
+        },
+        {
+          "year": 690,
+          "title": "武周代唐",
+          "note": "武则天称帝，十五年后复唐",
+          "importance": 4
+        },
+        {
+          "year": 755,
+          "title": "安史之乱",
+          "note": "盛唐终结，藩镇割据始",
+          "importance": 5
+        },
+        {
+          "year": 907,
+          "title": "朱温篡唐",
+          "note": "唐亡，五代开局",
+          "importance": 5
+        }
+      ]
+    },
+    {
+      "id": "wudai",
+      "name": "五代十国",
+      "start": 907,
+      "end": 979,
+      "capital": "开封/洛阳（中原五代）；各国自立",
+      "founder": "朱温（后梁）",
+      "royal": "五代：朱、李、石、刘、郭、柴；十国：杨、李、王、孟、刘、高、马、钱等",
+      "summary": "唐末藩镇割据的延续。北方走马换王，南方十国相对安定，经济重心南移加速。",
+      "events": [
+        {
+          "year": 907,
+          "title": "朱温建后梁",
+          "note": "五代第一朝",
+          "importance": 3
+        },
+        {
+          "year": 916,
+          "title": "耶律阿保机建契丹",
+          "note": "辽国登场，燕云之患伏笔",
+          "importance": 3
+        },
+        {
+          "year": 936,
+          "title": "石敬瑭割燕云十六州",
+          "note": "中原北方门户洞开四百年",
+          "importance": 4
+        },
+        {
+          "year": 960,
+          "title": "陈桥兵变",
+          "note": "赵匡胤黄袍加身，北宋立",
+          "importance": 5
+        },
+        {
+          "year": 979,
+          "title": "北汉降宋",
+          "note": "十国终局",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "id": "beisong",
+      "name": "北宋",
+      "start": 960,
+      "end": 1127,
+      "capital": "东京开封府（今河南开封）",
+      "founder": "宋太祖赵匡胤",
+      "royal": "赵姓",
+      "summary": "重文轻武、强干弱枝。经济文化登峰造极（交子、活字、理学），军事积弱，岁币买和平。",
+      "events": [
+        {
+          "year": 960,
+          "title": "北宋建立",
+          "note": "杯酒释兵权，文官政治定型",
+          "importance": 5
+        },
+        {
+          "year": 1004,
+          "title": "澶渊之盟",
+          "note": "宋辽百年和平，岁币三十万",
+          "importance": 4
+        },
+        {
+          "year": 1069,
+          "title": "王安石变法",
+          "note": "熙宁新政，党争漩涡起点",
+          "importance": 4
+        },
+        {
+          "year": 1127,
+          "title": "靖康之变",
+          "note": "金军破开封，二帝北狩，北宋亡",
+          "importance": 5
+        }
+      ]
+    },
+    {
+      "id": "liao",
+      "name": "辽（契丹）",
+      "start": 916,
+      "end": 1125,
+      "capital": "上京临潢府（今内蒙古巴林左旗）",
+      "founder": "耶律阿保机",
+      "royal": "耶律姓",
+      "summary": "契丹草原帝国，北面官/南面官二元统治。与北宋并立百余年，控制燕云十六州。",
+      "events": [
+        {
+          "year": 916,
+          "title": "建国",
+          "note": "耶律阿保机称天皇帝",
+          "importance": 4
+        },
+        {
+          "year": 936,
+          "title": "得燕云十六州",
+          "note": "版图南扩至华北北缘",
+          "importance": 3
+        },
+        {
+          "year": 1005,
+          "title": "澶渊之盟",
+          "note": "宋辽兄弟之国，百年和平",
+          "importance": 4
+        },
+        {
+          "year": 1125,
+          "title": "辽亡于金",
+          "note": "天祚帝被俘",
+          "importance": 4
+        }
+      ]
+    },
+    {
+      "id": "xixia",
+      "name": "西夏",
+      "start": 1038,
+      "end": 1227,
+      "capital": "兴庆府（今宁夏银川）",
+      "founder": "李元昊",
+      "royal": "李姓（拓跋氏赐姓）",
+      "summary": "党项羌建立的西北政权。独造西夏文，控河西走廊丝路要冲，与宋辽金并立近两百年。",
+      "events": [
+        {
+          "year": 1038,
+          "title": "元昊称帝",
+          "note": "西夏立国",
+          "importance": 4
+        },
+        {
+          "year": 1044,
+          "title": "庆历和议",
+          "note": "宋夏和，岁赐绢茶银二十五万",
+          "importance": 3
+        },
+        {
+          "year": 1227,
+          "title": "亡于蒙古",
+          "note": "中兴府陷落",
+          "importance": 4
+        }
+      ]
+    },
+    {
+      "id": "jin",
+      "name": "金",
+      "start": 1115,
+      "end": 1234,
+      "capital": "上京（今黑龙江阿城）→ 中都（今北京）",
+      "founder": "完颜阿骨打",
+      "royal": "完颜姓",
+      "summary": "女真灭辽破宋，据有中原。海陵王迁都燕京、正隆南征，世宗小尧舜，蒙古起而金衰。",
+      "events": [
+        {
+          "year": 1115,
+          "title": "阿骨打建金",
+          "note": "完颜部崛起于白山黑水",
+          "importance": 4
+        },
+        {
+          "year": 1125,
+          "title": "灭辽",
+          "note": "北方草原易主",
+          "importance": 3
+        },
+        {
+          "year": 1127,
+          "title": "靖康之变",
+          "note": "俘徽钦二帝，北宋亡",
+          "importance": 4
+        },
+        {
+          "year": 1153,
+          "title": "海陵王迁都中都",
+          "note": "北京首次成为王朝都城"
+        },
+        {
+          "year": 1234,
+          "title": "金亡于宋蒙联军",
+          "note": "蔡州城破",
+          "importance": 4
+        }
+      ]
+    },
+    {
+      "id": "nansong",
+      "name": "南宋",
+      "start": 1127,
+      "end": 1279,
+      "capital": "临安（今浙江杭州）",
+      "founder": "宋高宗赵构",
+      "royal": "赵姓",
+      "summary": "偏安江南而经济文化再攀高峰：市井、理学、海外贸易、火药火器实用化。崖山之后无中国之叹。",
+      "events": [
+        {
+          "year": 1127,
+          "title": "南宋建立",
+          "note": "赵构南京应天即位，后迁临安",
+          "importance": 4
+        },
+        {
+          "year": 1141,
+          "title": "绍兴和议",
+          "note": "称臣纳贡，划淮河为界",
+          "importance": 3
+        },
+        {
+          "year": 1163,
+          "title": "隆兴北伐",
+          "note": "符离之败，主和派得势",
+          "importance": 3
+        },
+        {
+          "year": 1276,
+          "title": "临安降元",
+          "note": "谢太后奉传国玺出降",
+          "importance": 4
+        },
+        {
+          "year": 1279,
+          "title": "崖山之战",
+          "note": "陆秀夫负帝昺投海，南宋亡",
+          "importance": 5
+        }
+      ]
+    },
+    {
+      "id": "yuan",
+      "name": "元",
+      "start": 1271,
+      "end": 1368,
+      "capital": "大都（今北京）",
+      "founder": "元世祖忽必烈",
+      "royal": "孛儿只斤姓",
+      "summary": "蒙古世界帝国本部。行省制度、纸币流通、大运河截弯取直、海陆丝路并举，中西交通极盛。",
+      "events": [
+        {
+          "year": 1271,
+          "title": "建国号大元",
+          "note": "取《易经》大哉乾元",
+          "importance": 4
+        },
+        {
+          "year": 1279,
+          "title": "灭宋统一",
+          "note": "崖山之后天下一统",
+          "importance": 5
+        },
+        {
+          "year": 1281,
+          "title": "征日本失败",
+          "note": "台风毁船，'神风'典故",
+          "importance": 3
+        },
+        {
+          "year": 1351,
+          "title": "红巾军起义",
+          "note": "石人一只眼，挑动黄河天下反",
+          "importance": 4
+        },
+        {
+          "year": 1368,
+          "title": "明军攻大都",
+          "note": "元顺帝北逃，元亡",
+          "importance": 5
+        }
+      ]
+    },
+    {
+      "id": "ming",
+      "name": "明",
+      "start": 1368,
+      "end": 1644,
+      "capital": "南京 → 北京（1421 年迁都）",
+      "founder": "明太祖朱元璋",
+      "royal": "朱姓",
+      "summary": "驱逐胡虏、恢复中华。洪武体制、郑和下西洋、阳明心学、晚明商品经济与西学东渐；甲申之变而亡。",
+      "events": [
+        {
+          "year": 1368,
+          "title": "朱元璋建明",
+          "note": "定都应天，废丞相",
+          "importance": 5
+        },
+        {
+          "year": 1399,
+          "title": "靖难之役",
+          "note": "燕王朱棣夺位",
+          "importance": 4
+        },
+        {
+          "year": 1421,
+          "title": "迁都北京",
+          "note": "天子守国门",
+          "importance": 3
+        },
+        {
+          "year": 1405,
+          "title": "郑和下西洋",
+          "note": "七下西洋，宝船舰队抵达东非",
+          "importance": 4
+        },
+        {
+          "year": 1449,
+          "title": "土木堡之变",
+          "note": "英宗被俘，北京保卫战",
+          "importance": 4
+        },
+        {
+          "year": 1572,
+          "title": "张居正改革",
+          "note": "一条鞭法，回光返照的万历新政",
+          "importance": 3
+        },
+        {
+          "year": 1644,
+          "title": "甲申之变",
+          "note": "李自成破北京，崇祯自缢，明亡",
+          "importance": 5
+        }
+      ]
+    },
+    {
+      "id": "qing",
+      "name": "清",
+      "start": 1636,
+      "end": 1911,
+      "capital": "北京",
+      "founder": "清太宗皇太极（1636 改国号）",
+      "royal": "爱新觉罗姓",
+      "summary": "满洲入关定鼎。康雍乾盛世疆域约 1316 万平方公里，多民族帝国巅峰；鸦片战争后沦为半殖民地，辛亥而终。",
+      "events": [
+        {
+          "year": 1636,
+          "title": "皇太极改国号清",
+          "note": "后金改清，建号崇德",
+          "importance": 4
+        },
+        {
+          "year": 1644,
+          "title": "入关定鼎",
+          "note": "顺治迁都北京",
+          "importance": 5
+        },
+        {
+          "year": 1683,
+          "title": "收复台湾",
+          "note": "设台湾府，隶属福建",
+          "importance": 3
+        },
+        {
+          "year": 1689,
+          "title": "尼布楚条约",
+          "note": "中国首个近代边界条约",
+          "importance": 3
+        },
+        {
+          "year": 1757,
+          "title": "平定准噶尔",
+          "note": "新疆纳入版图，疆域极盛",
+          "importance": 4
+        },
+        {
+          "year": 1840,
+          "title": "鸦片战争",
+          "note": "近代屈辱开端",
+          "importance": 5
+        },
+        {
+          "year": 1851,
+          "title": "太平天国运动",
+          "note": "十四年战乱，半壁江山",
+          "importance": 4
+        },
+        {
+          "year": 1894,
+          "title": "甲午战败",
+          "note": "《马关条约》，洋务运动破产",
+          "importance": 4
+        },
+        {
+          "year": 1911,
+          "title": "辛亥革命",
+          "note": "武昌起义，清朝亡",
+          "importance": 5
+        }
+      ]
+    },
+    {
+      "id": "minguo",
+      "name": "中华民国",
+      "start": 1912,
+      "end": 1949,
+      "capital": "南京 → 北京（北洋）→ 南京 → 重庆 → 南京",
+      "founder": "孙中山",
+      "royal": "无帝制；北洋政府/国民政府",
+      "summary": "从帝制到共和的转型期。军阀混战、抗战、内战交替；1949 年中华人民共和国成立，民国时期在大陆结束。",
+      "events": [
+        {
+          "year": 1912,
+          "title": "中华民国成立",
+          "note": "孙中山就任临时大总统，清帝退位",
+          "importance": 5
+        },
+        {
+          "year": 1919,
+          "title": "五四运动",
+          "note": "新文化运动高潮",
+          "importance": 4
+        },
+        {
+          "year": 1928,
+          "title": "东北易帜",
+          "note": "北伐完成，名义统一"
+        },
+        {
+          "year": 1931,
+          "title": "九一八事变",
+          "note": "东北沦陷，十四年抗战开始",
+          "importance": 4
+        },
+        {
+          "year": 1937,
+          "title": "全面抗战爆发",
+          "note": "七七事变，八年抗战",
+          "importance": 5
+        },
+        {
+          "year": 1945,
+          "title": "抗战胜利",
+          "note": "台湾光复，联合国五常",
+          "importance": 5
+        },
+        {
+          "year": 1949,
+          "title": "中华人民共和国成立",
+          "note": "民国时期在大陆结束",
+          "importance": 5
+        }
+      ]
+    }
+  ]
+}

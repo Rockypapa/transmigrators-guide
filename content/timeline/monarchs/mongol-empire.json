@@ -1,0 +1,218 @@
+{
+  "id": "mongol-empire",
+  "monarchs": [
+    {
+      "name": "成吉思汗",
+      "title": "大汗",
+      "reignStart": 1206,
+      "reignEnd": 1227,
+      "eraNames": [],
+      "achievements": [
+        "1206 年统一蒙古诸部，被推举为成吉思汗，建立大蒙古国。",
+        "发动西征，灭花剌子模，兵锋抵达东欧与西亚。",
+        "攻灭西夏，1227 年于军中去世。"
+      ],
+      "evaluation": "世界史上疆域最广的陆上帝国的奠基者，其军事与制度遗产影响深远。"
+    },
+    {
+      "name": "拖雷",
+      "title": "监国",
+      "reignStart": 1227,
+      "reignEnd": 1229,
+      "eraNames": [],
+      "achievements": [
+        "成吉思汗幼子，父亲死后监国。",
+        "1229 年忽里台推举窝阔台为大汗。"
+      ],
+      "evaluation": "过渡监国，其子蒙哥、忽必烈后来均成大任。",
+      "note": "监国期间未称大汗。"
+    },
+    {
+      "name": "窝阔台",
+      "title": "大汗",
+      "reignStart": 1229,
+      "reignEnd": 1241,
+      "eraNames": [],
+      "achievements": [
+        "1229 年即大汗位，建立哈拉和林都城。",
+        "1234 年联宋灭金，派拔都西征欧洲。",
+        "确立驿站制度与赋税体系。"
+      ],
+      "evaluation": "蒙古帝国制度化的关键大汗。"
+    },
+    {
+      "name": "乃马真后",
+      "title": "称制",
+      "reignStart": 1241,
+      "reignEnd": 1246,
+      "eraNames": [],
+      "achievements": [
+        "窝阔台死后称制，主持朝政。",
+        "1246 年忽里台推举贵由为大汗。"
+      ],
+      "evaluation": "蒙古帝国女性摄政的代表，其称制期政治腐败。",
+      "note": "称制期间未称大汗。"
+    },
+    {
+      "name": "贵由",
+      "title": "大汗",
+      "reignStart": 1246,
+      "reignEnd": 1248,
+      "eraNames": [],
+      "achievements": [
+        "1246 年即大汗位，与拔都矛盾激化。",
+        "1248 年西征途中去世。"
+      ],
+      "evaluation": "短命大汗，其死引发帝国继承危机。"
+    },
+    {
+      "name": "海迷失后",
+      "title": "称制",
+      "reignStart": 1248,
+      "reignEnd": 1251,
+      "eraNames": [],
+      "achievements": [
+        "贵由死后称制，与拔都、蒙哥争夺汗位。",
+        "1251 年蒙哥即位后被处死。"
+      ],
+      "evaluation": "帝国分裂前夜的政治人物。",
+      "note": "称制期间未称大汗。"
+    },
+    {
+      "name": "蒙哥",
+      "title": "大汗",
+      "reignStart": 1251,
+      "reignEnd": 1259,
+      "eraNames": [],
+      "achievements": [
+        "拖雷长子，1251 年即大汗位，强化中央集权。",
+        "派忽必烈经略云南，旭烈兀西征西亚。",
+        "1259 年攻宋途中死于钓鱼城下。"
+      ],
+      "evaluation": "蒙古帝国最后一位被全帝国承认的大汗。"
+    },
+    {
+      "name": "忽必烈",
+      "title": "大汗（元世祖）",
+      "reignStart": 1260,
+      "reignEnd": 1294,
+      "eraNames": [{ "name": "中统", "start": 1260, "end": 1264 }, { "name": "至元", "start": 1264, "end": 1294 }],
+      "achievements": [
+        "1260 年即大汗位，1271 年建元朝，定都大都。",
+        "1279 年灭南宋，统一中国。",
+        "推行行省制度，兼容汉法与蒙古旧制。"
+      ],
+      "evaluation": "元朝的建立者，其统治使蒙古帝国重心转向东亚。"
+    },
+    {
+      "name": "铁穆耳",
+      "title": "元成宗",
+      "reignStart": 1294,
+      "reignEnd": 1307,
+      "eraNames": [{ "name": "元贞", "start": 1295, "end": 1297 }, { "name": "大德", "start": 1297, "end": 1307 }],
+      "achievements": [
+        "停止对外扩张，与西北诸汗国达成和解。",
+        "维持元朝与四大汗国的宗主关系。"
+      ],
+      "evaluation": "守成之君，其治世被视为元朝稳定期。"
+    },
+    {
+      "name": "海山",
+      "title": "元武宗",
+      "reignStart": 1307,
+      "reignEnd": 1311,
+      "eraNames": [{ "name": "至大", "start": 1308, "end": 1311 }],
+      "achievements": [
+        "以军事力量夺取帝位。",
+        "滥发纸币、封赏过度，财政恶化。"
+      ],
+      "evaluation": "武功有余、理财无方的皇帝。"
+    },
+    {
+      "name": "爱育黎拔力八达",
+      "title": "元仁宗",
+      "reignStart": 1311,
+      "reignEnd": 1320,
+      "eraNames": [{ "name": "皇庆", "start": 1312, "end": 1314 }, { "name": "延祐", "start": 1314, "end": 1320 }],
+      "achievements": [
+        "恢复科举，重用汉儒。",
+        "推行「延祐经理」，整顿田赋。"
+      ],
+      "evaluation": "元朝汉化程度较高的皇帝。"
+    },
+    {
+      "name": "硕德八剌",
+      "title": "元英宗",
+      "reignStart": 1320,
+      "reignEnd": 1323,
+      "eraNames": [{ "name": "至治", "start": 1321, "end": 1323 }],
+      "achievements": [
+        "推行新政，裁减冗官，颁布《大元通制》。",
+        "1323 年南坡之变中被刺杀。"
+      ],
+      "evaluation": "改革未竟的年轻皇帝，其死使元朝改革中断。"
+    },
+    {
+      "name": "也孙铁木儿",
+      "title": "元泰定帝",
+      "reignStart": 1323,
+      "reignEnd": 1328,
+      "eraNames": [{ "name": "泰定", "start": 1324, "end": 1328 }, { "name": "致和", "start": 1328, "end": 1328 }],
+      "achievements": [
+        "南坡之变后继位，停止英宗新政。",
+        "维持帝国表面稳定，但内部矛盾加剧。"
+      ],
+      "evaluation": "保守派拥立的皇帝，元朝进入末期动荡。"
+    },
+    {
+      "name": "阿速吉八",
+      "title": "元天顺帝",
+      "reignStart": 1328,
+      "reignEnd": 1328,
+      "eraNames": [{ "name": "天顺", "start": 1328, "end": 1328 }],
+      "achievements": [
+        "泰定帝之子，上都派拥立，与大都派内战。",
+        "在位仅月余即败亡。"
+      ],
+      "evaluation": "两都之争中的短命皇帝。"
+    },
+    {
+      "name": "图帖睦尔",
+      "title": "元文宗",
+      "reignStart": 1328,
+      "reignEnd": 1332,
+      "eraNames": [{ "name": "天历", "start": 1328, "end": 1330 }, { "name": "至顺", "start": 1330, "end": 1333 }],
+      "achievements": [
+        "两都之战获胜，确立大都政权。",
+        "设立奎章阁，编纂《经世大典》。"
+      ],
+      "evaluation": "文化修养较高的皇帝，但其得位伴随血腥内战。"
+    },
+    {
+      "name": "懿璘质班",
+      "title": "元宁宗",
+      "reignStart": 1332,
+      "reignEnd": 1332,
+      "eraNames": [{ "name": "至顺", "start": 1330, "end": 1333 }],
+      "achievements": [
+        "七岁即位，在位仅五十三天。",
+        "早夭后由妥懽帖睦尔继位。"
+      ],
+      "evaluation": "元朝最短命的皇帝。"
+    },
+    {
+      "name": "妥懽帖睦尔",
+      "title": "元顺帝",
+      "reignStart": 1333,
+      "reignEnd": 1368,
+      "eraNames": [{ "name": "元统", "start": 1333, "end": 1335 }, { "name": "至元", "start": 1335, "end": 1340 }, { "name": "至正", "start": 1341, "end": 1370 }],
+      "achievements": [
+        "在位前期推行至正新政，后期政治腐败。",
+        "1351 年红巾军起义爆发，元朝统治崩溃。",
+        "1368 年明军攻入大都，北逃上都，元朝灭亡。"
+      ],
+      "evaluation": "元朝末代皇帝，其统治见证蒙古在中原统治的终结。",
+      "note": "1368 年退出中原，北元继续沿用其年号至 1370 年。"
+    }
+  ]
+}

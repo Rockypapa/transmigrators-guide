@@ -1,0 +1,29 @@
+{
+  "id": "matchlock",
+  "order": 31,
+  "title": "火绳枪 · 枪机剖面",
+  "scale": "单位 cm · 侧视/局部剖",
+  "intro": "火绳夹在蛇形杆上，扳机把燃着的火绳压向药池，先点燃池中引药，再经火门引燃枪管主装药。结构比火铳可靠，但怕风怕雨；火绳燃烧速度 5–15 cm/min，出征前要算好长度。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='368' x2='720' y2='368'/><path class='td-tube' d='M110 190 L560 190'/><path class='td-tube-in' d='M110 190 L560 190'/><rect class='td-p td-paper-fill' x='96' y='176' width='18' height='28' rx='3'/><path class='td-p td-paper-fill' d='M520 208 L700 208 L700 260 L620 300 L520 300 Z'/><path class='td-p td-paper-fill' d='M600 300 L700 300 L700 350 L580 350 Z'/><rect class='td-p td-paper-fill' x='492' y='196' width='72' height='44' rx='4'/><path class='td-p td-paper-fill' d='M508 196 L520 156 L546 156 L532 196 Z'/><path class='td-w' d='M526 156 C 520 134 534 120 526 102'/><circle class='td-p td-paper-fill' cx='526' cy='98' r='7'/><rect class='td-p td-soft' x='540' y='205' width='18' height='10'/><line class='td-p' x1='552' y1='214' x2='552' y2='232'/><path class='td-p' d='M558 232 L582 250'/><path class='td-p td-paper-fill' d='M520 250 L548 250 L548 268 L520 268 Z'/><line class='td-p' x1='500' y1='240' x2='520' y2='258'/><line class='td-t' x1='480' y1='230' x2='492' y2='214'/><line class='td-dim' x1='110' y1='210' x2='110' y2='300'/><line class='td-dim' x1='560' y1='210' x2='560' y2='300'/><line class='td-dim' x1='110' y1='300' x2='560' y2='300' marker-start='url(#__A__)' marker-end='url(#__A__)'/><text class='td-txt td-txt-s' x='335' y='326' text-anchor='middle'>枪管 80–120</text>",
+  "callouts": [
+    { "no": 1, "x": 300, "y": 190, "tx": 300, "ty": 130 },
+    { "no": 2, "x": 550, "y": 210, "tx": 612, "ty": 174 },
+    { "no": 3, "x": 526, "y": 120, "tx": 470, "ty": 82 },
+    { "no": 4, "x": 520, "y": 170, "tx": 442, "ty": 150 },
+    { "no": 5, "x": 530, "y": 258, "tx": 470, "ty": 314 },
+    { "no": 6, "x": 650, "y": 300, "tx": 700, "ty": 386 }
+  ],
+  "parts": [
+    { "no": 1, "name": "枪管", "spec": "锻铁或青铜，口径 12–20 mm，壁厚 ≥3 mm" },
+    { "no": 2, "name": "药池", "spec": "引火药池，带盖防风雨；火门通枪管" },
+    { "no": 3, "name": "火绳", "spec": "麻绳浸硝水晾干，燃烧 5–15 cm/min" },
+    { "no": 4, "name": "蛇形夹", "spec": "S 形杠杆，扳机带动火绳压向药池" },
+    { "no": 5, "name": "扳机", "spec": "简单杠杆，行程 1–2 cm" },
+    { "no": 6, "name": "枪托", "spec": "硬木，抵肩处加宽，枪管用箍固定" }
+  ],
+  "notes": [
+    "火绳夹要能调节松紧，烧短后可往下送。",
+    "风大时药池盖半开，点火后立即合盖，避免余药被吹散。"
+  ]
+}

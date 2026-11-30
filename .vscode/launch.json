@@ -1,0 +1,39 @@
+{
+  // 使用 VS Code 的「运行和调试」面板（Ctrl+Shift+D）选择配置后按 F5。
+  // 配置会自动执行 .vscode/tasks.json 里的任务启动服务，再用 Edge/Chrome 打开页面。
+  "version": "0.2.0",
+  "configurations": [
+    {
+      // 推荐：Windows 自带 Edge，无需额外安装
+      "name": "Edge：Vite 开发预览",
+      "type": "msedge",
+      "request": "launch",
+      "url": "http://localhost:5173",
+      "webRoot": "${workspaceFolder}/app",
+      "preLaunchTask": "vite: dev",
+      "postDebugTask": "vite: stop",
+      "sourceMaps": true
+    },
+    {
+      // 已安装 Chrome 时使用
+      "name": "Chrome：Vite 开发预览",
+      "type": "pwa-chrome",
+      "request": "launch",
+      "url": "http://localhost:5173",
+      "webRoot": "${workspaceFolder}/app",
+      "preLaunchTask": "vite: dev",
+      "postDebugTask": "vite: stop",
+      "sourceMaps": true
+    },
+    {
+      // 生产构建预览：先 build，再以 4173 端口打开 dist
+      "name": "Edge：生产构建预览",
+      "type": "msedge",
+      "request": "launch",
+      "url": "http://localhost:4173",
+      "webRoot": "${workspaceFolder}/app/dist",
+      "preLaunchTask": "vite: build-and-preview",
+      "postDebugTask": "vite: stop"
+    }
+  ]
+}

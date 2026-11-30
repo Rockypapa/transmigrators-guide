@@ -1,0 +1,18 @@
+{
+  "id": "xizhou",
+  "monarchs": [
+    { "name": "周武王", "title": "周王", "reignStart": -1046, "reignEnd": -1043, "eraNames": [], "achievements": ["牧野之战灭商，建立周朝，定都镐京。", "分封诸侯，确立封建与宗法秩序。"], "evaluation": "周朝开国君主，其分封制影响中国数百年。", "officials": [{ "name": "姜子牙", "role": "太师", "note": "牧野之战主帅，齐国始祖。" }, { "name": "周公旦", "role": "辅政", "note": "武王之弟，制礼作乐。" }], "events": [{ "year": -1046, "title": "牧野之战", "note": "周武王击败商纣，商亡。" }] },
+    { "name": "周成王", "title": "周王", "reignStart": -1042, "reignEnd": -1021, "eraNames": [], "achievements": ["年幼即位，由周公旦摄政。", "平定三监之乱与东夷，营建洛邑，巩固周朝统治。", "「成康之治」的开端。"], "evaluation": "周朝制度巩固的关键时期，周公辅政成为后世典范。", "officials": [{ "name": "周公旦", "role": "摄政", "note": "平定三监之乱，制礼作乐。" }, { "name": "召公奭", "role": "太保", "note": "与周公共同辅政。" }], "events": [{ "year": -1042, "title": "三监之乱", "note": "管叔、蔡叔联合武庚叛乱，周公东征平定。" }] },
+    { "name": "周康王", "title": "周王", "reignStart": -1020, "reignEnd": -996, "eraNames": [], "achievements": ["延续成王政策，天下安宁，史称「成康之治」。", "征伐鬼方，扩展周朝影响。"], "evaluation": "周朝最安定的时期之一，刑罚四十余年不用。" },
+    { "name": "周昭王", "title": "周王", "reignStart": -995, "reignEnd": -977, "eraNames": [], "achievements": ["南征荆楚，丧师于汉水，本人溺死（一说）。"], "evaluation": "周朝由盛转衰的转折点。" },
+    { "name": "周穆王", "title": "周王", "reignStart": -976, "reignEnd": -922, "eraNames": [], "achievements": ["西征犬戎，东伐徐夷，周朝疆域扩展。", "《穆天子传》记其西游传说。"], "evaluation": "传奇色彩浓厚的君主，其远征消耗国力。" },
+    { "name": "周共王", "title": "周王", "reignStart": -922, "reignEnd": -900, "eraNames": [], "achievements": ["国库空虚，裁减军队，周朝国力下降。"], "evaluation": "衰落期的守成君主。" },
+    { "name": "周懿王", "title": "周王", "reignStart": -899, "reignEnd": -892, "eraNames": [], "achievements": ["戎狄交侵，周朝被迫迁都（一说）。"], "evaluation": "外患加剧的时期。" },
+    { "name": "周孝王", "title": "周王", "reignStart": -891, "reignEnd": -886, "eraNames": [], "achievements": ["封秦非子于秦，秦国由此起源。"], "evaluation": "秦人受封的关键事件。" },
+    { "name": "周夷王", "title": "周王", "reignStart": -885, "reignEnd": -878, "eraNames": [], "achievements": ["王室衰微，诸侯不朝。"], "evaluation": "周天子权威下降。" },
+    { "name": "周厉王", "title": "周王", "reignStart": -877, "reignEnd": -841, "eraNames": [], "achievements": ["专利政策与监谤，引发国人暴动，被迫出奔。", "共和行政（前841–前828）开始，中国历史确切纪年的起点。"], "evaluation": "暴虐之君，其出奔标志西周王权危机。", "events": [{ "year": -841, "title": "国人暴动", "note": "厉王出奔，共和行政开始。" }] },
+    { "name": "共和行政", "title": "执政", "reignStart": -841, "reignEnd": -828, "eraNames": [], "achievements": ["厉王出奔后，共伯和（一说周定公、召穆公）摄行王政十四年。", "共和元年（前 841）是中国历史确切纪年的起点。", "宣王即位后，共和行政结束。"], "evaluation": "非单一君主，而是王位空缺时期的贵族共和执政，其纪年意义远大于政治意义。", "note": "共和行政的执政者身份有共伯和、周召共和等异说。" },
+    { "name": "周宣王", "title": "周王", "reignStart": -827, "reignEnd": -782, "eraNames": [], "achievements": ["整顿内政，北伐猃狁、南征荆楚，史称「宣王中兴」。", "后期对外战争失利，周朝复兴受挫。"], "evaluation": "西周最后一位有为之君，但其中兴未能持久。" },
+    { "name": "周幽王", "title": "周王", "reignStart": -781, "reignEnd": -771, "eraNames": [], "achievements": ["宠褒姒，废申后与太子，引发申侯联合犬戎入侵。", "771 年镐京陷落，幽王被杀，西周灭亡。"], "evaluation": "亡国之君，「烽火戏诸侯」成为后世警示。", "events": [{ "year": -771, "title": "犬戎破镐京", "note": "幽王被杀，西周灭亡，次年平王东迁。" }] }
+  ]
+}

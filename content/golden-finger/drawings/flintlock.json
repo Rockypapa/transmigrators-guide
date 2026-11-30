@@ -1,0 +1,29 @@
+{
+  "id": "flintlock",
+  "order": 32,
+  "title": "燧发枪 · 枪机剖面",
+  "scale": "单位 cm · 局部剖",
+  "intro": "击锤夹燧石，主簧驱动击锤向前，燧石刮擦钢片产生火花，点燃药池引药。比火绳可靠、随身，但钢片角度与燧石伸出量决定发火率；弹簧力 20–50 N，火门孔 1.5–2 mm。",
+  "view": "0 0 760 420",
+  "body": "<path class='td-tube' d='M100 180 L470 180'/><path class='td-tube-in' d='M100 180 L470 180'/><rect class='td-p td-paper-fill' x='86' y='166' width='18' height='28' rx='3'/><rect class='td-p td-paper-fill' x='452' y='186' width='170' height='76' rx='4'/><path class='td-p td-paper-fill' d='M500 186 L512 136 L544 136 L530 186 Z'/><path class='td-p td-soft' d='M506 140 L538 140 L532 156 L512 156 Z'/><path class='td-p td-paper-fill' d='M552 164 L598 150 L604 176 L564 190 Z'/><rect class='td-p td-soft' x='536' y='196' width='20' height='12'/><path class='td-p' d='M520 214 C 540 226 556 226 574 214'/><path class='td-p' d='M526 246 C 548 232 572 232 594 246'/><line class='td-p' x1='536' y1='260' x2='566' y2='280'/><path class='td-p td-paper-fill' d='M500 262 L560 262 L560 284 L500 284 Z'/><path class='td-p td-paper-fill' d='M560 240 L700 240 L700 300 L620 330 L560 300 Z'/><path class='td-p td-paper-fill' d='M620 330 L700 330 L700 360 L600 360 Z'/><line class='td-p' x1='580' y1='270' x2='600' y2='250'/><line class='td-t' x1='470' y1='200' x2='452' y2='200'/><line class='td-t' x1='548' y1='196' x2='548' y2='204'/>",
+  "callouts": [
+    { "no": 1, "x": 520, "y": 146, "tx": 452, "ty": 104 },
+    { "no": 2, "x": 500, "y": 184, "tx": 424, "ty": 132 },
+    { "no": 3, "x": 578, "y": 168, "tx": 646, "ty": 126 },
+    { "no": 4, "x": 546, "y": 202, "tx": 614, "ty": 196 },
+    { "no": 5, "x": 560, "y": 240, "tx": 630, "ty": 290 },
+    { "no": 6, "x": 300, "y": 180, "tx": 300, "ty": 122 }
+  ],
+  "parts": [
+    { "no": 1, "name": "燧石", "spec": "夹在击锤口，伸出 3–5 mm，寿命 20–50 发" },
+    { "no": 2, "name": "击锤", "spec": "绕轴转动，主簧驱动，打击钢片" },
+    { "no": 3, "name": "钢片", "spec": "表面渗碳硬化，角度约 30°，可翻转更换" },
+    { "no": 4, "name": "药池", "spec": "引火药池，火门孔 1.5–2 mm 通枪管" },
+    { "no": 5, "name": "主簧", "spec": "片簧或 V 形簧，弹力 20–50 N" },
+    { "no": 6, "name": "枪管", "spec": "锻铁，口径 12–18 mm，壁厚 ≥3 mm" }
+  ],
+  "notes": [
+    "燧石装得太长容易打碎，太短打不出火花。",
+    "钢片表面不能有油；有油只冒烟不起火。"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "rifled-musket",
+  "order": 34,
+  "title": "后装线膛枪 · 闭锁与膛线",
+  "scale": "单位 cm · 局部剖",
+  "intro": "膛线让弹丸旋转稳定，后装提高射速。闭锁块把火药气体封在膛内，定装弹从后方推入；缠距 1:40–1:70，口径 10–15 mm，射程 200–500 m。",
+  "view": "0 0 760 420",
+  "body": "<path class='td-tube' d='M100 190 L500 190'/><path class='td-tube-in' d='M100 190 L500 190'/><rect class='td-p td-paper-fill' x='86' y='176' width='18' height='28' rx='3'/><rect class='td-p td-paper-fill' x='470' y='164' width='90' height='60' rx='4'/><path class='td-p td-paper-fill' d='M560 164 L620 164 L620 224 L560 224 Z'/><path class='td-p td-soft' d='M572 176 L604 176 L604 212 L572 212 Z'/><line class='td-p' x1='620' y1='176' x2='648' y2='164'/><circle class='td-p td-paper-fill' cx='650' cy='160' r='6'/><path class='td-p td-paper-fill' d='M560 224 L700 224 L700 300 L620 330 L560 300 Z'/><path class='td-p td-paper-fill' d='M620 330 L700 330 L700 360 L600 360 Z'/><path class='td-p td-paper-fill' d='M500 164 L520 128 L548 128 L536 164 Z'/><path class='td-p' d='M522 128 C 516 112 530 100 522 84'/><path class='td-p' d='M540 230 L560 250'/><line class='td-t' x1='470' y1='194' x2='500' y2='194'/><line class='td-t' x1='470' y1='210' x2='500' y2='210'/><circle class='td-p td-paper-fill' cx='360' cy='320' r='46'/><circle class='td-t' cx='360' cy='320' r='34'/><path class='td-t' d='M360 274 C 378 292 378 308 360 320 C 342 332 342 348 360 366'/><path class='td-t' d='M326 320 C 344 302 344 338 360 320'/><path class='td-t' d='M394 320 C 376 302 376 338 360 320'/><text class='td-txt td-txt-s' x='360' y='394' text-anchor='middle'>膛线 6–8 条</text>",
+  "callouts": [
+    { "no": 1, "x": 360, "y": 288, "tx": 300, "ty": 252 },
+    { "no": 2, "x": 500, "y": 194, "tx": 456, "ty": 124 },
+    { "no": 3, "x": 588, "y": 194, "tx": 588, "ty": 112 },
+    { "no": 4, "x": 522, "y": 132, "tx": 470, "ty": 78 },
+    { "no": 5, "x": 500, "y": 164, "tx": 444, "ty": 214 },
+    { "no": 6, "x": 650, "y": 280, "tx": 706, "ty": 336 }
+  ],
+  "parts": [
+    { "no": 1, "name": "膛线", "spec": "6–8 条，缠距 1:40–1:70，深 0.1–0.2 mm" },
+    { "no": 2, "name": "后装闭锁", "spec": "闭锁块/枪机，承受膛压，间隙 ≤0.1 mm" },
+    { "no": 3, "name": "弹药", "spec": "定装弹或纸壳弹，弹丸略大于阳线直径" },
+    { "no": 4, "name": "击锤", "spec": "击发火帽或燧石，行程短、力量足" },
+    { "no": 5, "name": "照门", "spec": "缺口式，按射距可调高低" },
+    { "no": 6, "name": "枪托", "spec": "硬木，抵肩处加宽，枪管用箍固定" }
+  ],
+  "notes": [
+    "后装枪的闭锁面必须研磨贴合；漏气会烧蚀弹膛。",
+    "膛线积铅后精度骤降，用铅条或刷子定期清理。"
+  ]
+}

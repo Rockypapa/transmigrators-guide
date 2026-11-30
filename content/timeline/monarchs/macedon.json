@@ -1,0 +1,128 @@
+{
+  "id": "macedon",
+  "monarchs": [
+    {
+      "name": "阿明塔斯三世",
+      "title": "国王",
+      "reignStart": -393,
+      "reignEnd": -370,
+      "eraNames": [],
+      "achievements": [
+        "稳定马其顿内乱，恢复王权。",
+        "与希腊诸邦周旋，为腓力二世崛起奠定基础。"
+      ],
+      "evaluation": "马其顿由弱转强的过渡君主。",
+      "note": "早期马其顿王年存在异说。"
+    },
+    {
+      "name": "腓力二世",
+      "title": "国王",
+      "reignStart": -359,
+      "reignEnd": -336,
+      "eraNames": [],
+      "achievements": [
+        "改革马其顿军队，建立马其顿方阵。",
+        "前 338 年喀罗尼亚战役击败雅典、底比斯，确立对希腊的霸权。",
+        "筹划远征波斯，前 336 年被刺杀。"
+      ],
+      "evaluation": "马其顿霸权的奠基者，其军事改革使亚历山大远征成为可能。"
+    },
+    {
+      "name": "亚历山大三世",
+      "title": "国王（亚历山大大帝）",
+      "reignStart": -336,
+      "reignEnd": -323,
+      "eraNames": [],
+      "achievements": [
+        "前 334 年东征波斯，前 331 年高加米拉战役灭阿契美尼德帝国。",
+        "兵锋抵达印度河流域，建立横跨欧亚非的帝国。",
+        "前 323 年病逝于巴比伦。"
+      ],
+      "evaluation": "古代世界最著名的征服者，其远征开启希腊化时代。"
+    },
+    {
+      "name": "腓力三世",
+      "title": "国王",
+      "reignStart": -323,
+      "reignEnd": -317,
+      "eraNames": [],
+      "achievements": [
+        "亚历山大之弟，名义共治国王。",
+        "前 317 年被奥林匹娅斯处死。"
+      ],
+      "evaluation": "继业者战争中的傀儡君主。"
+    },
+    {
+      "name": "亚历山大四世",
+      "title": "国王",
+      "reignStart": -323,
+      "reignEnd": -309,
+      "eraNames": [],
+      "achievements": [
+        "亚历山大遗腹子，名义共治国王。",
+        "前 309 年被卡山德杀害，阿吉德王朝绝嗣。"
+      ],
+      "evaluation": "马其顿王统的末代合法继承人。"
+    },
+    {
+      "name": "卡山德",
+      "title": "国王",
+      "reignStart": -305,
+      "reignEnd": -297,
+      "eraNames": [],
+      "achievements": [
+        "继业者之一，控制马其顿，建立安提帕特王朝。",
+        "重建底比斯，奠基塞萨洛尼基。"
+      ],
+      "evaluation": "继业者战争中的马其顿统治者。"
+    },
+    {
+      "name": "德米特里一世",
+      "title": "国王",
+      "reignStart": -294,
+      "reignEnd": -288,
+      "eraNames": [],
+      "achievements": [
+        "安提柯之子，以攻城术闻名。",
+        "夺取马其顿王位，但最终失势被俘。"
+      ],
+      "evaluation": "继业者时代最具传奇色彩的军事人物之一。"
+    },
+    {
+      "name": "安提柯二世",
+      "title": "国王",
+      "reignStart": -277,
+      "reignEnd": -239,
+      "eraNames": [],
+      "achievements": [
+        "建立安提柯王朝，稳定马其顿统治。",
+        "与希腊城邦联盟、托勒密埃及长期周旋。"
+      ],
+      "evaluation": "马其顿希腊化王朝的奠基者。"
+    },
+    {
+      "name": "腓力五世",
+      "title": "国王",
+      "reignStart": -221,
+      "reignEnd": -179,
+      "eraNames": [],
+      "achievements": [
+        "与罗马进行两次马其顿战争。",
+        "前 197 年库诺斯克法莱战役败于罗马。"
+      ],
+      "evaluation": "马其顿与罗马争霸的失败者。"
+    },
+    {
+      "name": "珀尔修斯",
+      "title": "国王",
+      "reignStart": -179,
+      "reignEnd": -168,
+      "eraNames": [],
+      "achievements": [
+        "末代马其顿国王。",
+        "前 168 年彼得那战役败于罗马，马其顿王国灭亡。"
+      ],
+      "evaluation": "马其顿独立王国的终结者。"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "water-wheel",
+  "order": 16,
+  "title": "立式水轮 · 传动结构",
+  "scale": "单位 cm · 侧视示意",
+  "intro": "水流冲在轮缘的受水板上，把动能变成扭矩；主轴把扭矩送进作坊，齿轮再按需要增速或减速。轮径决定扭矩，水巷宽度与落差决定功率；轴承一涩，整轮就白转。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='368' x2='720' y2='368'/><path class='td-w' d='M40 330 C 80 320 120 342 160 332 S 240 320 280 332 S 360 344 400 334'/><path class='td-w' d='M40 356 C 80 346 120 368 160 358 S 240 346 280 358 S 360 370 400 360'/><path class='td-p td-paper-fill' d='M64 96 L236 96 L236 116 L64 116 Z'/><line class='td-t' x1='84' y1='96' x2='84' y2='70'/><line class='td-t' x1='216' y1='96' x2='216' y2='70'/><path class='td-w' d='M150 116 C 146 142 154 158 148 182'/><path class='td-w' d='M180 116 C 176 144 184 160 178 186'/><circle class='td-p' cx='300' cy='230' r='132'/><circle class='td-t' cx='300' cy='230' r='116'/><circle class='td-p td-paper-fill' cx='300' cy='230' r='18'/><line class='td-t' x1='300' y1='98' x2='300' y2='362'/><line class='td-t' x1='168' y1='230' x2='432' y2='230'/><line class='td-t' x1='207' y1='137' x2='393' y2='323'/><line class='td-t' x1='393' y1='137' x2='207' y2='323'/><g transform='rotate(0 300 230)'><rect class='td-p td-paper-fill' x='292' y='86' width='16' height='34'/></g><g transform='rotate(30 300 230)'><rect class='td-p td-paper-fill' x='292' y='86' width='16' height='34'/></g><g transform='rotate(60 300 230)'><rect class='td-p td-paper-fill' x='292' y='86' width='16' height='34'/></g><g transform='rotate(90 300 230)'><rect class='td-p td-paper-fill' x='292' y='86' width='16' height='34'/></g><g transform='rotate(120 300 230)'><rect class='td-p td-paper-fill' x='292' y='86' width='16' height='34'/></g><g transform='rotate(150 300 230)'><rect class='td-p td-paper-fill' x='292' y='86' width='16' height='34'/></g><g transform='rotate(180 300 230)'><rect class='td-p td-paper-fill' x='292' y='86' width='16' height='34'/></g><g transform='rotate(210 300 230)'><rect class='td-p td-paper-fill' x='292' y='86' width='16' height='34'/></g><g transform='rotate(240 300 230)'><rect class='td-p td-paper-fill' x='292' y='86' width='16' height='34'/></g><g transform='rotate(270 300 230)'><rect class='td-p td-paper-fill' x='292' y='86' width='16' height='34'/></g><g transform='rotate(300 300 230)'><rect class='td-p td-paper-fill' x='292' y='86' width='16' height='34'/></g><g transform='rotate(330 300 230)'><rect class='td-p td-paper-fill' x='292' y='86' width='16' height='34'/></g><line class='td-p' x1='432' y1='230' x2='528' y2='230'/><rect class='td-p td-paper-fill' x='500' y='212' width='24' height='36'/><circle class='td-p' cx='558' cy='230' r='34'/><circle class='td-t' cx='558' cy='230' r='24'/><circle class='td-p td-paper-fill' cx='558' cy='230' r='7'/><line class='td-p' x1='558' y1='230' x2='558' y2='330'/><circle class='td-p' cx='558' cy='336' r='22'/><circle class='td-t' cx='558' cy='336' r='8'/>",
+  "callouts": [
+    { "no": 1, "x": 208, "y": 138, "tx": 120, "ty": 168 },
+    { "no": 2, "x": 300, "y": 120, "tx": 300, "ty": 54 },
+    { "no": 3, "x": 452, "y": 230, "tx": 452, "ty": 168 },
+    { "no": 4, "x": 512, "y": 230, "tx": 512, "ty": 300 },
+    { "no": 5, "x": 558, "y": 230, "tx": 636, "ty": 190 },
+    { "no": 6, "x": 170, "y": 342, "tx": 128, "ty": 398 }
+  ],
+  "parts": [
+    { "no": 1, "name": "受水板", "spec": "轮缘均布 12–24 块，入水 15–25 cm" },
+    { "no": 2, "name": "轮辐", "spec": "6–12 根，硬木，两端加铁箍防裂" },
+    { "no": 3, "name": "主轴", "spec": "整根硬木或铁轴，直径 15–30 cm" },
+    { "no": 4, "name": "轴承", "spec": "木瓦或铁瓦，持续供油，间隙 0.5–1 mm" },
+    { "no": 5, "name": "传动齿轮", "spec": "木齿轮或铁齿轮，按负载定传动比" },
+    { "no": 6, "name": "水巷", "spec": "引水槽收窄以提速，尾水要排走不淤" }
+  ],
+  "notes": [
+    "轮径 4 m 时约可输出 1–3 kW，相当于 15–40 个人力。",
+    "枯水期把水巷收窄提高流速；洪水期要能提起闸板泄水。"
+  ]
+}

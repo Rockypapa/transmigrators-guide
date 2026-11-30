@@ -1,0 +1,29 @@
+{
+  "id": "internal-combustion",
+  "order": 40,
+  "title": "内燃机 · 四冲程示意",
+  "scale": "单位 cm · 剖视示意",
+  "intro": "气缸内直接烧燃料，燃气膨胀推动活塞，经连杆、曲轴输出旋转。四冲程：进气、压缩、做功、排气；汽油机靠火花塞点火，柴油机靠高压缩比自燃。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='368' x2='720' y2='368'/><rect class='td-p td-paper-fill' x='280' y='110' width='150' height='190' rx='6'/><rect class='td-p td-soft' x='296' y='176' width='118' height='26'/><line class='td-p' x1='355' y1='202' x2='355' y2='270'/><line class='td-p' x1='355' y1='270' x2='480' y2='300'/><circle class='td-p' cx='500' cy='300' r='58'/><circle class='td-t' cx='500' cy='300' r='46'/><circle class='td-p td-paper-fill' cx='500' cy='300' r='9'/><circle class='td-p td-paper-fill' cx='500' cy='242' r='7'/><line class='td-t' x1='500' y1='242' x2='500' y2='300'/><path class='td-p td-paper-fill' d='M300 110 L320 70 L340 110 Z'/><path class='td-p td-paper-fill' d='M380 110 L400 70 L420 110 Z'/><path class='td-p' d='M300 110 L280 92'/><path class='td-p' d='M420 110 L440 92'/><rect class='td-p td-paper-fill' x='340' y='84' width='16' height='26' rx='3'/><path class='td-w' d='M260 210 C 250 196 238 224 226 210'/><path class='td-w' d='M260 236 C 250 222 238 250 226 236'/><path class='td-w' d='M450 250 C 466 240 482 260 498 250'/><path class='td-t' d='M520 300 L560 300'/><circle class='td-p' cx='580' cy='300' r='34'/><circle class='td-t' cx='580' cy='300' r='24'/><circle class='td-p td-paper-fill' cx='580' cy='300' r='7'/><line class='td-dim' x1='280' y1='330' x2='430' y2='330'/><text class='td-txt td-txt-s' x='355' y='358' text-anchor='middle'>缸径 8–15</text>",
+  "callouts": [
+    { "no": 1, "x": 300, "y": 150, "tx": 226, "ty": 128 },
+    { "no": 2, "x": 355, "y": 190, "tx": 470, "ty": 150 },
+    { "no": 3, "x": 400, "y": 280, "tx": 400, "ty": 350 },
+    { "no": 4, "x": 500, "y": 300, "tx": 560, "ty": 368 },
+    { "no": 5, "x": 310, "y": 82, "tx": 250, "ty": 56 },
+    { "no": 6, "x": 348, "y": 96, "tx": 420, "ty": 60 }
+  ],
+  "parts": [
+    { "no": 1, "name": "气缸", "spec": "铸铁缸筒，内壁镗磨，压缩比 6–10（汽油）" },
+    { "no": 2, "name": "活塞", "spec": "活塞环密封，承受燃气压力" },
+    { "no": 3, "name": "连杆", "spec": "把活塞往复变成曲轴旋转" },
+    { "no": 4, "name": "曲轴", "spec": "输出扭矩，配飞轮压平转速波动" },
+    { "no": 5, "name": "进排气门", "spec": "凸轮或推杆定时开闭，正时决定效率" },
+    { "no": 6, "name": "火花塞/喷油嘴", "spec": "汽油机火花点火；柴油机高压喷油自燃" }
+  ],
+  "notes": [
+    "四冲程曲轴转两圈做功一次；正时错一齿就启动不了。",
+    "冷却水温保持 80–90℃；过热会爆震、拉缸。"
+  ]
+}

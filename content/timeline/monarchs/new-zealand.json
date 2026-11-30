@@ -1,0 +1,161 @@
+{
+  "id": "new-zealand",
+  "monarchs": [
+    {
+      "name": "约瑟夫·沃德",
+      "title": "总理",
+      "reignStart": 1906,
+      "reignEnd": 1912,
+      "eraNames": [],
+      "achievements": [
+        "新西兰自治领首任总理。",
+        "推动帝国合作与国防建设。"
+      ],
+      "evaluation": "自治领初期的代表性总理。",
+      "note": "任期非连续：1906–1912、1928–1930。"
+    },
+    {
+      "name": "威廉·梅西",
+      "title": "总理",
+      "reignStart": 1912,
+      "reignEnd": 1925,
+      "eraNames": [],
+      "achievements": [
+        "第一次世界大战期间领导新西兰。",
+        "推行农民与商业利益优先的政策。",
+        "任内病逝。"
+      ],
+      "evaluation": "战时与战后重建时期的总理。"
+    },
+    {
+      "name": "迈克尔·约瑟夫·萨维奇",
+      "title": "总理",
+      "reignStart": 1935,
+      "reignEnd": 1940,
+      "eraNames": [],
+      "achievements": [
+        "工党首任总理，建立社会保障制度。",
+        "推动国家住房与医疗改革。",
+        "任内病逝。"
+      ],
+      "evaluation": "新西兰福利国家的奠基者。"
+    },
+    {
+      "name": "彼得·弗雷泽",
+      "title": "总理",
+      "reignStart": 1940,
+      "reignEnd": 1949,
+      "eraNames": [],
+      "achievements": [
+        "二战期间领导新西兰。",
+        "推动战后重建与社会福利扩展。",
+        "参与创建联合国。"
+      ],
+      "evaluation": "战时与战后重建时期的重要总理。"
+    },
+    {
+      "name": "西德尼·霍兰",
+      "title": "总理",
+      "reignStart": 1949,
+      "reignEnd": 1957,
+      "eraNames": [],
+      "achievements": [
+        "国家党政府总理，结束工党长期执政。",
+        "推动经济稳定与英联邦关系。"
+      ],
+      "evaluation": "战后保守政治的稳定型总理。"
+    },
+    {
+      "name": "基思·霍利约克",
+      "title": "总理",
+      "reignStart": 1960,
+      "reignEnd": 1972,
+      "eraNames": [],
+      "achievements": [
+        "任期长达十二年，推动经济繁荣。",
+        "1967 年 Decimal 货币改革。",
+        "强化与英国以外国家的贸易关系。"
+      ],
+      "evaluation": "新西兰战后任职最久的总理之一。"
+    },
+    {
+      "name": "诺曼·柯克",
+      "title": "总理",
+      "reignStart": 1972,
+      "reignEnd": 1974,
+      "eraNames": [],
+      "achievements": [
+        "工党政府总理，推动社会改革。",
+        "1973 年英国加入欧共体后，推动出口市场多元化。",
+        "任内病逝。"
+      ],
+      "evaluation": "社会改革与外交转型的代表人物。"
+    },
+    {
+      "name": "罗伯特·马尔登",
+      "title": "总理",
+      "reignStart": 1975,
+      "reignEnd": 1984,
+      "eraNames": [],
+      "achievements": [
+        "长期执政，推行干预主义经济政策。",
+        "1970 年代石油危机中维持社会稳定。",
+        "强化新西兰在南太平洋的存在。"
+      ],
+      "evaluation": "强势总理，其经济政策后来被工党改革逆转。"
+    },
+    {
+      "name": "戴维·朗伊",
+      "title": "总理",
+      "reignStart": 1984,
+      "reignEnd": 1989,
+      "eraNames": [],
+      "achievements": [
+        "推动激进经济自由化（Rogernomics）。",
+        "1985 年拒绝美国核潜艇访问，引发新美防务分歧。",
+        "推动反核政策立法。"
+      ],
+      "evaluation": "新西兰经济与外交转型的关键总理。"
+    },
+    {
+      "name": "吉姆·博尔杰",
+      "title": "总理",
+      "reignStart": 1990,
+      "reignEnd": 1997,
+      "eraNames": [],
+      "achievements": [
+        "推动混合议员比例代表制（MMP）公投与实施。",
+        "推行福利与国有企业改革。",
+        "1997 年辞职，由希普利继任。"
+      ],
+      "evaluation": "选举制度改革的推动者。"
+    },
+    {
+      "name": "珍妮·希普利",
+      "title": "总理",
+      "reignStart": 1997,
+      "reignEnd": 1999,
+      "eraNames": [],
+      "achievements": [
+        "新西兰首位女性总理。",
+        "推动社会福利与税收改革。",
+        "1999 年大选失利。"
+      ],
+      "evaluation": "新西兰女性政治的代表人物。"
+    },
+    {
+      "name": "海伦·克拉克",
+      "title": "总理",
+      "reignStart": 1999,
+      "reignEnd": 2000,
+      "eraNames": [],
+      "achievements": [
+        "工党政府总理，推动社会投资与环保政策。",
+        "强化与亚洲和太平洋国家的关系。",
+        "2008 年卸任。"
+      ],
+      "evaluation": "新西兰长期执政的工党总理。",
+      "note": "任期至 2008 年，本条按政权数据下限 2000 年截断。"
+    }
+  ]
+}

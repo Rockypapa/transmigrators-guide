@@ -1,0 +1,133 @@
+{
+  "id": "russian-tsardom",
+  "monarchs": [
+    {
+      "name": "伊凡四世（雷帝）",
+      "title": "沙皇",
+      "reignStart": 1547,
+      "reignEnd": 1584,
+      "eraNames": [],
+      "achievements": [
+        "1547 年加冕为沙皇，强化中央集权。",
+        "征服喀山、阿斯特拉罕汗国，扩张至伏尔加河流域。",
+        "推行特辖制，镇压贵族，晚年政局动荡。"
+      ],
+      "evaluation": "俄罗斯沙皇制的奠基者，其统治兼具扩张与恐怖。"
+    },
+    {
+      "name": "费奥多尔一世",
+      "title": "沙皇",
+      "reignStart": 1584,
+      "reignEnd": 1598,
+      "eraNames": [],
+      "achievements": [
+        "伊凡四世之子，性格温和，实权由鲍里斯·戈东诺夫掌握。",
+        "留里克王朝绝嗣。"
+      ],
+      "evaluation": "留里克王朝末代沙皇。"
+    },
+    {
+      "name": "鲍里斯·戈东诺夫",
+      "title": "沙皇",
+      "reignStart": 1598,
+      "reignEnd": 1605,
+      "eraNames": [],
+      "achievements": [
+        "费奥多尔死后被选为沙皇，结束留里克王朝。",
+        "推动西伯利亚扩张与教会改革。",
+        "1601–1603 年大饥荒引发动荡。"
+      ],
+      "evaluation": "俄罗斯混乱时代的开端人物。"
+    },
+    {
+      "name": "伪德米特里一世",
+      "title": "沙皇",
+      "reignStart": 1605,
+      "reignEnd": 1606,
+      "eraNames": [],
+      "achievements": [
+        "自称伊凡四世幼子，在波兰支持下夺取皇位。",
+        "1606 年被贵族推翻处死。"
+      ],
+      "evaluation": "俄罗斯混乱时代的僭位者。"
+    },
+    {
+      "name": "瓦西里·舒伊斯基",
+      "title": "沙皇",
+      "reignStart": 1606,
+      "reignEnd": 1610,
+      "eraNames": [],
+      "achievements": [
+        "贵族拥立的沙皇。",
+        "1610 年被波兰军队推翻。"
+      ],
+      "evaluation": "混乱时代的短命沙皇。"
+    },
+    {
+      "name": "米哈伊尔·罗曼诺夫",
+      "title": "沙皇",
+      "reignStart": 1613,
+      "reignEnd": 1645,
+      "eraNames": [],
+      "achievements": [
+        "1613 年全国会议选举为沙皇，建立罗曼诺夫王朝。",
+        "结束混乱时代，恢复中央权威。"
+      ],
+      "evaluation": "罗曼诺夫王朝的开创者。"
+    },
+    {
+      "name": "阿列克谢",
+      "title": "沙皇",
+      "reignStart": 1645,
+      "reignEnd": 1676,
+      "eraNames": [],
+      "achievements": [
+        "颁布《会议法典》（1649），确立农奴制。",
+        "吞并东乌克兰，与波兰战争。",
+        "推动教会改革，引发旧礼仪派分裂。"
+      ],
+      "evaluation": "俄罗斯近代化与农奴制定型的关键沙皇。"
+    },
+    {
+      "name": "费奥多尔三世",
+      "title": "沙皇",
+      "reignStart": 1676,
+      "reignEnd": 1682,
+      "eraNames": [],
+      "achievements": [
+        "推行军事与行政改革。",
+        "废除门第制。",
+        "早逝后引发索菲娅摄政。"
+      ],
+      "evaluation": "彼得改革前夜的改革型沙皇。"
+    },
+    {
+      "name": "索菲娅",
+      "title": "摄政",
+      "reignStart": 1682,
+      "reignEnd": 1689,
+      "eraNames": [],
+      "achievements": [
+        "彼得与伊凡五世年幼时摄政。",
+        "推动对奥斯曼战争与西化政策。",
+        "1689 年被彼得推翻，送入修道院。"
+      ],
+      "evaluation": "俄罗斯女性摄政的代表。",
+      "note": "以摄政身份掌权，未称沙皇。"
+    },
+    {
+      "name": "彼得一世（大帝）",
+      "title": "沙皇",
+      "reignStart": 1682,
+      "reignEnd": 1721,
+      "eraNames": [],
+      "achievements": [
+        "推行全面西化改革，建立近代军队与官僚制度。",
+        "1703 年建立圣彼得堡，1721 年赢得大北方战争。",
+        "1721 年称皇帝，俄罗斯帝国建立。"
+      ],
+      "evaluation": "俄罗斯近代化的核心人物。",
+      "note": "1682–1696 年与伊凡五世共治；1721 年称皇帝。"
+    }
+  ]
+}

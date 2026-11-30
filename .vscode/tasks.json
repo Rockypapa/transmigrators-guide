@@ -1,0 +1,101 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      // 开发服务器：F5 调试前自动启动，端口被占用时直接失败而不是换端口
+      "label": "vite: dev",
+      "type": "shell",
+      "command": "npm run dev -- --strictPort",
+      "options": {
+        "cwd": "${workspaceFolder}/app",
+        // 显式用 cmd 执行：PowerShell 默认会命中 npm.ps1，被系统执行策略拦截
+        "shell": { "executable": "cmd.exe", "args": ["/d", "/c"] }
+      },
+      "isBackground": true,
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "group": "vite",
+        "clear": true
+      },
+      "problemMatcher": {
+        "owner": "vite",
+        "pattern": {
+          "regexp": "^(.*):(\\d+):(\\d+):\\s+(warning|error):\\s+(.*)$",
+          "file": 1,
+          "line": 2,
+          "column": 3,
+          "severity": 4,
+          "message": 5
+        },
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": ".*(VITE|vite).*",
+          // 不匹配具体端口：Vite 彩色输出会在冒号与端口之间插入 ANSI 转义
+          "endsPattern": ".*(Local|本地).*http://localhost.*"
+        }
+      }
+    },
+    {
+      // 生产构建：tsc -b && vite build
+      "label": "vite: build",
+      "type": "shell",
+      "command": "npm run build",
+      "options": {
+        "cwd": "${workspaceFolder}/app",
+        // 显式用 cmd 执行：PowerShell 默认会命中 npm.ps1，被系统执行策略拦截
+        "shell": { "executable": "cmd.exe", "args": ["/d", "/c"] }
+      },
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": ["$tsc"]
+    },
+    {
+      // 先构建再预览 dist（生产包预览）
+      "label": "vite: build-and-preview",
+      "type": "shell",
+      "command": "npm run build && npm run preview -- --strictPort",
+      "options": {
+        "cwd": "${workspaceFolder}/app",
+        // 显式用 cmd 执行：PowerShell 默认会命中 npm.ps1，被系统执行策略拦截
+        "shell": { "executable": "cmd.exe", "args": ["/d", "/c"] }
+      },
+      "isBackground": true,
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "group": "vite",
+        "clear": true
+      },
+      "problemMatcher": {
+        "owner": "vite-preview",
+        "pattern": {
+          "regexp": "^$"
+        },
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": ".*(vite build|building client|dist/assets).*",
+          "endsPattern": ".*(Local|本地).*http://localhost.*"
+        }
+      }
+    },
+    {
+      // 内容源改动后重建 seed.json
+      "label": "content: build",
+      "type": "shell",
+      "command": "npm run content:build",
+      "options": {
+        "cwd": "${workspaceFolder}/app",
+        // 显式用 cmd 执行：PowerShell 默认会命中 npm.ps1，被系统执行策略拦截
+        "shell": { "executable": "cmd.exe", "args": ["/d", "/c"] }
+      },
+      "problemMatcher": []
+    },
+    {
+      // 结束调试时自动释放 5173 / 4173，避免下次 F5 端口被占用
+      "label": "vite: stop",
+      "type": "shell",
+      "command": "powershell -NoProfile -Command \"Stop-Process -Id (Get-NetTCPConnection -LocalPort 5173 -State Listen -ErrorAction SilentlyContinue).OwningProcess -Force -ErrorAction SilentlyContinue; Stop-Process -Id (Get-NetTCPConnection -LocalPort 4173 -State Listen -ErrorAction SilentlyContinue).OwningProcess -Force -ErrorAction SilentlyContinue\"",
+      "problemMatcher": []
+    }
+  ]
+}

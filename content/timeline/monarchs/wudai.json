@@ -1,0 +1,74 @@
+{
+  "id": "wudai",
+  "monarchs": [
+    { "name": "朱温", "title": "后梁太祖", "polity": "后梁", "reignStart": 907, "reignEnd": 912, "achievements": ["废唐哀帝，建立后梁，定都开封。", "与李克用、李存勖父子长期争战。", "晚年荒淫，被其子朱友珪所弑。"], "evaluation": "五代第一位开国君主，其篡唐标志唐朝灭亡与五代开始。", "events": [{ "year": 907, "title": "篡唐建梁", "note": "朱温废哀帝，改国号为梁。" }] },
+    { "name": "朱友珪", "title": "后梁郢王", "polity": "后梁", "reignStart": 912, "reignEnd": 913, "note": "弑父自立，次年被朱友贞所杀。" },
+    { "name": "朱友贞", "title": "后梁末帝", "polity": "后梁", "reignStart": 913, "reignEnd": 923, "achievements": ["后梁内政腐败，对晋作战屡败。", "923 年李存勖破开封，后梁亡。"], "evaluation": "后梁末帝，五代第一个被灭的王朝君主。" },
+
+    { "name": "李存勖", "title": "后唐庄宗", "polity": "后唐", "reignStart": 923, "reignEnd": 926, "achievements": ["灭后梁，建立后唐，定都洛阳。", "军事才能卓越，但治国无方，宠信伶人。", "兴教门之变中被杀。"], "evaluation": "「忧劳可以兴国，逸豫可以亡身」的典型，欧阳修《伶官传序》即论其事。", "events": [{ "year": 923, "title": "灭梁建唐", "note": "李存勖称帝，国号唐。" }, { "year": 926, "title": "兴教门之变", "note": "郭从谦叛乱，庄宗中流矢死。" }] },
+    { "name": "李嗣源", "title": "后唐明宗", "polity": "后唐", "reignStart": 926, "reignEnd": 933, "achievements": ["在位期间革除庄宗弊政，减免赋税。", "政局相对稳定，史称「小康」。", "晚年诸子争位，后唐由盛转衰。"], "evaluation": "五代少有的较有作为的君主，但其继承人问题未能解决。" },
+    { "name": "李从厚", "title": "后唐闵帝", "polity": "后唐", "reignStart": 933, "reignEnd": 934, "note": "被李从珂起兵推翻，在位仅五个月。" },
+    { "name": "李从珂", "title": "后唐末帝", "polity": "后唐", "reignStart": 934, "reignEnd": 936, "achievements": ["起兵夺位，后唐内乱不止。", "石敬瑭引契丹南下，后唐灭亡，从珂自焚。"], "evaluation": "后唐末帝，其败亡直接导致燕云十六州割让。" },
+
+    { "name": "石敬瑭", "title": "后晋高祖", "polity": "后晋", "reignStart": 936, "reignEnd": 942, "achievements": ["割燕云十六州给契丹，自称「儿皇帝」。", "借契丹之力灭后唐，建立后晋。"], "evaluation": "割让燕云十六州影响中国北方四百余年，是五代最具争议的君主之一。", "events": [{ "year": 936, "title": "割让燕云", "note": "以燕云十六州换取契丹支持。" }] },
+    { "name": "石重贵", "title": "后晋出帝", "polity": "后晋", "reignStart": 942, "reignEnd": 947, "achievements": ["对契丹称孙不称臣，引发契丹南侵。", "契丹攻破开封，后晋亡，石重贵被俘北迁。"], "evaluation": "试图摆脱契丹控制而失败，后晋短命而终。" },
+
+    { "name": "刘知远", "title": "后汉高祖", "polity": "后汉", "reignStart": 947, "reignEnd": 948, "achievements": ["契丹北撤后称帝，建立后汉，定都开封。", "在位仅一年，但稳定了中原局势。"], "evaluation": "后汉开国君主，沙陀化的汉族军阀。" },
+    { "name": "刘承祐", "title": "后汉隐帝", "polity": "后汉", "reignStart": 948, "reignEnd": 951, "achievements": ["诛杀权臣，引发郭威起兵。", "郭威攻入开封，后汉亡，刘承祐被杀。"], "evaluation": "少年即位、猜忌滥杀，直接促成后周代汉。" },
+
+    { "name": "郭威", "title": "后周太祖", "polity": "后周", "reignStart": 951, "reignEnd": 954, "achievements": ["建立后周，革除五代苛政。", "提倡节俭，减轻赋税，整顿吏治。", "无子，以养子柴荣继位。"], "evaluation": "五代最有作为的开国君主之一，为后周世宗改革奠定基础。" },
+    { "name": "柴荣", "title": "后周世宗", "polity": "后周", "reignStart": 954, "reignEnd": 959, "achievements": ["高平之战击败北汉与契丹联军，稳定政权。", "整顿军政、均田赋、修水利、毁佛寺。", "南征南唐、北伐契丹，收复三关三州。", "北伐途中病逝，统一大业未竟。"], "evaluation": "五代第一明君，其改革为北宋统一奠定基础。", "officials": [{ "name": "赵匡胤", "role": "殿前都点检", "note": "后周禁军统帅，后建立北宋。" }, { "name": "王朴", "role": "枢密使", "note": "献《平边策》，规划统一方略。" }], "events": [{ "year": 954, "title": "高平之战", "note": "柴荣亲征，大败北汉与契丹。" }, { "year": 959, "title": "北伐契丹", "note": "收复瀛、莫、易三州，因病班师。" }] },
+    { "name": "柴宗训", "title": "后周恭帝", "polity": "后周", "reignStart": 959, "reignEnd": 960, "achievements": ["七岁即位，次年陈桥兵变，赵匡胤代周建宋。"], "evaluation": "后周末代君主，五代至此结束。" },
+
+    { "name": "杨行密", "title": "吴太祖", "polity": "吴", "reignStart": 902, "reignEnd": 905, "achievements": ["唐封吴王，割据淮南。", "击败朱温，稳定江淮。", "轻徭薄赋，恢复生产。"], "evaluation": "杨吴政权的奠基者，江淮在乱世中得以休养。", "note": "902 年受唐封吴王，905 年卒。" },
+    { "name": "杨渥", "title": "吴烈祖", "polity": "吴", "reignStart": 905, "reignEnd": 908, "achievements": ["继承父位，但荒淫猜忌。", "被张颢、徐温所杀。"], "evaluation": "杨吴政权落入权臣之手的开始。" },
+    { "name": "杨隆演", "title": "吴高祖", "polity": "吴", "reignStart": 908, "reignEnd": 920, "achievements": ["徐温专权，杨隆演仅存虚位。", "919 年称吴王。"], "note": "在位期间政权实际由徐温掌握。" },
+    { "name": "杨溥", "title": "吴睿帝", "polity": "吴", "reignStart": 920, "reignEnd": 937, "achievements": ["927 年称帝，国号吴。", "937 年禅位于徐知诰（李昪），杨吴亡。"], "evaluation": "杨吴末帝，禅位后南唐建立。" },
+
+    { "name": "李昪", "title": "南唐烈祖", "polity": "南唐", "reignStart": 937, "reignEnd": 943, "achievements": ["代吴建南唐，定都金陵。", "保境安民，轻徭薄赋，江淮经济恢复。", "对外谨守和平，不轻启战端。"], "evaluation": "南唐开国君主，其稳健政策为南唐文化繁荣奠基。" },
+    { "name": "李璟", "title": "南唐元宗", "polity": "南唐", "reignStart": 943, "reignEnd": 961, "achievements": ["灭闽、灭楚，南唐疆域达到最大。", "但连年用兵，国力损耗。", "后周世宗南征，南唐割地称臣，去帝号。"], "evaluation": "词作名家，政治上由盛转衰。", "note": "在位后期去帝号，称江南国主。" },
+    { "name": "李煜", "title": "南唐后主", "polity": "南唐", "reignStart": 961, "reignEnd": 975, "achievements": ["亡国之君，但词艺冠绝五代。", "975 年宋军破金陵，李煜被俘，南唐亡。", "被囚汴京，作《虞美人》后被赐死。"], "evaluation": "「千古词帝」，其亡国词作成为中国文学史的巅峰之一。", "events": [{ "year": 975, "title": "金陵陷落", "note": "宋军攻破金陵，李煜降宋。" }] },
+
+    { "name": "钱镠", "title": "吴越武肃王", "polity": "吴越", "reignStart": 907, "reignEnd": 932, "achievements": ["唐末割据两浙，907 年受后梁封吴越王。", "修筑钱塘江海塘，治理太湖，发展水利。", "保境安民，吴越成为五代最富庶的地区之一。"], "evaluation": "「上有天堂，下有苏杭」的奠基者之一，其水利建设惠及后世。", "events": [{ "year": 907, "title": "受封吴越王", "note": "后梁封钱镠为吴越王。" }] },
+    { "name": "钱元瓘", "title": "吴越文穆王", "polity": "吴越", "reignStart": 932, "reignEnd": 941, "achievements": ["继承父业，继续保境安民。", "对中原王朝称臣，避免战乱。"] },
+    { "name": "钱弘佐", "title": "吴越忠献王", "polity": "吴越", "reignStart": 941, "reignEnd": 947, "achievements": ["年少即位，权臣胡进思专权。", "吴越国内政局相对稳定。"], "note": "在位期间吴越经济持续发展。" },
+    { "name": "钱弘倧", "title": "吴越忠逊王", "polity": "吴越", "reignStart": 947, "reignEnd": 948, "note": "被胡进思废黜，在位不足一年。" },
+    { "name": "钱弘俶", "title": "吴越忠懿王", "polity": "吴越", "reignStart": 948, "reignEnd": 978, "achievements": ["在位三十年，吴越保持繁荣。", "978 年纳土归宋，避免战争。", "修雷峰塔、保俶塔等，杭州城市格局成型。"], "evaluation": "以和平方式结束割据，保全两浙百姓，为后世所称。", "events": [{ "year": 978, "title": "纳土归宋", "note": "吴越献两浙十三州于北宋。" }] },
+
+    { "name": "王审知", "title": "闽太祖", "polity": "闽", "reignStart": 909, "reignEnd": 925, "achievements": ["唐末割据福建，909 年受后梁封闽王。", "轻徭薄赋，发展海上贸易。", "招揽中原士人，福建文化教育兴起。"], "evaluation": "「开闽王」，福建开发史上的关键人物。" },
+    { "name": "王延翰", "title": "闽嗣王", "polity": "闽", "reignStart": 925, "reignEnd": 926, "achievements": ["自称大闽国王，荒淫残暴。", "被弟王延钧所杀。"], "evaluation": "闽国王室内乱的开始。" },
+    { "name": "王延钧", "title": "闽惠宗", "polity": "闽", "reignStart": 926, "reignEnd": 935, "achievements": ["933 年称帝，国号大闽。", "崇信道教，大兴土木。", "被其子王继鹏所杀。"], "note": "闽国正式称帝。" },
+    { "name": "王继鹏", "title": "闽康宗", "polity": "闽", "reignStart": 935, "reignEnd": 939, "achievements": ["弑父即位，猜忌宗室。", "被王延羲所杀。"], "evaluation": "闽国宗室内斗愈演愈烈。" },
+    { "name": "王延羲", "title": "闽景宗", "polity": "闽", "reignStart": 939, "reignEnd": 944, "achievements": ["杀王继鹏自立，荒淫暴虐。", "被朱文进、连重遇所杀。"], "note": "闽国在此期实际分裂。" },
+    { "name": "王延政", "title": "闽天德帝", "polity": "闽", "reignStart": 943, "reignEnd": 945, "achievements": ["在建州称帝，国号殷。", "945 年南唐灭闽，王延政被迁金陵。"], "evaluation": "闽国末代君主，福建割据至此结束。", "note": "与王延羲并立，闽国分裂为福州、建州两政权。" },
+
+    { "name": "马殷", "title": "楚武穆王", "polity": "楚", "reignStart": 907, "reignEnd": 930, "achievements": ["唐末割据湖南，907 年受后梁封楚王。", "发展商业，以茶叶贸易致富。", "保境安民，湖南经济文化发展。"], "evaluation": "马楚政权的奠基者，湖南在五代乱世中相对安定。" },
+    { "name": "马希声", "title": "楚衡阳王", "polity": "楚", "reignStart": 930, "reignEnd": 932, "note": "马殷次子，在位两年，政绩平平。" },
+    { "name": "马希范", "title": "楚文昭王", "polity": "楚", "reignStart": 932, "reignEnd": 947, "achievements": ["大兴土木，修建天策府。", "楚国财政因奢靡而恶化。", "与周边政权交战，国力损耗。"], "evaluation": "马楚由盛转衰的君主。" },
+    { "name": "马希广", "title": "楚废王", "polity": "楚", "reignStart": 947, "reignEnd": 950, "achievements": ["与兄马希萼争位，楚国内战。", "兵败被杀。"], "evaluation": "马楚宗室内战的高潮。" },
+    { "name": "马希萼", "title": "楚恭孝王", "polity": "楚", "reignStart": 950, "reignEnd": 951, "achievements": ["引南唐军入楚，攻杀马希广。", "楚国内乱不止。"], "note": "马希萼依靠南唐支持夺位。" },
+    { "name": "马希崇", "title": "楚留王", "polity": "楚", "reignStart": 951, "reignEnd": 951, "achievements": ["马希萼之弟，发动政变夺位。", "南唐趁机灭楚，马希崇被迁金陵。"], "evaluation": "马楚末代君主，楚国亡于南唐。" },
+
+    { "name": "刘龑", "title": "南汉高祖", "polity": "南汉", "reignStart": 917, "reignEnd": 942, "achievements": ["917 年称帝，国号大越，后改汉。", "割据岭南，发展海上贸易。", "晚年奢靡残暴。"], "evaluation": "南汉开国君主，岭南割据政权的建立者。" },
+    { "name": "刘玢", "title": "南汉殇帝", "polity": "南汉", "reignStart": 942, "reignEnd": 943, "note": "即位后荒淫，被弟刘晟所杀。" },
+    { "name": "刘晟", "title": "南汉中宗", "polity": "南汉", "reignStart": 943, "reignEnd": 958, "achievements": ["弑兄自立，大杀宗室。", "南汉政治黑暗，但保有岭南。"], "evaluation": "以残暴著称，南汉国力在其手中消耗。" },
+    { "name": "刘鋹", "title": "南汉后主", "polity": "南汉", "reignStart": 958, "reignEnd": 971, "achievements": ["荒淫奢侈，宠信宦官。", "971 年宋军破广州，刘鋹降宋，南汉亡。"], "evaluation": "南汉末代君主，以荒诞残暴闻名。" },
+
+    { "name": "王建", "title": "前蜀高祖", "polity": "前蜀", "reignStart": 907, "reignEnd": 918, "achievements": ["唐末割据西川，907 年称帝，国号蜀。", "任用韦庄等文人，前蜀文化繁荣。", "保境安民，蜀地经济恢复。"], "evaluation": "前蜀开国君主，五代十国中文化最盛的政权之一。" },
+    { "name": "王衍", "title": "前蜀后主", "polity": "前蜀", "reignStart": 918, "reignEnd": 925, "achievements": ["荒淫奢靡，不理政事。", "925 年后唐灭前蜀，王衍被俘，途中被杀。"], "evaluation": "前蜀末代君主，其亡国加速后唐统一北方。" },
+
+    { "name": "孟知祥", "title": "后蜀高祖", "polity": "后蜀", "reignStart": 934, "reignEnd": 934, "achievements": ["后唐灭前蜀后镇守西川，后割据称帝。", "建立后蜀，定都成都。"], "evaluation": "后蜀开国君主，在位仅数月。" },
+    { "name": "孟昶", "title": "后蜀后主", "polity": "后蜀", "reignStart": 934, "reignEnd": 965, "achievements": ["在位三十余年，蜀地经济文化繁荣。", "命人刻《花间集》，文学兴盛。", "965 年宋军灭后蜀，孟昶降宋。"], "evaluation": "后蜀末代君主，其妃花蕊夫人的《述国亡诗》流传后世。", "events": [{ "year": 965, "title": "宋灭后蜀", "note": "宋军攻入成都，孟昶降宋。" }] },
+
+    { "name": "高季兴", "title": "荆南武信王", "polity": "荆南", "reignStart": 924, "reignEnd": 929, "achievements": ["后梁封渤海王，后唐封南平王。", "割据江陵，周旋于五代政权之间。", "以截留过境贡赋著称。"], "evaluation": "荆南地处四战之地，高季兴以灵活外交求存。" },
+    { "name": "高从诲", "title": "荆南文献王", "polity": "荆南", "reignStart": 929, "reignEnd": 948, "achievements": ["继承父业，继续对中原王朝称臣。", "荆南在乱世中保持稳定。"], "note": "高从诲以「高赖子」著称，善于周旋。" },
+    { "name": "高保融", "title": "荆南贞懿王", "polity": "荆南", "reignStart": 948, "reignEnd": 960, "achievements": ["向后周称臣，参与后周南征。"] },
+    { "name": "高保勖", "title": "荆南侍中", "polity": "荆南", "reignStart": 960, "reignEnd": 962, "note": "高保融之弟，在位两年。" },
+    { "name": "高继冲", "title": "荆南末主", "polity": "荆南", "reignStart": 962, "reignEnd": 963, "achievements": ["963 年宋军假道荆南，高继冲纳土归宋，荆南亡。"], "evaluation": "荆南末代君主，十国中最先被北宋吞并的政权之一。" },
+
+    { "name": "刘崇", "title": "北汉世祖", "polity": "北汉", "reignStart": 951, "reignEnd": 954, "achievements": ["后汉高祖刘知远之弟，郭威代汉后在太原称帝。", "依附契丹，与后周对抗。", "高平之战大败，北汉元气大伤。"], "evaluation": "北汉开国君主，其政权是十国中唯一在北方者。" },
+    { "name": "刘承钧", "title": "北汉睿宗", "polity": "北汉", "reignStart": 954, "reignEnd": 968, "achievements": ["继续依附契丹，与后周、北宋交战。", "北汉国力弱小，仅保太原一隅。"], "note": "刘崇之子。" },
+    { "name": "刘继恩", "title": "北汉少主", "polity": "北汉", "reignStart": 968, "reignEnd": 968, "note": "即位两月被权臣郭无为所杀。" },
+    { "name": "刘继元", "title": "北汉英武帝", "polity": "北汉", "reignStart": 968, "reignEnd": 979, "achievements": ["979 年宋太宗灭北汉，刘继元降宋。"], "evaluation": "北汉末代君主，十国中最后一个灭亡的政权，五代十国至此终结。", "events": [{ "year": 979, "title": "宋灭北汉", "note": "宋太宗攻破太原，北汉降。" }] }
+  ]
+}

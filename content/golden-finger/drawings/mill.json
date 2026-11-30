@@ -1,0 +1,29 @@
+{
+  "id": "mill",
+  "order": 11,
+  "title": "石磨 · 纵剖结构",
+  "scale": "单位 cm · 纵剖示意",
+  "intro": "上磨盘转动、下磨盘固定，粮食从磨眼进入两盘之间，靠磨齿把颗粒剪碎，再从磨口排出。磨齿的走向与深浅决定出粉粗细；两盘贴合太紧会发热、太松则磨不细。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='368' x2='720' y2='368'/><path class='td-p td-paper-fill' d='M210 330 L550 330 L570 356 L190 356 Z'/><rect class='td-p' style='fill:url(#__H__)' x='236' y='278' width='288' height='54'/><rect class='td-p' style='fill:url(#__H__)' x='236' y='226' width='288' height='54'/><path class='td-p td-paper-fill' d='M330 120 L430 120 L458 196 L302 196 Z'/><rect class='td-p td-paper-fill' x='330' y='196' width='100' height='12'/><rect class='td-p td-paper-fill' x='370' y='208' width='20' height='128'/><line class='td-t' x1='380' y1='208' x2='380' y2='336'/><line class='td-p' x1='524' y1='252' x2='612' y2='214'/><circle class='td-p td-paper-fill' cx='620' cy='210' r='12'/><path class='td-p' d='M524 306 L590 334'/><circle class='td-p td-paper-fill' cx='596' cy='338' r='5'/><circle class='td-p td-paper-fill' cx='610' cy='342' r='4'/><circle class='td-p td-paper-fill' cx='622' cy='338' r='4'/><path class='td-t' d='M300 236 L460 236'/><path class='td-t' d='M300 252 L460 252'/><path class='td-t' d='M300 288 L460 288'/><path class='td-t' d='M300 304 L460 304'/>",
+  "callouts": [
+    { "no": 1, "x": 300, "y": 238, "tx": 190, "ty": 204 },
+    { "no": 2, "x": 300, "y": 300, "tx": 190, "ty": 322 },
+    { "no": 3, "x": 380, "y": 156, "tx": 484, "ty": 112 },
+    { "no": 4, "x": 380, "y": 270, "tx": 482, "ty": 286 },
+    { "no": 5, "x": 592, "y": 222, "tx": 660, "ty": 178 },
+    { "no": 6, "x": 570, "y": 330, "tx": 646, "ty": 388 }
+  ],
+  "parts": [
+    { "no": 1, "name": "上磨盘", "spec": "厚 15–25 cm，中心开磨眼，盘面凿磨齿" },
+    { "no": 2, "name": "下磨盘", "spec": "厚 20–30 cm，固定不动，外缘留排粉口" },
+    { "no": 3, "name": "喂料斗", "spec": "木斗或竹斗，下口对准磨眼，可插板调流量" },
+    { "no": 4, "name": "磨轴", "spec": "硬木或铁轴，垂直定心，上端承斗" },
+    { "no": 5, "name": "推柄", "spec": "长 60–100 cm，可人力推或畜力牵引" },
+    { "no": 6, "name": "排粉口", "spec": "下盘外缘的缺口，接布袋或木槽" }
+  ],
+  "notes": [
+    "新磨先磨一斗粗砂或干谷开齿，再正式磨粮。",
+    "磨盘每用一段时间要重新凿齿；齿钝了出粉慢且发热。"
+  ]
+}

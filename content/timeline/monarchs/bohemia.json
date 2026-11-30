@@ -1,0 +1,176 @@
+{
+  "id": "bohemia",
+  "monarchs": [
+    {
+      "name": "普热米斯尔·奥托卡一世",
+      "title": "波希米亚国王",
+      "reignStart": 1198,
+      "reignEnd": 1230,
+      "eraNames": [],
+      "achievements": [
+        "1198 年获得世袭国王称号。",
+        "巩固波希米亚在神圣罗马帝国中的地位。"
+      ],
+      "evaluation": "波希米亚王权的奠基者。"
+    },
+    {
+      "name": "普热米斯尔·奥托卡二世",
+      "title": "波希米亚国王",
+      "reignStart": 1253,
+      "reignEnd": 1278,
+      "eraNames": [],
+      "achievements": [
+        "扩张至奥地利、施蒂利亚，建立中欧强权。",
+        "推动城市与矿业发展。",
+        "1278 年马奇费尔德战役阵亡。"
+      ],
+      "evaluation": "波希米亚中世纪最强盛的君主之一。"
+    },
+    {
+      "name": "约翰",
+      "title": "波希米亚国王",
+      "reignStart": 1310,
+      "reignEnd": 1346,
+      "eraNames": [],
+      "achievements": [
+        "卢森堡王朝首位波希米亚国王。",
+        "推动波希米亚与西欧联系。",
+        "1346 年克雷西战役中阵亡。"
+      ],
+      "evaluation": "波希米亚卢森堡王朝的开创者。"
+    },
+    {
+      "name": "查理四世",
+      "title": "波希米亚国王、神圣罗马皇帝",
+      "reignStart": 1346,
+      "reignEnd": 1378,
+      "eraNames": [],
+      "achievements": [
+        "建设布拉格为新罗马，创办查理大学。",
+        "1356 年颁布《金玺诏书》。",
+        "波希米亚成为帝国核心。"
+      ],
+      "evaluation": "波希米亚黄金时代的代表君主。"
+    },
+    {
+      "name": "瓦茨拉夫四世",
+      "title": "波希米亚国王",
+      "reignStart": 1378,
+      "reignEnd": 1419,
+      "eraNames": [],
+      "achievements": [
+        "统治期胡斯运动兴起。",
+        "与教会、贵族冲突不断。"
+      ],
+      "evaluation": "波希米亚宗教改革前夜的君主。"
+    },
+    {
+      "name": "西吉斯蒙德",
+      "title": "波希米亚国王、神圣罗马皇帝",
+      "reignStart": 1419,
+      "reignEnd": 1437,
+      "eraNames": [],
+      "achievements": [
+        "镇压胡斯运动，发动胡斯战争。",
+        "1436 年《布拉格协定》后勉强恢复统治。"
+      ],
+      "evaluation": "胡斯战争时期的波希米亚君主。"
+    },
+    {
+      "name": "波杰布拉德的伊日",
+      "title": "波希米亚国王",
+      "reignStart": 1458,
+      "reignEnd": 1471,
+      "eraNames": [],
+      "achievements": [
+        "胡斯派贵族出身的国王。",
+        "试图在天主教与胡斯派之间维持平衡。"
+      ],
+      "evaluation": "波希米亚宗教妥协的代表。"
+    },
+    {
+      "name": "弗拉迪斯拉夫二世",
+      "title": "波希米亚国王",
+      "reignStart": 1471,
+      "reignEnd": 1516,
+      "eraNames": [],
+      "achievements": [
+        "雅盖隆王朝统治波希米亚与匈牙利。",
+        "王权受贵族制约。"
+      ],
+      "evaluation": "波希米亚贵族政治的时期。"
+    },
+    {
+      "name": "斐迪南一世",
+      "title": "波希米亚国王",
+      "reignStart": 1526,
+      "reignEnd": 1564,
+      "eraNames": [],
+      "achievements": [
+        "1526 年后哈布斯堡家族继承波希米亚王位。",
+        "推动反宗教改革与中央集权。"
+      ],
+      "evaluation": "波希米亚哈布斯堡时代的开端。"
+    },
+    {
+      "name": "鲁道夫二世",
+      "title": "波希米亚国王、神圣罗马皇帝",
+      "reignStart": 1576,
+      "reignEnd": 1611,
+      "eraNames": [],
+      "achievements": [
+        "定都布拉格，支持艺术与科学。",
+        "1609 年颁布《陛下诏书》，保障新教信仰。"
+      ],
+      "evaluation": "布拉格文化黄金时代的皇帝。"
+    },
+    {
+      "name": "斐迪南二世",
+      "title": "波希米亚国王",
+      "reignStart": 1617,
+      "reignEnd": 1637,
+      "eraNames": [],
+      "achievements": [
+        "推行反宗教改革，引发 1618 年布拉格掷出窗外事件。",
+        "白山战役后重新天主教化波希米亚。"
+      ],
+      "evaluation": "三十年战争与波希米亚转型的关键人物。"
+    },
+    {
+      "name": "玛丽亚·特蕾莎",
+      "title": "波希米亚女王",
+      "reignStart": 1740,
+      "reignEnd": 1780,
+      "eraNames": [],
+      "achievements": [
+        "推行开明改革，发展教育与行政。",
+        "普鲁士夺走西里西亚，波希米亚经济受挫。"
+      ],
+      "evaluation": "哈布斯堡波希米亚改革时代的君主。"
+    },
+    {
+      "name": "弗朗茨·约瑟夫",
+      "title": "波希米亚国王",
+      "reignStart": 1848,
+      "reignEnd": 1916,
+      "eraNames": [],
+      "achievements": [
+        "统治波希米亚至一战。",
+        "推动工业化，但压制捷克民族运动。"
+      ],
+      "evaluation": "波希米亚近代民族觉醒时期的君主。"
+    },
+    {
+      "name": "卡尔一世",
+      "title": "波希米亚国王",
+      "reignStart": 1916,
+      "reignEnd": 1918,
+      "eraNames": [],
+      "achievements": [
+        "末代波希米亚国王。",
+        "1918 年奥匈帝国解体，捷克斯洛伐克建立。"
+      ],
+      "evaluation": "哈布斯堡波希米亚统治的终结者。"
+    }
+  ]
+}

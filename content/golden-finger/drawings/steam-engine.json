@@ -1,0 +1,29 @@
+{
+  "id": "steam-engine",
+  "order": 37,
+  "title": "蒸汽机 · 剖视原理",
+  "scale": "单位 cm · 侧视示意",
+  "intro": "锅炉把水烧成蒸汽，蒸汽进汽缸推动活塞，活塞杆经摇臂与连杆带动飞轮。纽科门机靠冷凝形成负压提水，瓦特加分离冷凝器与双向做功，效率翻倍；气缸与活塞间隙 ≤0.2 mm，靠润滑密封。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='368' x2='720' y2='368'/><rect class='td-p td-paper-fill' x='80' y='210' width='180' height='120' rx='10'/><path class='td-w' d='M96 300 C 120 290 144 310 168 300 S 216 290 244 300'/><rect class='td-p td-soft' x='110' y='296' width='50' height='34'/><path class='td-t' d='M110 296 L160 330'/><path class='td-t' d='M160 296 L110 330'/><path class='td-p' d='M180 210 L180 150 L380 150 L380 176'/><rect class='td-p td-paper-fill' x='360' y='176' width='160' height='88' rx='6'/><rect class='td-p td-soft' x='382' y='188' width='20' height='64'/><line class='td-p' x1='402' y1='220' x2='486' y2='220'/><line class='td-p' x1='486' y1='220' x2='486' y2='132'/><circle class='td-p td-paper-fill' cx='600' cy='132' r='10'/><line class='td-p' x1='486' y1='132' x2='700' y2='104'/><line class='td-p' x1='700' y1='104' x2='690' y2='230'/><circle class='td-p' cx='690' cy='270' r='46'/><circle class='td-t' cx='690' cy='270' r='36'/><circle class='td-p td-paper-fill' cx='690' cy='270' r='8'/><rect class='td-p td-paper-fill' x='400' y='286' width='90' height='48' rx='4'/><line class='td-t' x1='420' y1='286' x2='420' y2='334'/><line class='td-t' x1='440' y1='286' x2='440' y2='334'/><line class='td-t' x1='460' y1='286' x2='460' y2='334'/><path class='td-p' d='M460 264 L460 286'/><path class='td-w' d='M540 180 C 540 160 560 160 560 180'/><path class='td-w' d='M560 180 C 560 200 540 200 540 180'/><path class='td-w' d='M300 120 C 320 110 340 130 360 120'/><path class='td-w' d='M300 96 C 320 86 340 106 360 96'/>",
+  "callouts": [
+    { "no": 1, "x": 120, "y": 240, "tx": 80, "ty": 170 },
+    { "no": 2, "x": 380, "y": 200, "tx": 330, "ty": 120 },
+    { "no": 3, "x": 392, "y": 220, "tx": 330, "ty": 320 },
+    { "no": 4, "x": 600, "y": 132, "tx": 600, "ty": 72 },
+    { "no": 5, "x": 690, "y": 270, "tx": 720, "ty": 350 },
+    { "no": 6, "x": 440, "y": 310, "tx": 470, "ty": 390 }
+  ],
+  "parts": [
+    { "no": 1, "name": "锅炉", "spec": "承压 0.1–0.5 MPa，配安全阀与水位计" },
+    { "no": 2, "name": "汽缸", "spec": "铸铁缸筒，内壁镗圆，与活塞间隙 ≤0.2 mm" },
+    { "no": 3, "name": "活塞", "spec": "活塞环或软填料密封，往复做功" },
+    { "no": 4, "name": "摇臂", "spec": "把活塞直线运动转为摇臂摆动" },
+    { "no": 5, "name": "飞轮", "spec": "储能越过死点，转速 50–200 r/min" },
+    { "no": 6, "name": "冷凝器", "spec": "瓦特分离冷凝器，降低背压提高效率" }
+  ],
+  "notes": [
+    "锅炉缺水时严禁立即补水；先停火、降温，再检查。",
+    "安全阀必须每班试验，配重或弹簧不能被卡死。"
+  ]
+}

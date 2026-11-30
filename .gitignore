@@ -1,0 +1,31 @@
+# 依赖
+node_modules/
+
+# 构建产物
+dist/
+app/dist/
+app/android/
+app/ios/
+
+# 本地备份与临时文件
+.backup/
+*.tmp
+*.log
+
+# 环境变量与密钥
+.env
+.env.*
+!.env.example
+
+# WorkBuddy 本地工作区（个人开发日志与记忆，不对外公开）
+.workbuddy/
+
+# AI 协作内部说明，不对外公开
+CLAUDE.md
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+*.suo
+*.swp
+.idea/

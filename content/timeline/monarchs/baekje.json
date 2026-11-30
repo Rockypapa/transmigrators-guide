@@ -1,0 +1,141 @@
+{
+  "id": "baekje",
+  "monarchs": [
+    {
+      "name": "温祚王",
+      "title": "王",
+      "reignStart": -18,
+      "reignEnd": 28,
+      "eraNames": [],
+      "achievements": [
+        "高句丽朱蒙之子，南下建立百济，定都慰礼城。",
+        "征服马韩诸部，奠定国家基础。"
+      ],
+      "evaluation": "百济开国君主，其建国传说与高句丽同源。",
+      "note": "建国年代为传统纪年，早期史事含传说成分。"
+    },
+    {
+      "name": "近肖古王",
+      "title": "王",
+      "reignStart": 346,
+      "reignEnd": 375,
+      "eraNames": [],
+      "achievements": [
+        "迁都汉山城，强化王权。",
+        "369 年击败高句丽，371 年攻陷平壤，杀故国原王。",
+        "与东晋通使，吸收南朝文化。"
+      ],
+      "evaluation": "百济全盛期的开创者，其治世被视为百济文化的起点。"
+    },
+    {
+      "name": "近仇首王",
+      "title": "王",
+      "reignStart": 375,
+      "reignEnd": 384,
+      "eraNames": [],
+      "achievements": [
+        "维持百济在半岛中部的优势。",
+        "与倭国通好，推动文化交流。"
+      ],
+      "evaluation": "守成之君，百济国力在其后逐渐受高句丽压制。"
+    },
+    {
+      "name": "阿莘王",
+      "title": "王",
+      "reignStart": 392,
+      "reignEnd": 405,
+      "eraNames": [],
+      "achievements": [
+        "与高句丽广开土大王长期交战，屡遭失败。",
+        "加强与倭国同盟，试图牵制高句丽。"
+      ],
+      "evaluation": "百济遭受高句丽压力的时期，其外交转向倭国。"
+    },
+    {
+      "name": "毗有王",
+      "title": "王",
+      "reignStart": 427,
+      "reignEnd": 455,
+      "eraNames": [],
+      "achievements": [
+        "与南朝宋通使，接受册封。",
+        "稳定内政，恢复国力。"
+      ],
+      "evaluation": "百济中期的守成君主。"
+    },
+    {
+      "name": "盖卤王",
+      "title": "王",
+      "reignStart": 455,
+      "reignEnd": 475,
+      "eraNames": [],
+      "achievements": [
+        "475 年高句丽长寿王攻陷汉城，盖卤王被杀。",
+        "百济被迫迁都熊津，失去汉江流域。"
+      ],
+      "evaluation": "百济由盛转衰的关键节点，其败亡导致国家重心南移。"
+    },
+    {
+      "name": "武宁王",
+      "title": "王",
+      "reignStart": 501,
+      "reignEnd": 523,
+      "eraNames": [],
+      "achievements": [
+        "迁都泗沘，重建国家体制。",
+        "与梁朝通好，吸收南朝文化。",
+        "其陵墓武宁王陵出土大量精美文物。"
+      ],
+      "evaluation": "百济中兴的君主，泗沘时代文化的奠基者。"
+    },
+    {
+      "name": "圣王",
+      "title": "王",
+      "reignStart": 523,
+      "reignEnd": 554,
+      "eraNames": [],
+      "achievements": [
+        "538 年迁都泗沘，国号改称南扶余。",
+        "引入佛教，推动律令与官僚制度建设。",
+        "554 年与新罗争夺汉江流域，战死于管山城。"
+      ],
+      "evaluation": "百济文化鼎盛期的君主，其战死标志百济与新罗同盟的破裂。"
+    },
+    {
+      "name": "威德王",
+      "title": "王",
+      "reignStart": 554,
+      "reignEnd": 598,
+      "eraNames": [],
+      "achievements": [
+        "与南朝陈、隋朝通好，维持外交平衡。",
+        "加强佛教文化建设。"
+      ],
+      "evaluation": "在隋朝统一前后维持百济生存的君主。"
+    },
+    {
+      "name": "武王",
+      "title": "王",
+      "reignStart": 600,
+      "reignEnd": 641,
+      "eraNames": [],
+      "achievements": [
+        "重建弥勒寺，推动百济佛教艺术。",
+        "与新罗、高句丽争夺领土，国力有所恢复。"
+      ],
+      "evaluation": "百济末期的强势君主，文化遗产丰富。"
+    },
+    {
+      "name": "义慈王",
+      "title": "王",
+      "reignStart": 641,
+      "reignEnd": 660,
+      "eraNames": [],
+      "achievements": [
+        "初期励精图治，后期沉溺享乐。",
+        "660 年唐与新罗联军攻陷泗沘，百济灭亡。"
+      ],
+      "evaluation": "百济末代君主，其亡国后百济遗民曾发起复国运动。"
+    }
+  ]
+}

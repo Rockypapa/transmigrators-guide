@@ -1,0 +1,82 @@
+{
+  "id": "papua-new-guinea",
+  "monarchs": [
+    {
+      "name": "迈克尔·索马雷",
+      "title": "总理",
+      "reignStart": 1975,
+      "reignEnd": 1980,
+      "eraNames": [],
+      "achievements": [
+        "巴布亚新几内亚独立后首任总理。",
+        "推动国家统一与宪法制定。",
+        "主导资源开发与外交承认。"
+      ],
+      "evaluation": "巴新独立之父。",
+      "note": "任期非连续：1975–1980、1982–1985、1988–1992。"
+    },
+    {
+      "name": "朱利叶斯·陈",
+      "title": "总理",
+      "reignStart": 1980,
+      "reignEnd": 1982,
+      "eraNames": [],
+      "achievements": [
+        "人民进步党领袖，首次更替执政党。",
+        "推动经济与资源政策调整。"
+      ],
+      "evaluation": "巴新多党民主早期轮替的代表。",
+      "note": "任期非连续：1980–1982、1994–1997。"
+    },
+    {
+      "name": "派亚斯·温蒂",
+      "title": "总理",
+      "reignStart": 1985,
+      "reignEnd": 1994,
+      "eraNames": [],
+      "achievements": [
+        "两度出任总理，推动基础设施与地方发展。",
+        "面对布干维尔危机等安全挑战。"
+      ],
+      "evaluation": "巴新中期政治的重要人物。",
+      "note": "任期非连续：1985–1988、1992–1994。"
+    },
+    {
+      "name": "拉比·纳马柳",
+      "title": "总理",
+      "reignStart": 1988,
+      "reignEnd": 1992,
+      "eraNames": [],
+      "achievements": [
+        "处理布干维尔分离主义冲突。",
+        "推动与澳大利亚、印尼的关系。"
+      ],
+      "evaluation": "危机管理型总理。"
+    },
+    {
+      "name": "比尔·斯卡特",
+      "title": "总理",
+      "reignStart": 1997,
+      "reignEnd": 1999,
+      "eraNames": [],
+      "achievements": [
+        "1997 年出任总理，面临金融危机与布干维尔问题。",
+        "推动选举改革与反腐败议程。"
+      ],
+      "evaluation": "争议性的过渡总理。"
+    },
+    {
+      "name": "梅克雷·莫劳塔",
+      "title": "总理",
+      "reignStart": 1999,
+      "reignEnd": 2000,
+      "eraNames": [],
+      "achievements": [
+        "经济学家出身，推动财政稳定与私有化。",
+        "处理布干维尔和平进程。"
+      ],
+      "evaluation": "经济改革型总理。",
+      "note": "任期至 2002 年，本条按政权数据下限 2000 年截断。"
+    }
+  ]
+}

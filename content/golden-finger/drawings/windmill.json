@@ -1,0 +1,29 @@
+{
+  "id": "windmill",
+  "order": 15,
+  "title": "风车 · 侧视结构",
+  "scale": "单位 cm · 侧视示意",
+  "intro": "风帆把风压变成绕主轴的扭矩，主轴经齿轮把转速换成磨盘需要的低速大扭矩。尾杆让帆面始终迎风，帆面可收放以应对大风；没有这两样，风一大就散架。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='368' x2='720' y2='368'/><path class='td-p td-paper-fill' d='M300 360 L320 180 L460 180 L480 360 Z'/><path class='td-p td-paper-fill' d='M286 180 L474 180 L440 146 L320 146 Z'/><circle class='td-p' cx='240' cy='168' r='12'/><g transform='rotate(0 240 168)'><rect class='td-p td-paper-fill' x='232' y='58' width='16' height='104'/><line class='td-t' x1='232' y1='74' x2='248' y2='74'/><line class='td-t' x1='232' y1='94' x2='248' y2='94'/><line class='td-t' x1='232' y1='114' x2='248' y2='114'/><line class='td-t' x1='232' y1='134' x2='248' y2='134'/></g><g transform='rotate(90 240 168)'><rect class='td-p td-paper-fill' x='232' y='58' width='16' height='104'/><line class='td-t' x1='232' y1='74' x2='248' y2='74'/><line class='td-t' x1='232' y1='94' x2='248' y2='94'/><line class='td-t' x1='232' y1='114' x2='248' y2='114'/><line class='td-t' x1='232' y1='134' x2='248' y2='134'/></g><g transform='rotate(45 240 168)'><rect class='td-p td-paper-fill' x='232' y='58' width='16' height='104'/><line class='td-t' x1='232' y1='80' x2='248' y2='80'/><line class='td-t' x1='232' y1='104' x2='248' y2='104'/><line class='td-t' x1='232' y1='128' x2='248' y2='128'/></g><g transform='rotate(135 240 168)'><rect class='td-p td-paper-fill' x='232' y='58' width='16' height='104'/><line class='td-t' x1='232' y1='80' x2='248' y2='80'/><line class='td-t' x1='232' y1='104' x2='248' y2='104'/><line class='td-t' x1='232' y1='128' x2='248' y2='128'/></g><line class='td-p' x1='240' y1='168' x2='380' y2='222'/><circle class='td-p' cx='390' cy='236' r='44'/><circle class='td-t' cx='390' cy='236' r='34'/><circle class='td-p td-paper-fill' cx='390' cy='236' r='8'/><line class='td-p' x1='390' y1='236' x2='390' y2='330'/><circle class='td-p' cx='390' cy='338' r='26'/><circle class='td-t' cx='390' cy='338' r='8'/><line class='td-p' x1='430' y1='158' x2='622' y2='300'/><line class='td-t' x1='610' y1='292' x2='640' y2='330'/><path class='td-w' d='M70 120 C 120 108 170 132 220 120'/><path class='td-w' d='M70 150 C 120 138 170 162 220 150'/>",
+  "callouts": [
+    { "no": 1, "x": 240, "y": 90, "tx": 154, "ty": 58 },
+    { "no": 2, "x": 240, "y": 168, "tx": 240, "ty": 264 },
+    { "no": 3, "x": 380, "y": 300, "tx": 316, "ty": 322 },
+    { "no": 4, "x": 600, "y": 282, "tx": 656, "ty": 250 },
+    { "no": 5, "x": 390, "y": 236, "tx": 470, "ty": 196 },
+    { "no": 6, "x": 390, "y": 338, "tx": 470, "ty": 366 }
+  ],
+  "parts": [
+    { "no": 1, "name": "帆面", "spec": "4 叶，帆径 6–12 m；可收帆，大风时减小受风面积" },
+    { "no": 2, "name": "风轴", "spec": "主轴倾角 5–15°，前端装帆，后端装齿轮" },
+    { "no": 3, "name": "塔身", "spec": "木构或砖石，底部加重，抗倾覆" },
+    { "no": 4, "name": "尾杆", "spec": "从顶帽伸向后方的长杆，用于把帆面转向迎风" },
+    { "no": 5, "name": "传动齿轮", "spec": "大齿轮带小齿轮增速，或反向减速增扭" },
+    { "no": 6, "name": "磨盘", "spec": "风车驱动石磨、提水或锯木，按负载换机构" }
+  ],
+  "notes": [
+    "风速 3–8 m/s 最有效；超过 10 m/s 必须收帆或刹停。",
+    "尾杆转向要留死点锁定，否则风一偏，帆面会来回摆。"
+  ]
+}

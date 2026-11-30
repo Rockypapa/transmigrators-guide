@@ -1,0 +1,103 @@
+{
+  "id": "carolingian",
+  "monarchs": [
+    {
+      "name": "查理曼",
+      "title": "罗马人的皇帝",
+      "reignStart": 800,
+      "reignEnd": 814,
+      "eraNames": [],
+      "achievements": [
+        "800 年加冕为罗马人的皇帝，建立加洛林帝国。",
+        "推动加洛林文艺复兴，统一修道院制度。"
+      ],
+      "evaluation": "加洛林帝国的创立者。",
+      "note": "768 年起为法兰克国王，800 年加冕为帝。"
+    },
+    {
+      "name": "虔诚者路易",
+      "title": "罗马人的皇帝",
+      "reignStart": 814,
+      "reignEnd": 840,
+      "eraNames": [],
+      "achievements": [
+        "维持帝国统一，但继承安排引发诸子内战。",
+        "推动教会改革与修道院整顿。"
+      ],
+      "evaluation": "加洛林帝国分裂前的最后统一皇帝。"
+    },
+    {
+      "name": "洛泰尔一世",
+      "title": "罗马人的皇帝",
+      "reignStart": 840,
+      "reignEnd": 855,
+      "eraNames": [],
+      "achievements": [
+        "843 年《凡尔登条约》取得中法兰克与皇帝称号。",
+        "统治意大利北部与洛林一带。"
+      ],
+      "evaluation": "中法兰克王国的建立者。"
+    },
+    {
+      "name": "路易二世",
+      "title": "罗马人的皇帝",
+      "reignStart": 855,
+      "reignEnd": 875,
+      "eraNames": [],
+      "achievements": [
+        "洛泰尔一世之子，统治意大利。",
+        "与阿拉伯势力在南意大利交战。"
+      ],
+      "evaluation": "加洛林帝国晚期意大利方向的皇帝。"
+    },
+    {
+      "name": "秃头查理",
+      "title": "罗马人的皇帝",
+      "reignStart": 875,
+      "reignEnd": 877,
+      "eraNames": [],
+      "achievements": [
+        "西法兰克国王，875 年取得皇帝称号。",
+        "推动文化与教会教育。"
+      ],
+      "evaluation": "西法兰克加洛林王统的代表。"
+    },
+    {
+      "name": "结巴路易",
+      "title": "西法兰克国王",
+      "reignStart": 877,
+      "reignEnd": 879,
+      "eraNames": [],
+      "achievements": [
+        "秃头查理之子，在位短暂。",
+        "王权衰弱，贵族势力上升。"
+      ],
+      "evaluation": "加洛林王权衰落的过渡君主。",
+      "note": "未取得皇帝称号。"
+    },
+    {
+      "name": "卡洛曼",
+      "title": "西法兰克国王",
+      "reignStart": 879,
+      "reignEnd": 884,
+      "eraNames": [],
+      "achievements": [
+        "与兄弟路易三世共治西法兰克。",
+        "在位期间维京人侵袭加剧。"
+      ],
+      "evaluation": "加洛林末期的地方性君主。"
+    },
+    {
+      "name": "胖子查理",
+      "title": "罗马人的皇帝",
+      "reignStart": 884,
+      "reignEnd": 888,
+      "eraNames": [],
+      "achievements": [
+        "短暂重新统一加洛林诸王国。",
+        "887 年被废，888 年去世，加洛林帝国彻底瓦解。"
+      ],
+      "evaluation": "加洛林帝国的末代统一皇帝。"
+    }
+  ]
+}

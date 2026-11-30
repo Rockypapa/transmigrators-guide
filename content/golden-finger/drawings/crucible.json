@@ -1,0 +1,27 @@
+{
+  "id": "crucible",
+  "order": 18,
+  "title": "坩埚 · 纵剖结构",
+  "scale": "单位 cm · 纵剖示意",
+  "intro": "坩埚是料与窑火之间的界面：壁要耐 1500℃、抗热震，口要收拢减少散热，底要厚承料。陶质埚用耐火黏土加熟料和炭末，使用前必须预热到 500℃ 以上，否则一入窑就炸。",
+  "view": "0 0 760 420",
+  "body": "<path class='td-p' style='fill:url(#__H__)' d='M238 138 L522 138 L470 342 L290 342 Z'/><path class='td-p td-paper-fill' d='M282 178 L478 178 L438 306 L322 306 Z'/><path class='td-p td-paper-fill' d='M238 138 L282 178 L478 178 L522 138 Z'/><path class='td-p td-paper-fill' d='M290 342 L470 342 L486 362 L274 362 Z'/><path class='td-w' d='M300 286 C 340 274 380 298 420 286 S 452 278 460 286'/><path class='td-p' d='M238 150 L206 136 L200 150 L232 164 Z'/><line class='td-p' x1='520' y1='160' x2='592' y2='122'/><line class='td-p' x1='520' y1='190' x2='604' y2='166'/><path class='td-p' d='M592 112 L614 100 L620 120 L600 132 Z'/><path class='td-p' d='M604 156 L628 150 L630 170 L608 176 Z'/><line class='td-dim' x1='238' y1='128' x2='522' y2='128' marker-start='url(#__A__)' marker-end='url(#__A__)'/><text class='td-txt td-txt-s' x='380' y='112' text-anchor='middle'>口径 20–30</text><line class='td-dim' x1='250' y1='342' x2='250' y2='386' marker-start='url(#__A__)' marker-end='url(#__A__)'/><text class='td-txt td-txt-s' x='244' y='406' text-anchor='end'>高 30–45</text>",
+  "callouts": [
+    { "no": 1, "x": 252, "y": 250, "tx": 164, "ty": 214 },
+    { "no": 2, "x": 380, "y": 250, "tx": 380, "ty": 208 },
+    { "no": 3, "x": 220, "y": 146, "tx": 154, "ty": 110 },
+    { "no": 4, "x": 380, "y": 350, "tx": 380, "ty": 402 },
+    { "no": 5, "x": 608, "y": 140, "tx": 668, "ty": 100 }
+  ],
+  "parts": [
+    { "no": 1, "name": "埚壁", "spec": "厚 1.5–3 cm，耐火黏土:熟料:炭末约 6:3:1" },
+    { "no": 2, "name": "内腔", "spec": "容料 0.5–5 kg，内壁光滑无裂纹" },
+    { "no": 3, "name": "埚口与流嘴", "spec": "口沿加厚，一侧捏出倾倒流嘴" },
+    { "no": 4, "name": "埚底", "spec": "加厚至壁厚的 1.5 倍，承料与抗热震" },
+    { "no": 5, "name": "夹钳", "spec": "长柄铁钳，钳口与埚身弧度匹配" }
+  ],
+  "notes": [
+    "新埚先阴干 10–15 日，再随窑升温；直接进烈火必炸。",
+    "每次使用前检查裂纹；有贯穿裂纹的埚不能再用。"
+  ]
+}

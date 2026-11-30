@@ -1,0 +1,29 @@
+{
+  "id": "mold",
+  "order": 45,
+  "title": "两片模具 · 分型结构",
+  "scale": "单位 cm · 分解示意",
+  "intro": "模具让产品从手搓变成复制：上模与下模合型，熔液或泥料从浇口进入型腔，冷却后开模取件。分型面要平、定位销要准、配合间隙 0.2–0.5 mm；木模含水率 <15%，陶模先焙烧 800–900℃。",
+  "view": "0 0 760 420",
+  "body": "<path class='td-p td-paper-fill' d='M150 100 L420 100 L420 190 L150 190 Z'/><path class='td-p td-paper-fill' d='M150 250 L420 250 L420 340 L150 340 Z'/><path class='td-p td-soft' d='M240 130 L360 130 L360 178 L240 178 Z'/><path class='td-p td-soft' d='M240 262 L360 262 L360 310 L240 310 Z'/><path class='td-p td-paper-fill' d='M270 100 L300 100 L300 70 L270 70 Z'/><path class='td-p td-paper-fill' d='M270 190 L300 190 L300 220 L270 220 Z'/><path class='td-p td-paper-fill' d='M180 100 L200 100 L200 120 L180 120 Z'/><path class='td-p td-paper-fill' d='M180 250 L200 250 L200 230 L180 230 Z'/><circle class='td-p td-paper-fill' cx='380' cy='120' r='6'/><circle class='td-p td-paper-fill' cx='380' cy='230' r='6'/><line class='td-t' x1='420' y1='120' x2='470' y2='120'/><line class='td-t' x1='420' y1='230' x2='470' y2='230'/><line class='td-t' x1='470' y1='120' x2='470' y2='230'/><text class='td-txt td-txt-s' x='490' y='180'>分型面</text><path class='td-p td-paper-fill' d='M520 140 L620 120 L660 200 L560 220 Z'/><path class='td-p td-soft' d='M552 156 L610 144 L630 190 L572 202 Z'/><path class='td-p td-paper-fill' d='M520 260 L620 240 L660 320 L560 340 Z'/><path class='td-p td-soft' d='M552 276 L610 264 L630 310 L572 322 Z'/><path class='td-p' d='M540 200 L540 240'/><path class='td-p' d='M590 190 L590 250'/><path class='td-p td-paper-fill' d='M532 192 L548 192 L548 208 L532 208 Z'/><path class='td-p td-paper-fill' d='M582 182 L598 182 L598 198 L582 198 Z'/><line class='td-dim' x1='240' y1='210' x2='360' y2='210' marker-start='url(#__A__)' marker-end='url(#__A__)'/><text class='td-txt td-txt-s' x='300' y='236' text-anchor='middle'>型腔</text>",
+  "callouts": [
+    { "no": 1, "x": 180, "y": 140, "tx": 110, "ty": 92 },
+    { "no": 2, "x": 180, "y": 300, "tx": 110, "ty": 348 },
+    { "no": 3, "x": 300, "y": 160, "tx": 300, "ty": 50 },
+    { "no": 4, "x": 285, "y": 80, "tx": 380, "ty": 58 },
+    { "no": 5, "x": 190, "y": 110, "tx": 236, "ty": 374 },
+    { "no": 6, "x": 590, "y": 190, "tx": 690, "ty": 190 }
+  ],
+  "parts": [
+    { "no": 1, "name": "上模", "spec": "带型腔上半，开浇口与排气槽" },
+    { "no": 2, "name": "下模", "spec": "带型腔下半，分型面与上模贴合" },
+    { "no": 3, "name": "型腔", "spec": "按成品尺寸放收缩余量，表面修光" },
+    { "no": 4, "name": "浇口", "spec": "熔液入口，截面渐缩，避免卷气" },
+    { "no": 5, "name": "定位销", "spec": "两销定位，防止合模错位" },
+    { "no": 6, "name": "夹紧", "spec": "夹具或重物压紧，防止胀模" }
+  ],
+  "notes": [
+    "木模含水率 <15%；太湿会变形，铸件尺寸就飘。",
+    "陶模先焙烧 800–900℃，去尽挥发分再浇注。"
+  ]
+}

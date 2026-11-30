@@ -1,0 +1,215 @@
+{
+  "id": "goguryeo",
+  "monarchs": [
+    {
+      "name": "东明王朱蒙",
+      "title": "王",
+      "reignStart": -37,
+      "reignEnd": -19,
+      "eraNames": [],
+      "achievements": [
+        "传说自扶余南下，建立高句丽，定都卒本川。",
+        "征服周边部族，奠定国家基础。"
+      ],
+      "evaluation": "高句丽开国君主，其建国传说见于《三国史记》与好太王碑。",
+      "note": "建国年代为传统纪年，早期史事含传说成分。"
+    },
+    {
+      "name": "琉璃明王",
+      "title": "王",
+      "reignStart": -19,
+      "reignEnd": 18,
+      "eraNames": [],
+      "achievements": [
+        "朱蒙之子，迁都国内城。",
+        "与扶余、鲜卑交涉，巩固王权。"
+      ],
+      "evaluation": "高句丽早期国家形成期的重要君主。"
+    },
+    {
+      "name": "大武神王",
+      "title": "王",
+      "reignStart": 18,
+      "reignEnd": 44,
+      "eraNames": [],
+      "achievements": [
+        "击败扶余，攻杀扶余王带素。",
+        "扩张至辽东东部，强化军事力量。"
+      ],
+      "evaluation": "高句丽早期扩张的代表君主。"
+    },
+    {
+      "name": "太祖王",
+      "title": "王",
+      "reignStart": 53,
+      "reignEnd": 146,
+      "eraNames": [],
+      "achievements": [
+        "在位九十余年，高句丽王权与领土大幅扩张。",
+        "多次与东汉、鲜卑交战，控制辽东部分据点。"
+      ],
+      "evaluation": "高句丽早期最强势的君主之一，其长期统治奠定国家规模。",
+      "note": "在位年据《三国史记》，具体年代有异说。"
+    },
+    {
+      "name": "故国川王",
+      "title": "王",
+      "reignStart": 179,
+      "reignEnd": 197,
+      "eraNames": [],
+      "achievements": [
+        "改革官制，设置国相与五部。",
+        "赈济灾民，稳定内政。"
+      ],
+      "evaluation": "内政改革型君主，被后世视为贤王。"
+    },
+    {
+      "name": "山上王",
+      "title": "王",
+      "reignStart": 197,
+      "reignEnd": 227,
+      "eraNames": [],
+      "achievements": [
+        "迁都丸都城，强化防御。",
+        "与公孙氏政权及曹魏周旋。"
+      ],
+      "evaluation": "在三国势力夹缝中维持高句丽独立。"
+    },
+    {
+      "name": "美川王",
+      "title": "王",
+      "reignStart": 300,
+      "reignEnd": 331,
+      "eraNames": [],
+      "achievements": [
+        "趁西晋内乱，攻占乐浪郡与带方郡。",
+        "将势力扩展至大同江流域。"
+      ],
+      "evaluation": "高句丽摆脱汉郡县残余、向半岛北部扩张的关键君主。"
+    },
+    {
+      "name": "故国原王",
+      "title": "王",
+      "reignStart": 331,
+      "reignEnd": 371,
+      "eraNames": [],
+      "achievements": [
+        "修筑平壤城，加强对大同江流域的控制。",
+        "371 年遭百济近肖古王攻击，战死于平壤。"
+      ],
+      "evaluation": "高句丽与百济争霸中受挫的君主。"
+    },
+    {
+      "name": "小兽林王",
+      "title": "王",
+      "reignStart": 371,
+      "reignEnd": 384,
+      "eraNames": [],
+      "achievements": [
+        "372 年引入佛教，建立太学。",
+        "颁布律令，推行汉化与中央集权。"
+      ],
+      "evaluation": "高句丽文化转型的关键君主，佛教与儒学的国家化由此开始。"
+    },
+    {
+      "name": "广开土大王",
+      "title": "王（永乐太王）",
+      "reignStart": 391,
+      "reignEnd": 413,
+      "eraNames": [{ "name": "永乐", "start": 391, "end": 413 }],
+      "achievements": [
+        "征服百济，攻陷其都城，迫使百济臣服。",
+        "援助新罗击退倭军，势力扩展至半岛南部。",
+        "其功业由好太王碑铭记，是高句丽鼎盛期的奠基者。"
+      ],
+      "evaluation": "高句丽最著名的君主之一，其军事扩张使国家成为东北亚强国。"
+    },
+    {
+      "name": "长寿王",
+      "title": "王",
+      "reignStart": 413,
+      "reignEnd": 491,
+      "eraNames": [],
+      "achievements": [
+        "427 年迁都平壤，将重心移至朝鲜半岛。",
+        "在位近八十年，高句丽疆域达到极盛。",
+        "与北魏、南朝同时通好，维持外交平衡。"
+      ],
+      "evaluation": "高句丽全盛时代的君主，迁都平壤影响半岛格局数百年。"
+    },
+    {
+      "name": "文咨明王",
+      "title": "王",
+      "reignStart": 491,
+      "reignEnd": 519,
+      "eraNames": [],
+      "achievements": [
+        "继续对百济、新罗用兵，维持半岛优势。",
+        "接受北魏册封，稳定与中原关系。"
+      ],
+      "evaluation": "守成扩张型君主。"
+    },
+    {
+      "name": "安臧王",
+      "title": "王",
+      "reignStart": 519,
+      "reignEnd": 531,
+      "eraNames": [],
+      "achievements": [
+        "与梁朝通使，接受册封。",
+        "531 年被弑，高句丽进入内部动荡。"
+      ],
+      "evaluation": "其死引发王位纷争，国势开始波动。"
+    },
+    {
+      "name": "平原王",
+      "title": "王",
+      "reignStart": 559,
+      "reignEnd": 590,
+      "eraNames": [],
+      "achievements": [
+        "与北周、隋朝通好，稳定外部环境。",
+        "修筑长安城（今平壤），加强防御。"
+      ],
+      "evaluation": "隋朝崛起前夜的高句丽君主。"
+    },
+    {
+      "name": "婴阳王",
+      "title": "王",
+      "reignStart": 590,
+      "reignEnd": 618,
+      "eraNames": [],
+      "achievements": [
+        "598 年隋文帝发兵东征，高句丽成功抵御。",
+        "612–614 年抵御隋炀帝三次大规模东征，国力损耗严重。",
+        "编纂《新集》百卷，整理国史。"
+      ],
+      "evaluation": "抵御隋朝东征的君主，但连年战争使高句丽元气大伤。"
+    },
+    {
+      "name": "荣留王",
+      "title": "王",
+      "reignStart": 618,
+      "reignEnd": 642,
+      "eraNames": [],
+      "achievements": [
+        "与唐朝建立册封关系，接受唐高祖、太宗册封。",
+        "修筑千里长城，防御唐军。",
+        "642 年被渊盖苏文弑杀。"
+      ],
+      "evaluation": "在唐与半岛诸国之间维持平衡，其死引发内部政变。"
+    },
+    {
+      "name": "宝藏王",
+      "title": "王",
+      "reignStart": 642,
+      "reignEnd": 668,
+      "eraNames": [],
+      "achievements": [
+        "渊盖苏文拥立的傀儡君主，实际权力在莫离支手中。",
+        "668 年唐与新罗联军攻灭高句丽，宝藏王被俘。"
+      ],
+      "evaluation": "高句丽末代君主，其亡国标志东北亚三国鼎立格局的终结。"
+    }
+  ]
+}

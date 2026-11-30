@@ -1,0 +1,90 @@
+{
+  "id": "huochong",
+  "order": 6,
+  "title": "火铳 · 纵剖结构",
+  "scale": "单位 mm（口径/壁厚）· 纵剖示意",
+  "intro": "铜铳是一根两头通的厚壁管：前膛装药与弹丸，后段药室壁更厚以承压，顶部开火门引线，尾部銎口套木柄。能否做成，全看两件事——壁厚是否均匀、药室是否能承受双倍装药。",
+  "view": "0 0 760 420",
+  "body": "<path class='td-p' style='fill:url(#__H__)' d='M120 175 L430 175 L430 155 L600 155 L600 165 L660 165 L660 185 L600 185 L600 190 L430 190 L430 197 L120 197 Z'/><path class='td-p' style='fill:url(#__H__)' d='M120 285 L430 285 L430 305 L600 305 L600 295 L660 295 L660 275 L600 275 L600 270 L430 270 L430 263 L120 263 Z'/><line class='td-p' x1='120' y1='175' x2='120' y2='197'/><line class='td-p' x1='120' y1='263' x2='120' y2='285'/><path class='td-p td-paper-fill' d='M598 188 L724 200 L724 260 L598 272 Z'/><line class='td-t' x1='612' y1='200' x2='712' y2='208'/><line class='td-t' x1='612' y1='260' x2='712' y2='252'/><rect class='td-p td-paper-fill' x='234' y='175' width='13' height='22'/><rect class='td-p td-paper-fill' x='234' y='263' width='13' height='22'/><rect class='td-p td-paper-fill' x='374' y='175' width='13' height='22'/><rect class='td-p td-paper-fill' x='374' y='263' width='13' height='22'/><rect class='td-p td-paper-fill' x='444' y='155' width='13' height='35'/><rect class='td-p td-paper-fill' x='444' y='270' width='13' height='35'/><rect class='td-p td-paper-fill' x='574' y='155' width='13' height='35'/><rect class='td-p td-paper-fill' x='574' y='270' width='13' height='35'/><line class='td-p' x1='510' y1='155' x2='510' y2='190'/><line class='td-p' x1='524' y1='155' x2='524' y2='190'/><rect class='td-p td-paper-fill' x='496' y='141' width='36' height='14' rx='3'/><line class='td-dim' x1='120' y1='296' x2='120' y2='372'/><line class='td-dim' x1='724' y1='266' x2='724' y2='372'/><line class='td-dim' x1='120' y1='372' x2='724' y2='372' marker-start='url(#__A__)' marker-end='url(#__A__)'/><text class='td-txt td-txt-s' x='422' y='398' text-anchor='middle'>全长 300–500</text>",
+  "callouts": [
+    {
+      "no": 1,
+      "x": 120,
+      "y": 230,
+      "tx": 56,
+      "ty": 160
+    },
+    {
+      "no": 2,
+      "x": 300,
+      "y": 177,
+      "tx": 300,
+      "ty": 98
+    },
+    {
+      "no": 3,
+      "x": 500,
+      "y": 300,
+      "tx": 556,
+      "ty": 348
+    },
+    {
+      "no": 4,
+      "x": 517,
+      "y": 157,
+      "tx": 612,
+      "ty": 98
+    },
+    {
+      "no": 5,
+      "x": 640,
+      "y": 230,
+      "tx": 704,
+      "ty": 316
+    },
+    {
+      "no": 6,
+      "x": 250,
+      "y": 177,
+      "tx": 200,
+      "ty": 98
+    }
+  ],
+  "parts": [
+    {
+      "no": 1,
+      "name": "铳口",
+      "spec": "口径 20–40，口沿倒角 1×45°；口部壁厚不小于 8，防止崩口"
+    },
+    {
+      "no": 2,
+      "name": "前膛",
+      "spec": "装药与弹丸段，长 200–300；内壁直线度误差 ≤0.5，否则弹丸卡膛"
+    },
+    {
+      "no": 3,
+      "name": "药室",
+      "spec": "壁厚 8–12，外径比前膛大 30–40%；容积按装药 30–100 g 设计"
+    },
+    {
+      "no": 4,
+      "name": "火门",
+      "spec": "孔径 2–3，位于药室顶部靠后；配火药捻或引信槽，外口做小药池"
+    },
+    {
+      "no": 5,
+      "name": "尾銎",
+      "spec": "銎口内径 30–40、深 80–120；套硬木柄后用销钉横锁，防后坐脱出"
+    },
+    {
+      "no": 6,
+      "name": "加固箍",
+      "spec": "铸出或锻出的环形凸箍，宽 8–12、高出铳面 2–3；药室前后各一道"
+    }
+  ],
+  "notes": [
+    "铸造用锡青铜（铜 88–92 / 锡 8–12）：流动性好、气孔少；含锡过高会脆，炸膛更危险。",
+    "验收标准：双倍装药、三发试射不裂不胀，才算合格——历代火器都这么验。",
+    "泥范铸造后必须逐支敲击听音、内壁照光检查；有砂眼的一律回炉，不能补。"
+  ]
+}

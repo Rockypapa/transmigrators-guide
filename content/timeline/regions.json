@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "name": "世界王朝知识库",
+    "note": "收录口径：前3500年（苏美尔乌鲁克时期）至20世纪末，按大洲与子区域划分。年代采用通行中年表，负数表示公元前；标『约』者为学界估算或存争议。城邦、部落联盟、短期割据单列收录，合并型条目（如中国三国、十六国）在君主页按子政权分组。",
+    "sources": [
+      "《中国历史地图集》（谭其骧主编）",
+      "《中国历代帝王年表》",
+      "《剑桥古代史》《剑桥中世纪史》《新编剑桥近代史》",
+      "The Times Atlas of World History",
+      "Wikipedia / Wikidata 政权与君主条目（逐条交叉核对）"
+    ],
+    "range": { "start": -3500, "end": 2000, "step": 10 }
+  },
+  "continents": [
+    {
+      "id": "asia",
+      "name": "亚洲",
+      "mark": "亚",
+      "desc": "两河、印度河、黄河—长江与草原四大文明带，政权更迭最密集。",
+      "regions": [
+        { "id": "east-asia", "name": "东亚" },
+        { "id": "southeast-asia", "name": "东南亚" },
+        { "id": "south-asia", "name": "南亚" },
+        { "id": "central-asia", "name": "中亚" },
+        { "id": "west-asia", "name": "西亚" },
+        { "id": "north-asia", "name": "北亚" }
+      ]
+    },
+    {
+      "id": "europe",
+      "name": "欧洲",
+      "mark": "欧",
+      "desc": "从爱琴海城邦、罗马法与封建王国到近代民族国家体系。",
+      "regions": [
+        { "id": "west-europe", "name": "西欧" },
+        { "id": "south-europe", "name": "南欧" },
+        { "id": "central-europe", "name": "中欧" },
+        { "id": "north-europe", "name": "北欧" },
+        { "id": "east-europe", "name": "东欧" },
+        { "id": "southeast-europe", "name": "东南欧" }
+      ]
+    },
+    {
+      "id": "africa",
+      "name": "非洲",
+      "mark": "非",
+      "desc": "尼罗河、马格里布、西非苏丹诸国、东非斯瓦希里城邦与南部王国。",
+      "regions": [
+        { "id": "north-africa", "name": "北非" },
+        { "id": "west-africa", "name": "西非" },
+        { "id": "central-africa", "name": "中非" },
+        { "id": "east-africa", "name": "东非" },
+        { "id": "horn-africa", "name": "非洲之角" },
+        { "id": "southern-africa", "name": "南部非洲" }
+      ]
+    },
+    {
+      "id": "north-america",
+      "name": "北美洲",
+      "mark": "北美",
+      "desc": "奥尔梅克、玛雅、阿兹特克与北美原住民联盟，至近代联邦国家。",
+      "regions": [
+        { "id": "north-america-main", "name": "北美大陆" },
+        { "id": "central-america", "name": "中美洲" },
+        { "id": "caribbean", "name": "加勒比" }
+      ]
+    },
+    {
+      "id": "south-america",
+      "name": "南美洲",
+      "mark": "南美",
+      "desc": "安第斯文明带（查文、蒂瓦纳科、印加）与亚马孙、南锥体诸政权。",
+      "regions": [
+        { "id": "andes", "name": "安第斯" },
+        { "id": "amazon", "name": "亚马孙" },
+        { "id": "southern-cone", "name": "南锥体" },
+        { "id": "guyana", "name": "圭亚那" }
+      ]
+    },
+    {
+      "id": "oceania",
+      "name": "大洋洲",
+      "mark": "大洋",
+      "desc": "澳大利亚原住民、波利尼西亚航海社会与近代殖民地政权。",
+      "regions": [
+        { "id": "australia", "name": "澳大利亚" },
+        { "id": "polynesia", "name": "波利尼西亚" },
+        { "id": "melanesia", "name": "美拉尼西亚" },
+        { "id": "micronesia", "name": "密克罗尼西亚" }
+      ]
+    }
+  ],
+  "polityTypes": [
+    { "id": "empire", "name": "帝国" },
+    { "id": "dynasty", "name": "王朝" },
+    { "id": "kingdom", "name": "王国" },
+    { "id": "republic", "name": "共和国" },
+    { "id": "city-state", "name": "城邦" },
+    { "id": "khanate", "name": "汗国" },
+    { "id": "caliphate", "name": "哈里发国" },
+    { "id": "sultanate", "name": "苏丹国" },
+    { "id": "shogunate", "name": "幕府" },
+    { "id": "tribe", "name": "部落联盟" },
+    { "id": "colony", "name": "殖民地" },
+    { "id": "federation", "name": "联邦" },
+    { "id": "theocracy", "name": "神权政体" },
+    { "id": "dictatorship", "name": "独裁政权" }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "generator",
+  "order": 38,
+  "title": "发电机 · 剖视原理",
+  "scale": "单位 cm · 剖视示意",
+  "intro": "线圈在磁场中转动，磁通变化产生感应电动势；换向器把交流整成直流，电刷把电流引到外电路。气隙 0.5–2 mm，绝缘电阻 ≥1 MΩ，转速决定频率与电压。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='368' x2='720' y2='368'/><rect class='td-p td-paper-fill' x='180' y='120' width='440' height='220' rx='10'/><rect class='td-p td-soft' x='210' y='150' width='50' height='160' rx='4'/><rect class='td-p td-soft' x='540' y='150' width='50' height='160' rx='4'/><text class='td-txt' x='225' y='240'>N</text><text class='td-txt' x='557' y='240'>S</text><rect class='td-p td-paper-fill' x='300' y='176' width='180' height='108' rx='6'/><line class='td-t' x1='318' y1='194' x2='462' y2='194'/><line class='td-t' x1='318' y1='214' x2='462' y2='214'/><line class='td-t' x1='318' y1='234' x2='462' y2='234'/><line class='td-t' x1='318' y1='254' x2='462' y2='254'/><line class='td-t' x1='318' y1='274' x2='462' y2='274'/><line class='td-p' x1='120' y1='230' x2='640' y2='230'/><circle class='td-p td-paper-fill' cx='640' cy='230' r='16'/><line class='td-t' x1='626' y1='230' x2='654' y2='230'/><line class='td-t' x1='640' y1='216' x2='640' y2='244'/><rect class='td-p td-paper-fill' x='668' y='214' width='12' height='32'/><rect class='td-p td-paper-fill' x='668' y='176' width='12' height='26'/><rect class='td-p td-paper-fill' x='668' y='258' width='12' height='26'/><path class='td-t' d='M680 190 C 710 170 720 150 720 120'/><path class='td-t' d='M680 270 C 710 290 720 310 720 340'/><circle class='td-p' cx='120' cy='230' r='40'/><circle class='td-t' cx='120' cy='230' r='30'/><circle class='td-p td-paper-fill' cx='120' cy='230' r='8'/><path class='td-w' d='M270 150 C 290 140 310 160 330 150'/><path class='td-w' d='M470 310 C 490 300 510 320 530 310'/>",
+  "callouts": [
+    { "no": 1, "x": 235, "y": 230, "tx": 180, "ty": 100 },
+    { "no": 2, "x": 390, "y": 230, "tx": 390, "ty": 108 },
+    { "no": 3, "x": 500, "y": 230, "tx": 530, "ty": 300 },
+    { "no": 4, "x": 640, "y": 230, "tx": 640, "ty": 330 },
+    { "no": 5, "x": 674, "y": 190, "tx": 730, "ty": 160 },
+    { "no": 6, "x": 120, "y": 230, "tx": 80, "ty": 330 }
+  ],
+  "parts": [
+    { "no": 1, "name": "磁极", "spec": "永磁铁或励磁绕组，气隙 0.5–2 mm" },
+    { "no": 2, "name": "电枢线圈", "spec": "铜线绕制，匝数决定输出电压" },
+    { "no": 3, "name": "转轴", "spec": "铁轴，轴承支承，径向跳动 ≤0.05 mm" },
+    { "no": 4, "name": "换向器", "spec": "铜片分瓣，把交流整成直流" },
+    { "no": 5, "name": "电刷", "spec": "石墨或铜石墨，压在换向器上引电" },
+    { "no": 6, "name": "驱动轮", "spec": "皮带轮或水轮，转速按极对数定频" }
+  ],
+  "notes": [
+    "线圈与铁芯之间必须绝缘；绝缘电阻 ≥1 MΩ 才能上电。",
+    "电刷压力要匀，火花过大说明换向器偏心或云母突出。"
+  ]
+}

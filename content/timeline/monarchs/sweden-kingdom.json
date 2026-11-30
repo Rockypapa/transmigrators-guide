@@ -1,0 +1,181 @@
+{
+  "id": "sweden-kingdom",
+  "monarchs": [
+    {
+      "name": "古斯塔夫·瓦萨",
+      "title": "瑞典国王",
+      "reignStart": 1523,
+      "reignEnd": 1560,
+      "eraNames": [],
+      "achievements": [
+        "1523 年领导瑞典脱离卡尔马联合，建立独立王国。",
+        "推行宗教改革，没收教会财产。",
+        "建立世袭君主制。"
+      ],
+      "evaluation": "近代瑞典国家的奠基者。"
+    },
+    {
+      "name": "埃里克十四世",
+      "title": "瑞典国王",
+      "reignStart": 1560,
+      "reignEnd": 1568,
+      "eraNames": [],
+      "achievements": [
+        "参与北方七年战争。",
+        "推行外交冒险，1568 年被废。"
+      ],
+      "evaluation": "瑞典早期扩张与内乱的君主。"
+    },
+    {
+      "name": "约翰三世",
+      "title": "瑞典国王",
+      "reignStart": 1568,
+      "reignEnd": 1592,
+      "eraNames": [],
+      "achievements": [
+        "推动宗教妥协（红书）。",
+        "介入波兰事务。"
+      ],
+      "evaluation": "瑞典宗教与外交转型期的君主。"
+    },
+    {
+      "name": "古斯塔夫二世·阿道夫",
+      "title": "瑞典国王",
+      "reignStart": 1611,
+      "reignEnd": 1632,
+      "eraNames": [],
+      "achievements": [
+        "改革军事，建立近代化瑞典军队。",
+        "三十年战争中新教阵营的领袖。",
+        "1632 年吕岑战役阵亡。"
+      ],
+      "evaluation": "瑞典成为欧洲强权的关键君主，被称为「北方雄狮」。"
+    },
+    {
+      "name": "克里斯蒂娜",
+      "title": "瑞典女王",
+      "reignStart": 1632,
+      "reignEnd": 1654,
+      "eraNames": [],
+      "achievements": [
+        "幼年即位，由摄政辅政。",
+        "推动文化与学术，邀请笛卡尔。",
+        "1654 年退位并皈依天主教。"
+      ],
+      "evaluation": "瑞典文化黄金时代的象征。"
+    },
+    {
+      "name": "卡尔十世·古斯塔夫",
+      "title": "瑞典国王",
+      "reignStart": 1654,
+      "reignEnd": 1660,
+      "eraNames": [],
+      "achievements": [
+        "发动对波兰的战争，扩张波罗的海领地。",
+        "1660 年病逝。"
+      ],
+      "evaluation": "瑞典帝国扩张的代表。"
+    },
+    {
+      "name": "卡尔十一世",
+      "title": "瑞典国王",
+      "reignStart": 1660,
+      "reignEnd": 1697,
+      "eraNames": [],
+      "achievements": [
+        "推行「减少王权」改革，强化中央集权。",
+        "建立绝对君主制。"
+      ],
+      "evaluation": "瑞典绝对君主制的建立者。"
+    },
+    {
+      "name": "卡尔十二世",
+      "title": "瑞典国王",
+      "reignStart": 1697,
+      "reignEnd": 1718,
+      "eraNames": [],
+      "achievements": [
+        "大北方战争中初期大胜。",
+        "1709 年波尔塔瓦战役败于俄罗斯。",
+        "1718 年阵亡，瑞典帝国衰落。"
+      ],
+      "evaluation": "瑞典帝国由盛转衰的关键君主。"
+    },
+    {
+      "name": "古斯塔夫三世",
+      "title": "瑞典国王",
+      "reignStart": 1771,
+      "reignEnd": 1792,
+      "eraNames": [],
+      "achievements": [
+        "1772 年政变恢复王权。",
+        "推动文化繁荣，创办瑞典学院。",
+        "1792 年被刺杀。"
+      ],
+      "evaluation": "瑞典启蒙时代与君主制的代表。"
+    },
+    {
+      "name": "卡尔十四世·约翰",
+      "title": "瑞典国王",
+      "reignStart": 1818,
+      "reignEnd": 1844,
+      "eraNames": [],
+      "achievements": [
+        "原为法国元帅贝尔纳多特，1810 年被选为王储。",
+        "1814 年挪威并入瑞典。",
+        "推行保守政策。"
+      ],
+      "evaluation": "瑞典贝尔纳多特王朝的开创者。"
+    },
+    {
+      "name": "奥斯卡二世",
+      "title": "瑞典国王",
+      "reignStart": 1872,
+      "reignEnd": 1907,
+      "eraNames": [],
+      "achievements": [
+        "推动工业化与议会改革。",
+        "1905 年挪威独立，瑞典—挪威联合解体。"
+      ],
+      "evaluation": "瑞典近代化与联合解体的君主。"
+    },
+    {
+      "name": "古斯塔夫五世",
+      "title": "瑞典国王",
+      "reignStart": 1907,
+      "reignEnd": 1950,
+      "eraNames": [],
+      "achievements": [
+        "经历两次世界大战与瑞典福利国家建立。",
+        "维持瑞典中立。"
+      ],
+      "evaluation": "瑞典现代民主与中立政策的象征。"
+    },
+    {
+      "name": "古斯塔夫六世·阿道夫",
+      "title": "瑞典国王",
+      "reignStart": 1950,
+      "reignEnd": 1973,
+      "eraNames": [],
+      "achievements": [
+        "考古学家出身的国王。",
+        "1971 年议会改革，君主权力进一步象征化。"
+      ],
+      "evaluation": "瑞典现代君主制的过渡者。"
+    },
+    {
+      "name": "卡尔十六世·古斯塔夫",
+      "title": "瑞典国王",
+      "reignStart": 1973,
+      "reignEnd": 2000,
+      "eraNames": [],
+      "achievements": [
+        "1973 年即位。",
+        "1975 年新宪法剥夺国王政治权力。",
+        "推动瑞典国际形象。"
+      ],
+      "evaluation": "瑞典象征君主制的代表。",
+      "note": "在位至今，本条按政权数据下限 2000 年截断。"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "woodblock",
+  "order": 21,
+  "title": "雕版 · 结构与刻法",
+  "scale": "单位 cm · 俯视/局部剖",
+  "intro": "把图文反写在梨木或枣木板上，刻去空白，留下凸起的阳文，刷墨铺纸就能印。刻深 2–3 mm，栏线与界行先刻直，再逐字下刀；活字则把整版拆成单字，制坯、刻字、烧硬、排字。",
+  "view": "0 0 760 420",
+  "body": "<rect class='td-p td-paper-fill' x='100' y='96' width='420' height='220'/><rect class='td-t' x='120' y='116' width='380' height='180'/><line class='td-t' x1='120' y1='176' x2='500' y2='176'/><line class='td-t' x1='120' y1='236' x2='500' y2='236'/><line class='td-t' x1='216' y1='116' x2='216' y2='296'/><line class='td-t' x1='312' y1='116' x2='312' y2='296'/><line class='td-t' x1='408' y1='116' x2='408' y2='296'/><rect class='td-p td-soft' x='134' y='130' width='20' height='28'/><rect class='td-p td-soft' x='168' y='130' width='20' height='28'/><rect class='td-p td-soft' x='230' y='130' width='20' height='28'/><rect class='td-p td-soft' x='264' y='130' width='20' height='28'/><rect class='td-p td-soft' x='326' y='130' width='20' height='28'/><rect class='td-p td-soft' x='360' y='130' width='20' height='28'/><rect class='td-p td-soft' x='134' y='190' width='20' height='28'/><rect class='td-p td-soft' x='168' y='190' width='20' height='28'/><rect class='td-p td-soft' x='230' y='190' width='20' height='28'/><rect class='td-p td-soft' x='264' y='190' width='20' height='28'/><rect class='td-p td-soft' x='326' y='190' width='20' height='28'/><rect class='td-p td-soft' x='360' y='190' width='20' height='28'/><rect class='td-p td-soft' x='134' y='250' width='20' height='28'/><rect class='td-p td-soft' x='168' y='250' width='20' height='28'/><rect class='td-p td-soft' x='230' y='250' width='20' height='28'/><rect class='td-p td-soft' x='264' y='250' width='20' height='28'/><rect class='td-p td-soft' x='326' y='250' width='20' height='28'/><rect class='td-p td-soft' x='360' y='250' width='20' height='28'/><rect class='td-p td-paper-fill' x='552' y='110' width='150' height='180'/><path class='td-p td-paper-fill' d='M552 110 L702 110 L702 130 L552 130 Z'/><rect class='td-p td-soft' x='574' y='144' width='24' height='30'/><rect class='td-p td-soft' x='618' y='144' width='24' height='30'/><rect class='td-p td-soft' x='662' y='144' width='24' height='30'/><rect class='td-p td-soft' x='574' y='196' width='24' height='30'/><rect class='td-p td-soft' x='618' y='196' width='24' height='30'/><rect class='td-p td-soft' x='662' y='196' width='24' height='30'/><line class='td-p' x1='500' y1='330' x2='590' y2='390'/><path class='td-p td-paper-fill' d='M580 374 L596 362 L612 380 L596 392 Z'/><line class='td-p' x1='120' y1='344' x2='220' y2='344'/><path class='td-p td-paper-fill' d='M220 330 L260 330 L260 358 L220 358 Z'/><line class='td-t' x1='240' y1='358' x2='240' y2='386'/>",
+  "callouts": [
+    { "no": 1, "x": 140, "y": 108, "tx": 74, "ty": 72 },
+    { "no": 2, "x": 312, "y": 150, "tx": 312, "ty": 66 },
+    { "no": 3, "x": 274, "y": 144, "tx": 456, "ty": 84 },
+    { "no": 4, "x": 596, "y": 380, "tx": 656, "ty": 398 },
+    { "no": 5, "x": 240, "y": 344, "tx": 178, "ty": 390 },
+    { "no": 6, "x": 630, "y": 196, "tx": 720, "ty": 246 }
+  ],
+  "parts": [
+    { "no": 1, "name": "版木", "spec": "梨木/枣木，厚 1.5–2.5 cm，纹理细不变形" },
+    { "no": 2, "name": "栏线与界行", "spec": "先刻直线定版式，深 2–3 mm" },
+    { "no": 3, "name": "阳文字", "spec": "反写图文，刻去空白，字面留凸" },
+    { "no": 4, "name": "刻刀", "spec": "拳刀/平凿，刀口宽 3–8 mm" },
+    { "no": 5, "name": "墨刷", "spec": "棕刷或马尾刷，刷墨要匀不积" },
+    { "no": 6, "name": "字坯", "spec": "胶泥或木活字，字高 1–1.5 cm，厚度统一" }
+  ],
+  "notes": [
+    "新版先刷一层桐油或蜡，刻起来不毛边，印时也不吃墨。",
+    "活字排版要用蜡或松香固定，压平后才能刷印。"
+  ]
+}

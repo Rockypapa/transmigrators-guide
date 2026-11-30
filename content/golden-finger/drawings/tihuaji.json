@@ -1,0 +1,102 @@
+{
+  "id": "tihuaji",
+  "order": 3,
+  "title": "提花织机 · 侧视结构",
+  "scale": "单位 cm · 侧视示意",
+  "intro": "花楼把「纹样」存成一套花本线，脚踏带动综片分组提经，筘打纬，卷布轴收布。看懂这张图只要抓住一条线：经线从经轴出来，穿过综片与筘，织成布后卷到卷布轴上——中间任何一处错位，花纹就乱。",
+  "view": "0 0 760 420",
+  "body": "<path class='td-p td-paper-fill' d='M210 150 L228 150 L228 390 L210 390 Z'/><path class='td-p td-paper-fill' d='M552 150 L570 150 L570 390 L552 390 Z'/><path class='td-p td-paper-fill' d='M210 150 L570 150 L570 172 L210 172 Z'/><path class='td-p td-paper-fill' d='M210 378 L570 378 L570 390 L210 390 Z'/><path class='td-p td-paper-fill' d='M340 60 L354 60 L354 150 L340 150 Z'/><path class='td-p td-paper-fill' d='M466 60 L480 60 L480 150 L466 150 Z'/><path class='td-p td-paper-fill' d='M288 60 L480 60 L480 78 L288 78 Z'/><rect class='td-p' style='fill:url(#__H__)' x='292' y='84' width='28' height='178' rx='13'/><line class='td-t' x1='377' y1='150' x2='377' y2='176'/><line class='td-t' x1='421' y1='150' x2='421' y2='176'/><path class='td-p td-paper-fill' d='M366 176 L388 176 L388 330 L366 330 Z'/><path class='td-p td-paper-fill' d='M410 176 L432 176 L432 330 L410 330 Z'/><line class='td-t' x1='366' y1='208' x2='388' y2='208'/><line class='td-t' x1='366' y1='240' x2='388' y2='240'/><line class='td-t' x1='366' y1='272' x2='388' y2='272'/><line class='td-t' x1='410' y1='208' x2='432' y2='208'/><line class='td-t' x1='410' y1='240' x2='432' y2='240'/><line class='td-t' x1='410' y1='272' x2='432' y2='272'/><path class='td-p td-paper-fill' d='M470 200 L482 200 L482 320 L470 320 Z'/><line class='td-t' x1='470' y1='224' x2='482' y2='224'/><line class='td-t' x1='470' y1='248' x2='482' y2='248'/><line class='td-t' x1='470' y1='272' x2='482' y2='272'/><line class='td-t' x1='470' y1='296' x2='482' y2='296'/><line class='td-w' x1='272' y1='306' x2='522' y2='306'/><line class='td-w' x1='272' y1='312' x2='522' y2='312'/><line class='td-w' x1='272' y1='318' x2='522' y2='318'/><line class='td-w' x1='272' y1='324' x2='522' y2='324'/><line class='td-w' x1='272' y1='330' x2='522' y2='330'/><circle class='td-p td-paper-fill' cx='250' cy='330' r='22'/><circle class='td-t' cx='250' cy='330' r='7'/><circle class='td-p td-paper-fill' cx='540' cy='330' r='18'/><circle class='td-t' cx='540' cy='330' r='5'/><path class='td-tube-xs td-tube' d='M400 390 L332 412'/><path class='td-tube-xs td-tube-in' d='M400 390 L332 412'/><path class='td-tube-xs td-tube' d='M452 390 L520 412'/><path class='td-tube-xs td-tube-in' d='M452 390 L520 412'/><line class='td-t' x1='426' y1='390' x2='426' y2='372'/>",
+  "callouts": [
+    {
+      "no": 1,
+      "x": 470,
+      "y": 70,
+      "tx": 566,
+      "ty": 58
+    },
+    {
+      "no": 2,
+      "x": 306,
+      "y": 180,
+      "tx": 196,
+      "ty": 110
+    },
+    {
+      "no": 3,
+      "x": 378,
+      "y": 240,
+      "tx": 410,
+      "ty": 118
+    },
+    {
+      "no": 4,
+      "x": 476,
+      "y": 250,
+      "tx": 500,
+      "ty": 168
+    },
+    {
+      "no": 5,
+      "x": 250,
+      "y": 330,
+      "tx": 168,
+      "ty": 300
+    },
+    {
+      "no": 6,
+      "x": 540,
+      "y": 330,
+      "tx": 622,
+      "ty": 362
+    },
+    {
+      "no": 7,
+      "x": 350,
+      "y": 402,
+      "tx": 280,
+      "ty": 412
+    }
+  ],
+  "parts": [
+    {
+      "no": 1,
+      "name": "花楼",
+      "spec": "机顶木架，高 150–200；横梁承花本与提花纤线，要求不晃（斜撑 + 榫卯）"
+    },
+    {
+      "no": 2,
+      "name": "花本",
+      "spec": "纹样信息载体：按纬序编结的花本线环，长按循环数 4000–10000 根"
+    },
+    {
+      "no": 3,
+      "name": "综片",
+      "spec": "竹/木框加综线，每片提一组经；两片一组交替，开口 8–12"
+    },
+    {
+      "no": 4,
+      "name": "筘",
+      "spec": "竹筘，齿密 12–20 齿/cm；打纬并控制经密，磨损后需整片更换"
+    },
+    {
+      "no": 5,
+      "name": "经轴",
+      "spec": "硬木轴，径 12–16；经线张力靠压石或刹车绳控制，张力差 ≤10%"
+    },
+    {
+      "no": 6,
+      "name": "卷布轴",
+      "spec": "径 8–12，带棘轮或木楔；每织 10–15 卷一次，保持织口位置恒定"
+    },
+    {
+      "no": 7,
+      "name": "踏板",
+      "spec": "两根，杠杆比 1:3–1:4；踏下 60–80 即完成一次开口"
+    }
+  ],
+  "notes": [
+    "整机用硬木（榉、榆、枣），含水率 ≤12%，否则半年内必变形，纹样随之错位。",
+    "花本一旦编错，整匹花纹全废——上机前必须空织 20–30 纬核对循环。",
+    "素织只需综片与筘；花楼与花本是提花的全部门槛，也是这项技术真正的护城河。"
+  ]
+}

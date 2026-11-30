@@ -1,0 +1,228 @@
+{
+  "id": "hre",
+  "monarchs": [
+    {
+      "name": "奥托一世",
+      "title": "神圣罗马皇帝",
+      "reignStart": 962,
+      "reignEnd": 973,
+      "eraNames": [],
+      "achievements": [
+        "962 年加冕为皇帝，建立神圣罗马帝国。",
+        "击败马扎尔人，稳定德意志与意大利。",
+        "强化教会与王权的结合（奥托特权）。"
+      ],
+      "evaluation": "神圣罗马帝国的奠基者。"
+    },
+    {
+      "name": "奥托二世",
+      "title": "神圣罗马皇帝",
+      "reignStart": 973,
+      "reignEnd": 983,
+      "eraNames": [],
+      "achievements": [
+        "试图控制南意大利，与阿拉伯势力交战。",
+        "982 年克罗托内战役失利。"
+      ],
+      "evaluation": "帝国向南扩张受挫的皇帝。"
+    },
+    {
+      "name": "奥托三世",
+      "title": "神圣罗马皇帝",
+      "reignStart": 983,
+      "reignEnd": 1002,
+      "eraNames": [],
+      "achievements": [
+        "推行「罗马复兴」理念，强化皇帝与教会的合作。",
+        "重用教宗西尔维斯特二世，推动学术。"
+      ],
+      "evaluation": "理想主义色彩浓厚的年轻皇帝。"
+    },
+    {
+      "name": "亨利二世",
+      "title": "神圣罗马皇帝",
+      "reignStart": 1002,
+      "reignEnd": 1024,
+      "eraNames": [],
+      "achievements": [
+        "加强教会改革，支持修道院运动。",
+        "与波兰、匈牙利交战，扩张帝国东部边界。"
+      ],
+      "evaluation": "萨克森王朝末代皇帝，后被封圣。"
+    },
+    {
+      "name": "康拉德二世",
+      "title": "神圣罗马皇帝",
+      "reignStart": 1024,
+      "reignEnd": 1039,
+      "eraNames": [],
+      "achievements": [
+        "建立萨利安王朝。",
+        "征服勃艮第，扩大帝国疆域。"
+      ],
+      "evaluation": "萨利安王朝的开创者。"
+    },
+    {
+      "name": "亨利四世",
+      "title": "神圣罗马皇帝",
+      "reignStart": 1056,
+      "reignEnd": 1106,
+      "eraNames": [],
+      "achievements": [
+        "与教宗格里高利七世进行叙任权斗争。",
+        "1077 年卡诺莎悔罪。",
+        "其统治期德意志诸侯势力上升。"
+      ],
+      "evaluation": "政教冲突的核心人物，其失败削弱皇权。"
+    },
+    {
+      "name": "腓特烈一世",
+      "title": "神圣罗马皇帝",
+      "reignStart": 1152,
+      "reignEnd": 1190,
+      "eraNames": [],
+      "achievements": [
+        "绰号「红胡子」，多次远征意大利。",
+        "1176 年莱尼亚诺战役败于伦巴第联盟。",
+        "1189 年参加第三次十字军东征，途中溺亡。"
+      ],
+      "evaluation": "霍亨斯陶芬王朝最著名的皇帝。"
+    },
+    {
+      "name": "亨利六世",
+      "title": "神圣罗马皇帝",
+      "reignStart": 1190,
+      "reignEnd": 1197,
+      "eraNames": [],
+      "achievements": [
+        "通过婚姻取得西西里王国。",
+        "强化皇权，但早逝使帝国陷入继承危机。"
+      ],
+      "evaluation": "霍亨斯陶芬帝国短暂鼎盛的君主。"
+    },
+    {
+      "name": "腓特烈二世",
+      "title": "神圣罗马皇帝",
+      "reignStart": 1212,
+      "reignEnd": 1250,
+      "eraNames": [],
+      "achievements": [
+        "长期居西西里，建立中央集权官僚国家。",
+        "1228–1229 年通过谈判取得耶路撒冷。",
+        "与教宗多次冲突，被开除教籍。"
+      ],
+      "evaluation": "中世纪最具争议的皇帝之一，被称为「世界奇迹」。"
+    },
+    {
+      "name": "鲁道夫一世",
+      "title": "罗马人的国王",
+      "reignStart": 1273,
+      "reignEnd": 1291,
+      "eraNames": [],
+      "achievements": [
+        "哈布斯堡王朝的开创者。",
+        "击败波希米亚国王奥托卡二世，取得奥地利。"
+      ],
+      "evaluation": "哈布斯堡家族兴起的起点。",
+      "note": "未加冕为皇帝，但为帝国实际统治者。"
+    },
+    {
+      "name": "查理四世",
+      "title": "神圣罗马皇帝",
+      "reignStart": 1346,
+      "reignEnd": 1378,
+      "eraNames": [],
+      "achievements": [
+        "1356 年颁布《金玺诏书》，确立选帝侯制度。",
+        "建设布拉格，创办查理大学。"
+      ],
+      "evaluation": "帝国宪政制度的重要塑造者。"
+    },
+    {
+      "name": "西吉斯蒙德",
+      "title": "神圣罗马皇帝",
+      "reignStart": 1410,
+      "reignEnd": 1437,
+      "eraNames": [],
+      "achievements": [
+        "推动康斯坦茨大公会议，结束教会大分裂。",
+        "但其处死胡斯引发胡斯战争。"
+      ],
+      "evaluation": "帝国与教会危机交织期的皇帝。"
+    },
+    {
+      "name": "马克西米利安一世",
+      "title": "神圣罗马皇帝",
+      "reignStart": 1493,
+      "reignEnd": 1519,
+      "eraNames": [],
+      "achievements": [
+        "通过联姻扩张哈布斯堡势力。",
+        "推动帝国改革，建立帝国 circle 与帝国法院。"
+      ],
+      "evaluation": "哈布斯堡世界帝国格局的奠基者。"
+    },
+    {
+      "name": "查理五世",
+      "title": "神圣罗马皇帝",
+      "reignStart": 1519,
+      "reignEnd": 1556,
+      "eraNames": [],
+      "achievements": [
+        "统治西班牙、德意志、低地与美洲殖民地，帝国空前庞大。",
+        "面对宗教改革与法国、奥斯曼的多线战争。",
+        "1556 年退位，帝国分给弟弟与儿子。"
+      ],
+      "evaluation": "近代早期欧洲最强大的君主之一。"
+    },
+    {
+      "name": "斐迪南二世",
+      "title": "神圣罗马皇帝",
+      "reignStart": 1619,
+      "reignEnd": 1637,
+      "eraNames": [],
+      "achievements": [
+        "推行天主教反宗教改革。",
+        "1618 年布拉格掷出窗外事件引发三十年战争。"
+      ],
+      "evaluation": "三十年战争的核心人物。"
+    },
+    {
+      "name": "利奥波德一世",
+      "title": "神圣罗马皇帝",
+      "reignStart": 1658,
+      "reignEnd": 1705,
+      "eraNames": [],
+      "achievements": [
+        "抵御奥斯曼帝国，1683 年维也纳之围后反攻。",
+        "1699 年《卡尔洛维茨条约》取得匈牙利。"
+      ],
+      "evaluation": "哈布斯堡在中欧霸权确立的关键皇帝。"
+    },
+    {
+      "name": "约瑟夫二世",
+      "title": "神圣罗马皇帝",
+      "reignStart": 1765,
+      "reignEnd": 1790,
+      "eraNames": [],
+      "achievements": [
+        "推行开明专制改革，废除农奴制、宗教宽容。",
+        "改革过于激进，引发广泛抵制。"
+      ],
+      "evaluation": "开明专制的代表，其改革影响深远但多遭反弹。"
+    },
+    {
+      "name": "弗朗茨二世",
+      "title": "神圣罗马皇帝",
+      "reignStart": 1792,
+      "reignEnd": 1806,
+      "eraNames": [],
+      "achievements": [
+        "与拿破仑多次交战。",
+        "1806 年放弃神圣罗马皇帝称号，帝国解散。",
+        "1804 年建立奥地利帝国。"
+      ],
+      "evaluation": "神圣罗马帝国的末代皇帝。"
+    }
+  ]
+}

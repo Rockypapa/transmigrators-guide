@@ -1,0 +1,19 @@
+{
+  "id": "england-kingdom",
+  "monarchs": [
+    { "name": "埃塞尔斯坦", "title": "国王", "reignStart": 927, "reignEnd": 939, "eraNames": [], "achievements": ["统一盎格鲁—撒克逊诸王国，被视为英格兰首位国王。", "击败苏格兰与维京联军。"], "evaluation": "英格兰王国的奠基者。" },
+    { "name": "征服者威廉", "title": "国王", "reignStart": 1066, "reignEnd": 1087, "eraNames": [], "achievements": ["1066 年黑斯廷斯战役后征服英格兰，建立诺曼王朝。", "编纂《末日审判书》，重塑英格兰土地与贵族结构。"], "evaluation": "英格兰历史上最重要的转折人物之一。", "events": [{ "year": 1066, "title": "黑斯廷斯战役", "note": "诺曼征服开始。" }] },
+    { "name": "亨利二世", "title": "国王", "reignStart": 1154, "reignEnd": 1189, "eraNames": [], "achievements": ["建立金雀花王朝，推行普通法与陪审制。", "与托马斯·贝克特冲突，后者被谋杀。"], "evaluation": "普通法传统的奠基者。" },
+    { "name": "约翰", "title": "国王", "reignStart": 1199, "reignEnd": 1216, "eraNames": [], "achievements": ["1215 年被迫签署《大宪章》，限制王权。", "失去诺曼底等法国领地。"], "evaluation": "虽为失败君主，却因《大宪章》成为宪政传统的象征。", "events": [{ "year": 1215, "title": "《大宪章》", "note": "贵族迫使约翰王签署。" }] },
+    { "name": "爱德华一世", "title": "国王", "reignStart": 1272, "reignEnd": 1307, "eraNames": [], "achievements": ["征服威尔士，修建城堡链。", "召开模范议会，奠定议会代表制。"], "evaluation": "中世纪英格兰最强大的国王之一。" },
+    { "name": "爱德华三世", "title": "国王", "reignStart": 1327, "reignEnd": 1377, "eraNames": [], "achievements": ["发动百年战争，克雷西战役大胜。", "建立嘉德骑士团。"], "evaluation": "军事荣耀与财政负担并存。" },
+    { "name": "亨利五世", "title": "国王", "reignStart": 1413, "reignEnd": 1422, "eraNames": [], "achievements": ["阿金库尔战役大胜法国，几乎征服法国。", "早逝使胜利成果丧失。"], "evaluation": "莎士比亚笔下的英雄国王。" },
+    { "name": "理查三世", "title": "国王", "reignStart": 1483, "reignEnd": 1485, "eraNames": [], "achievements": ["玫瑰战争末期的国王，博斯沃思战役战死。", "都铎王朝由此建立。"], "evaluation": "因莎士比亚戏剧而背负恶名，历史评价存在争议。" },
+    { "name": "亨利八世", "title": "国王", "reignStart": 1509, "reignEnd": 1547, "eraNames": [], "achievements": ["推行宗教改革，与罗马决裂，建立英国国教。", "解散修道院，强化王权。", "六次婚姻，处死两位王后。"], "evaluation": "英国宗教改革的推动者，其统治重塑英国政治与宗教。" },
+    { "name": "伊丽莎白一世", "title": "女王", "reignStart": 1558, "reignEnd": 1603, "eraNames": [], "achievements": ["确立英国国教，平衡天主教与新教。", "1588 年击败西班牙无敌舰队。", "伊丽莎白时代文学（莎士比亚）与航海扩张兴盛。"], "evaluation": "英国最著名的君主之一，其统治奠定英国海上强国地位。", "events": [{ "year": 1588, "title": "击败无敌舰队", "note": "英国海军崛起。" }] },
+    { "name": "詹姆斯一世", "title": "国王", "reignStart": 1603, "reignEnd": 1625, "eraNames": [], "achievements": ["苏格兰与英格兰共主，首次统一不列颠。", "主持钦定版《圣经》翻译。"], "evaluation": "统一有功，但君权神授论加剧与议会冲突。" },
+    { "name": "查理一世", "title": "国王", "reignStart": 1625, "reignEnd": 1649, "eraNames": [], "achievements": ["与议会内战失败，1649 年被处死。", "其死确立议会主权原则。"], "evaluation": "英国唯一被处死的国王，宪政史上的关键事件。" },
+    { "name": "查理二世", "title": "国王", "reignStart": 1660, "reignEnd": 1685, "eraNames": [], "achievements": ["王政复辟，恢复君主制。", "科学革命与殖民地扩张。"], "evaluation": "「快活王」，其统治相对宽容。" },
+    { "name": "威廉三世", "title": "国王", "reignStart": 1689, "reignEnd": 1702, "eraNames": [], "achievements": ["光荣革命后与玛丽二世共治，接受《权利法案》。", "确立议会高于王权的宪政原则。"], "evaluation": "君主立宪制的关键确立者。", "events": [{ "year": 1689, "title": "《权利法案》", "note": "限制王权，确立议会主权。" }] }
+  ]
+}

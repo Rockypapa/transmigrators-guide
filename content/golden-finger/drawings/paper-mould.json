@@ -1,0 +1,27 @@
+{
+  "id": "paper-mould",
+  "order": 20,
+  "title": "抄纸帘 · 俯视结构",
+  "scale": "单位 cm · 俯视/局部",
+  "intro": "竹丝密排成帘，绷在木框上；入浆后前后左右荡匀，纤维沉积在帘面，提起来滤水就是一张湿纸页。帘目决定纸的匀度与厚度，帘框比成品纸大 3–5 cm 留边。",
+  "view": "0 0 760 420",
+  "body": "<rect class='td-p td-paper-fill' x='150' y='96' width='460' height='230'/><rect class='td-t' x='170' y='116' width='420' height='190'/><line class='td-t' x1='184' y1='116' x2='184' y2='306'/><line class='td-t' x1='198' y1='116' x2='198' y2='306'/><line class='td-t' x1='212' y1='116' x2='212' y2='306'/><line class='td-t' x1='226' y1='116' x2='226' y2='306'/><line class='td-t' x1='240' y1='116' x2='240' y2='306'/><line class='td-t' x1='254' y1='116' x2='254' y2='306'/><line class='td-t' x1='268' y1='116' x2='268' y2='306'/><line class='td-t' x1='282' y1='116' x2='282' y2='306'/><line class='td-t' x1='296' y1='116' x2='296' y2='306'/><line class='td-t' x1='310' y1='116' x2='310' y2='306'/><line class='td-t' x1='324' y1='116' x2='324' y2='306'/><line class='td-t' x1='338' y1='116' x2='338' y2='306'/><line class='td-t' x1='352' y1='116' x2='352' y2='306'/><line class='td-t' x1='366' y1='116' x2='366' y2='306'/><line class='td-t' x1='380' y1='116' x2='380' y2='306'/><line class='td-t' x1='394' y1='116' x2='394' y2='306'/><line class='td-t' x1='408' y1='116' x2='408' y2='306'/><line class='td-t' x1='422' y1='116' x2='422' y2='306'/><line class='td-t' x1='436' y1='116' x2='436' y2='306'/><line class='td-t' x1='450' y1='116' x2='450' y2='306'/><line class='td-t' x1='464' y1='116' x2='464' y2='306'/><line class='td-t' x1='478' y1='116' x2='478' y2='306'/><line class='td-t' x1='492' y1='116' x2='492' y2='306'/><line class='td-t' x1='506' y1='116' x2='506' y2='306'/><line class='td-t' x1='520' y1='116' x2='520' y2='306'/><line class='td-t' x1='534' y1='116' x2='534' y2='306'/><line class='td-t' x1='548' y1='116' x2='548' y2='306'/><line class='td-t' x1='562' y1='116' x2='562' y2='306'/><line class='td-t' x1='576' y1='116' x2='576' y2='306'/><line class='td-t' x1='170' y1='146' x2='590' y2='146'/><line class='td-t' x1='170' y1='176' x2='590' y2='176'/><line class='td-t' x1='170' y1='206' x2='590' y2='206'/><line class='td-t' x1='170' y1='236' x2='590' y2='236'/><line class='td-t' x1='170' y1='266' x2='590' y2='266'/><line class='td-t' x1='170' y1='296' x2='590' y2='296'/><rect class='td-p' x='136' y='82' width='488' height='18'/><rect class='td-p' x='136' y='322' width='488' height='18'/><rect class='td-p' x='136' y='82' width='18' height='258'/><rect class='td-p' x='606' y='82' width='18' height='258'/><path class='td-p td-paper-fill' d='M620 230 L700 230 L680 330 L640 330 Z'/><path class='td-w' d='M630 286 C 650 276 670 296 690 286'/><path class='td-p td-paper-fill' d='M648 210 L672 210 L668 230 L652 230 Z'/>",
+  "callouts": [
+    { "no": 1, "x": 148, "y": 92, "tx": 96, "ty": 64 },
+    { "no": 2, "x": 380, "y": 180, "tx": 380, "ty": 52 },
+    { "no": 3, "x": 380, "y": 146, "tx": 500, "ty": 112 },
+    { "no": 4, "x": 148, "y": 330, "tx": 92, "ty": 374 },
+    { "no": 5, "x": 660, "y": 280, "tx": 704, "ty": 366 }
+  ],
+  "parts": [
+    { "no": 1, "name": "帘框", "spec": "木框，比成品纸大 3–5 cm，四角榫卯" },
+    { "no": 2, "name": "竹丝", "spec": "径 0.5–1 mm，间距 1–2 mm，20–40 目" },
+    { "no": 3, "name": "编扎线", "spec": "丝线或麻线，每 2–3 cm 一道扎紧" },
+    { "no": 4, "name": "压条", "spec": "四边压条把帘边固定在框上，可拆换" },
+    { "no": 5, "name": "纸浆槽", "spec": "浆浓度 0.3–1%，加纸药 0.2–0.5%" }
+  ],
+  "notes": [
+    "帘面必须平整，竹丝高低差超过 0.5 mm，抄出的纸就厚薄不匀。",
+    "抄纸时入浆 3–5 cm，前后左右荡匀后水平提起，不能倾斜。"
+  ]
+}

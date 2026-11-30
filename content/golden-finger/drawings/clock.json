@@ -1,0 +1,29 @@
+{
+  "id": "clock",
+  "order": 26,
+  "title": "摆钟 · 传动与擒纵",
+  "scale": "单位 cm · 正视/局部",
+  "intro": "重锤或发条储能，齿轮组把慢速释放的能量传到擒纵轮；擒纵叉每摆一次放一齿，摆锤的周期就是时间的标尺。摆长 1 m 周期约 2 s，调摆锤高低就是调快慢。",
+  "view": "0 0 760 420",
+  "body": "<rect class='td-p td-paper-fill' x='220' y='70' width='280' height='310'/><circle class='td-p td-paper-fill' cx='360' cy='160' r='64'/><circle class='td-t' cx='360' cy='160' r='56'/><circle class='td-t' cx='360' cy='160' r='3'/><line class='td-p' x1='360' y1='160' x2='360' y2='116'/><line class='td-p' x1='360' y1='160' x2='398' y2='184'/><line class='td-t' x1='360' y1='160' x2='330' y2='190'/><line class='td-t' x1='360' y1='160' x2='390' y2='135'/><line class='td-t' x1='270' y1='110' x2='270' y2='300'/><rect class='td-p td-paper-fill' x='252' y='300' width='36' height='42' rx='4'/><circle class='td-p' cx='340' cy='250' r='40'/><circle class='td-t' cx='340' cy='250' r='30'/><circle class='td-p td-paper-fill' cx='340' cy='250' r='6'/><circle class='td-p' cx='400' cy='286' r='26'/><circle class='td-t' cx='400' cy='286' r='18'/><circle class='td-p td-paper-fill' cx='400' cy='286' r='5'/><path class='td-p' d='M388 270 L412 302'/><path class='td-p' d='M388 302 L412 270'/><line class='td-p' x1='400' y1='312' x2='400' y2='370'/><circle class='td-p td-paper-fill' cx='400' cy='372' r='12'/><line class='td-t' x1='340' y1='210' x2='400' y2='260'/><line class='td-t' x1='270' y1='160' x2='320' y2='220'/><line class='td-t' x1='320' y1='220' x2='340' y2='250'/><path class='td-w' d='M300 140 C 290 154 310 168 300 182'/><path class='td-w' d='M260 140 C 250 154 270 168 260 182'/>",
+  "callouts": [
+    { "no": 1, "x": 270, "y": 320, "tx": 180, "ty": 344 },
+    { "no": 2, "x": 340, "y": 250, "tx": 282, "ty": 214 },
+    { "no": 3, "x": 400, "y": 286, "tx": 474, "ty": 250 },
+    { "no": 4, "x": 392, "y": 278, "tx": 474, "ty": 310 },
+    { "no": 5, "x": 400, "y": 372, "tx": 474, "ty": 386 },
+    { "no": 6, "x": 360, "y": 160, "tx": 360, "ty": 48 }
+  ],
+  "parts": [
+    { "no": 1, "name": "重锤", "spec": "铸铁或石锤，重力驱动；也可换发条" },
+    { "no": 2, "name": "齿轮组", "spec": "多级减速，末级驱动擒纵轮" },
+    { "no": 3, "name": "擒纵轮", "spec": "齿形与擒纵叉配合，每拍放一齿" },
+    { "no": 4, "name": "擒纵叉", "spec": "两端宝石/钢爪，随摆来回锁放" },
+    { "no": 5, "name": "摆锤", "spec": "摆长 1 m 周期约 2 s；调锤高改快慢" },
+    { "no": 6, "name": "钟面", "spec": "时/分针经齿轮组减速，指示时间" }
+  ],
+  "notes": [
+    "摆钟必须挂稳，地面震动会让它走不准。",
+    "擒纵叉的锁面要光滑；毛刺会让摆幅越来越小。"
+  ]
+}

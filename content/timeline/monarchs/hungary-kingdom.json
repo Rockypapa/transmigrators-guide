@@ -1,0 +1,167 @@
+{
+  "id": "hungary-kingdom",
+  "monarchs": [
+    {
+      "name": "伊什特万一世",
+      "title": "匈牙利国王",
+      "reignStart": 1000,
+      "reignEnd": 1038,
+      "eraNames": [],
+      "achievements": [
+        "1000 年加冕为匈牙利首任国王。",
+        "推行基督教化，建立教区与行政区划。",
+        "被教宗封圣。"
+      ],
+      "evaluation": "匈牙利国家的奠基者。"
+    },
+    {
+      "name": "拉斯洛一世",
+      "title": "匈牙利国王",
+      "reignStart": 1077,
+      "reignEnd": 1095,
+      "eraNames": [],
+      "achievements": [
+        "巩固匈牙利在喀尔巴阡盆地的统治。",
+        "征服克罗地亚，建立匈牙利—克罗地亚联合。",
+        "被教宗封圣。"
+      ],
+      "evaluation": "匈牙利中世纪扩张的关键君主。"
+    },
+    {
+      "name": "贝拉三世",
+      "title": "匈牙利国王",
+      "reignStart": 1172,
+      "reignEnd": 1196,
+      "eraNames": [],
+      "achievements": [
+        "引进西多会与法国文化。",
+        "强化王权与行政制度。"
+      ],
+      "evaluation": "匈牙利中世纪文化发展的推动者。"
+    },
+    {
+      "name": "安德烈二世",
+      "title": "匈牙利国王",
+      "reignStart": 1205,
+      "reignEnd": 1235,
+      "eraNames": [],
+      "achievements": [
+        "1222 年颁布《金玺诏书》，限制王权、保障贵族特权。",
+        "参加第五次十字军东征。"
+      ],
+      "evaluation": "匈牙利宪政传统与贵族权力的奠基者。"
+    },
+    {
+      "name": "贝拉四世",
+      "title": "匈牙利国王",
+      "reignStart": 1235,
+      "reignEnd": 1270,
+      "eraNames": [],
+      "achievements": [
+        "1241 年蒙古入侵后重建国家。",
+        "修建城堡体系，发展城市。",
+        "被称为「第二位建国者」。"
+      ],
+      "evaluation": "匈牙利在蒙古入侵后复兴的关键君主。"
+    },
+    {
+      "name": "查理一世",
+      "title": "匈牙利国王",
+      "reignStart": 1308,
+      "reignEnd": 1342,
+      "eraNames": [],
+      "achievements": [
+        "建立安茹王朝，推行财政与军事改革。",
+        "发展矿业与城市，强化王权。"
+      ],
+      "evaluation": "匈牙利中世纪盛期的奠基者。"
+    },
+    {
+      "name": "路易一世",
+      "title": "匈牙利国王",
+      "reignStart": 1342,
+      "reignEnd": 1382,
+      "eraNames": [],
+      "achievements": [
+        "扩张至达尔马提亚、波兰，建立匈牙利—波兰联合。",
+        "推动文化教育与教会建设。"
+      ],
+      "evaluation": "匈牙利中世纪最强盛的君主之一。"
+    },
+    {
+      "name": "西吉斯蒙德",
+      "title": "匈牙利国王",
+      "reignStart": 1387,
+      "reignEnd": 1437,
+      "eraNames": [],
+      "achievements": [
+        "兼任神圣罗马皇帝与波希米亚国王。",
+        "抵御奥斯曼扩张，但1396年尼科波利斯战败。"
+      ],
+      "evaluation": "匈牙利与中欧多国联合统治的代表。"
+    },
+    {
+      "name": "马加什一世",
+      "title": "匈牙利国王",
+      "reignStart": 1458,
+      "reignEnd": 1490,
+      "eraNames": [],
+      "achievements": [
+        "推行文艺复兴文化，建立科尔文图书馆。",
+        "组建黑军，扩张至维也纳。",
+        "被称为「正义者」。"
+      ],
+      "evaluation": "匈牙利文艺复兴与军事强盛的黄金时代。"
+    },
+    {
+      "name": "路易二世",
+      "title": "匈牙利国王",
+      "reignStart": 1516,
+      "reignEnd": 1526,
+      "eraNames": [],
+      "achievements": [
+        "1526 年莫哈奇战役中阵亡，匈牙利被奥斯曼与哈布斯堡分割。",
+        "雅盖隆匈牙利王朝绝嗣。"
+      ],
+      "evaluation": "匈牙利独立王国由盛转衰的分水岭。"
+    },
+    {
+      "name": "玛丽亚·特蕾莎",
+      "title": "匈牙利女王",
+      "reignStart": 1740,
+      "reignEnd": 1780,
+      "eraNames": [],
+      "achievements": [
+        "继承哈布斯堡领地，争取匈牙利贵族支持。",
+        "推行开明改革，发展教育、农业与行政。",
+        "推动匈牙利经济与人口增长。"
+      ],
+      "evaluation": "哈布斯堡匈牙利改革时代的代表君主。"
+    },
+    {
+      "name": "弗朗茨·约瑟夫",
+      "title": "匈牙利国王",
+      "reignStart": 1848,
+      "reignEnd": 1916,
+      "eraNames": [],
+      "achievements": [
+        "镇压 1848 年匈牙利革命。",
+        "1867 年《奥匈折衷方案》后兼任匈牙利国王。",
+        "在位近七十年，经历一战。"
+      ],
+      "evaluation": "奥匈帝国与匈牙利近代化的核心君主。"
+    },
+    {
+      "name": "卡尔一世",
+      "title": "匈牙利国王",
+      "reignStart": 1916,
+      "reignEnd": 1918,
+      "eraNames": [],
+      "achievements": [
+        "末代奥匈皇帝与匈牙利国王。",
+        "1918 年帝国解体，匈牙利独立。"
+      ],
+      "evaluation": "哈布斯堡君主制的末代君主。"
+    }
+  ]
+}

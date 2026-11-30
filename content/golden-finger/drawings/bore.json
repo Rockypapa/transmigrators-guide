@@ -1,0 +1,29 @@
+{
+  "id": "bore",
+  "order": 35,
+  "title": "镗孔机 · 卧式结构",
+  "scale": "单位 cm · 侧视示意",
+  "intro": "铸出来的炮管或缸筒内壁有砂眼、椭圆、偏心，必须用长刀反复刮削修圆。镗杆要直、支承要稳、进给要匀；内膛圆柱度误差 <0.3 mm，火器才不漏气、不炸膛。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='368' x2='720' y2='368'/><rect class='td-p td-paper-fill' x='100' y='300' width='540' height='22'/><rect class='td-p td-paper-fill' x='120' y='200' width='34' height='100'/><rect class='td-p td-paper-fill' x='580' y='200' width='34' height='100'/><path class='td-tube-xs td-tube' d='M100 240 L660 240'/><path class='td-tube-xs td-tube-in' d='M100 240 L660 240'/><rect class='td-p td-paper-fill' x='340' y='206' width='160' height='68' rx='4'/><rect class='td-p td-soft' x='340' y='228' width='160' height='24'/><rect class='td-p td-paper-fill' x='390' y='210' width='14' height='60'/><path class='td-p td-paper-fill' d='M390 214 L376 226 L376 254 L390 266 Z'/><line class='td-p' x1='660' y1='240' x2='710' y2='240'/><rect class='td-p td-paper-fill' x='686' y='220' width='12' height='40' rx='3'/><line class='td-t' x1='660' y1='254' x2='710' y2='254'/><circle class='td-p' cx='700' cy='300' r='26'/><circle class='td-t' cx='700' cy='300' r='18'/><circle class='td-p td-paper-fill' cx='700' cy='300' r='5'/><line class='td-t' x1='700' y1='300' x2='700' y2='240'/><line class='td-dim' x1='340' y1='290' x2='340' y2='330'/><line class='td-dim' x1='500' y1='290' x2='500' y2='330'/><line class='td-dim' x1='340' y1='330' x2='500' y2='330' marker-start='url(#__A__)' marker-end='url(#__A__)'/><text class='td-txt td-txt-s' x='420' y='358' text-anchor='middle'>工件长 80–150</text>",
+  "callouts": [
+    { "no": 1, "x": 250, "y": 240, "tx": 250, "ty": 154 },
+    { "no": 2, "x": 397, "y": 240, "tx": 397, "ty": 154 },
+    { "no": 3, "x": 420, "y": 210, "tx": 500, "ty": 150 },
+    { "no": 4, "x": 136, "y": 240, "tx": 90, "ty": 166 },
+    { "no": 5, "x": 620, "y": 246, "tx": 620, "ty": 314 },
+    { "no": 6, "x": 700, "y": 300, "tx": 700, "ty": 372 }
+  ],
+  "parts": [
+    { "no": 1, "name": "镗杆", "spec": "锻铁长杆，直线度 ≤0.1 mm/m，两端支承" },
+    { "no": 2, "name": "刀具", "spec": "单刃或双刃，可径向微调，切深 0.1–0.3 mm" },
+    { "no": 3, "name": "工件", "spec": "炮管/缸筒，固定不动，内膛圆柱度 <0.3 mm" },
+    { "no": 4, "name": "支承架", "spec": "前后各一，中心与镗杆同轴，间隙可调" },
+    { "no": 5, "name": "进给丝杠", "spec": "每转进给 0.2–0.5 mm，保证内壁波纹均匀" },
+    { "no": 6, "name": "摇柄", "spec": "人力或水力驱动，转速 10–30 r/min" }
+  ],
+  "notes": [
+    "镗杆转动、工件进给，或工件转动、镗杆进给，两种都可以；同轴是关键。",
+    "每镗一刀测量一次内径，分 3–5 刀逐步到位，不要一次吃太深。"
+  ]
+}

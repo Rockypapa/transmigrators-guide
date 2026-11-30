@@ -1,0 +1,200 @@
+{
+  "id": "aragon",
+  "monarchs": [
+    {
+      "name": "桑乔·拉米雷斯",
+      "title": "阿拉贡国王",
+      "reignStart": 1063,
+      "reignEnd": 1094,
+      "eraNames": [],
+      "achievements": [
+        "扩展阿拉贡王国，夺取韦斯卡等地。",
+        "与卡斯蒂利亚、纳瓦拉争夺伊比利亚北部。"
+      ],
+      "evaluation": "阿拉贡早期扩张的君主。"
+    },
+    {
+      "name": "阿方索一世",
+      "title": "阿拉贡国王",
+      "reignStart": 1104,
+      "reignEnd": 1134,
+      "eraNames": [],
+      "achievements": [
+        "1118 年收复萨拉戈萨。",
+        "多次击败摩尔人，被称为「战斗者」。"
+      ],
+      "evaluation": "阿拉贡收复失地运动的代表君主。"
+    },
+    {
+      "name": "拉蒙·贝伦格尔四世",
+      "title": "巴塞罗那伯爵、阿拉贡亲王",
+      "reignStart": 1131,
+      "reignEnd": 1162,
+      "eraNames": [],
+      "achievements": [
+        "通过与阿拉贡女王联姻，合并巴塞罗那与阿拉贡。",
+        "建立加泰罗尼亚—阿拉贡联合体。"
+      ],
+      "evaluation": "阿拉贡地中海帝国的奠基者。"
+    },
+    {
+      "name": "詹姆斯一世",
+      "title": "阿拉贡国王",
+      "reignStart": 1213,
+      "reignEnd": 1276,
+      "eraNames": [],
+      "achievements": [
+        "1229 年征服马略卡，1238 年征服瓦伦西亚。",
+        "推动加泰罗尼亚商业与地中海扩张。",
+        "编纂《詹姆斯一世编年史》。"
+      ],
+      "evaluation": "阿拉贡地中海霸权的开创者，被称为「征服者」。"
+    },
+    {
+      "name": "彼得三世",
+      "title": "阿拉贡国王",
+      "reignStart": 1276,
+      "reignEnd": 1285,
+      "eraNames": [],
+      "achievements": [
+        "1282 年西西里晚祷后夺取西西里。",
+        "与法国、教宗对抗，确立阿拉贡在西地中海的地位。"
+      ],
+      "evaluation": "阿拉贡地中海帝国扩张的关键君主。"
+    },
+    {
+      "name": "彼得四世",
+      "title": "阿拉贡国王",
+      "reignStart": 1336,
+      "reignEnd": 1387,
+      "eraNames": [],
+      "achievements": [
+        "强化王权，编纂阿拉贡法律汇编。",
+        "与卡斯蒂利亚进行「两彼得战争」。"
+      ],
+      "evaluation": "阿拉贡中期集权化的君主。"
+    },
+    {
+      "name": "马丁一世",
+      "title": "阿拉贡国王",
+      "reignStart": 1396,
+      "reignEnd": 1410,
+      "eraNames": [],
+      "achievements": [
+        "阿拉贡巴塞罗那王朝末代国王。",
+        "无嗣而终，引发阿拉贡王位继承危机。"
+      ],
+      "evaluation": "巴塞罗那王朝的终结者。"
+    },
+    {
+      "name": "斐迪南一世",
+      "title": "阿拉贡国王",
+      "reignStart": 1412,
+      "reignEnd": 1416,
+      "eraNames": [],
+      "achievements": [
+        "1412 年《卡斯佩妥协》后被选为国王，建立特拉斯塔马拉王朝。",
+        "稳定王位继承。"
+      ],
+      "evaluation": "阿拉贡特拉斯塔马拉王朝的开创者。"
+    },
+    {
+      "name": "阿方索五世",
+      "title": "阿拉贡国王",
+      "reignStart": 1416,
+      "reignEnd": 1458,
+      "eraNames": [],
+      "achievements": [
+        "1420 年代征服那不勒斯，被称为「宽宏者」。",
+        "推动人文主义与地中海贸易。"
+      ],
+      "evaluation": "阿拉贡意大利扩张的代表君主。"
+    },
+    {
+      "name": "约翰二世",
+      "title": "阿拉贡国王",
+      "reignStart": 1458,
+      "reignEnd": 1479,
+      "eraNames": [],
+      "achievements": [
+        "长期在位，与加泰罗尼亚自治势力冲突。",
+        "其子费尔南多与卡斯蒂利亚的伊莎贝拉联姻。"
+      ],
+      "evaluation": "阿拉贡与卡斯蒂利亚联合的前夜君主。"
+    },
+    {
+      "name": "斐迪南二世",
+      "title": "阿拉贡国王",
+      "reignStart": 1479,
+      "reignEnd": 1516,
+      "eraNames": [],
+      "achievements": [
+        "与伊莎贝拉联姻，实现西班牙统一。",
+        "1492 年收复格拉纳达，支持哥伦布。",
+        "建立西班牙宗教裁判所与海外帝国。"
+      ],
+      "evaluation": "西班牙统一与全球帝国的奠基者。"
+    },
+    {
+      "name": "查理一世",
+      "title": "阿拉贡国王（西班牙国王）",
+      "reignStart": 1516,
+      "reignEnd": 1556,
+      "eraNames": [],
+      "achievements": [
+        "继承阿拉贡、卡斯蒂利亚与美洲殖民地。",
+        "兼任神圣罗马皇帝（查理五世）。"
+      ],
+      "evaluation": "西班牙哈布斯堡帝国的开创者。"
+    },
+    {
+      "name": "腓力二世",
+      "title": "阿拉贡国王（西班牙国王）",
+      "reignStart": 1556,
+      "reignEnd": 1598,
+      "eraNames": [],
+      "achievements": [
+        "维持阿拉贡与卡斯蒂利亚的联合统治。",
+        "加强中央集权，但尊重阿拉贡地方特权。"
+      ],
+      "evaluation": "西班牙帝国鼎盛期的君主。"
+    },
+    {
+      "name": "腓力四世",
+      "title": "阿拉贡国王（西班牙国王）",
+      "reignStart": 1621,
+      "reignEnd": 1665,
+      "eraNames": [],
+      "achievements": [
+        "1640 年加泰罗尼亚叛乱后试图强化中央集权。",
+        "西班牙帝国整体走向衰落。"
+      ],
+      "evaluation": "阿拉贡地方特权与王权冲突的高峰。"
+    },
+    {
+      "name": "查理二世",
+      "title": "阿拉贡国王（西班牙国王）",
+      "reignStart": 1665,
+      "reignEnd": 1700,
+      "eraNames": [],
+      "achievements": [
+        "西班牙哈布斯堡末代国王。",
+        "无嗣而终，引发西班牙王位继承战争。"
+      ],
+      "evaluation": "西班牙哈布斯堡王朝的终结者。"
+    },
+    {
+      "name": "腓力五世",
+      "title": "阿拉贡国王（西班牙国王）",
+      "reignStart": 1700,
+      "reignEnd": 1707,
+      "eraNames": [],
+      "achievements": [
+        "波旁王朝首位西班牙国王。",
+        "1707 年《新基本法》废除阿拉贡自治制度。"
+      ],
+      "evaluation": "阿拉贡王国自治传统的终结者。",
+      "note": "1707 年后阿拉贡并入西班牙中央集权体制；本条按政权下限截断。"
+    }
+  ]
+}

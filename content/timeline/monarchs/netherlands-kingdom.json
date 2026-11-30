@@ -1,0 +1,83 @@
+{
+  "id": "netherlands-kingdom",
+  "monarchs": [
+    {
+      "name": "威廉一世",
+      "title": "荷兰国王",
+      "reignStart": 1815,
+      "reignEnd": 1840,
+      "eraNames": [],
+      "achievements": [
+        "1815 年建立荷兰王国，兼任卢森堡大公。",
+        "推动经济恢复与殖民帝国重建。",
+        "1830 年比利时独立，1840 年退位。"
+      ],
+      "evaluation": "荷兰王国的开国君主。"
+    },
+    {
+      "name": "威廉二世",
+      "title": "荷兰国王",
+      "reignStart": 1840,
+      "reignEnd": 1849,
+      "eraNames": [],
+      "achievements": [
+        "1848 年接受托尔贝克宪法，确立议会民主。",
+        "荷兰由君主专制转向君主立宪。"
+      ],
+      "evaluation": "荷兰宪政民主的开启者。"
+    },
+    {
+      "name": "威廉三世",
+      "title": "荷兰国王",
+      "reignStart": 1849,
+      "reignEnd": 1890,
+      "eraNames": [],
+      "achievements": [
+        "经历殖民地战争与国内政治改革。",
+        "推动铁路与工业化。"
+      ],
+      "evaluation": "荷兰现代化转型期的君主。"
+    },
+    {
+      "name": "威廉明娜",
+      "title": "荷兰女王",
+      "reignStart": 1890,
+      "reignEnd": 1948,
+      "eraNames": [],
+      "achievements": [
+        "幼年即位，母亲埃玛摄政。",
+        "一战与二战期间维持荷兰中立与抵抗。",
+        "1940 年流亡伦敦，领导抗德。",
+        "1948 年退位。"
+      ],
+      "evaluation": "荷兰现代史上最具象征意义的君主。"
+    },
+    {
+      "name": "朱丽安娜",
+      "title": "荷兰女王",
+      "reignStart": 1948,
+      "reignEnd": 1980,
+      "eraNames": [],
+      "achievements": [
+        "推动战后重建与福利国家。",
+        "1960 年代荷兰社会自由化。",
+        "1980 年退位。"
+      ],
+      "evaluation": "战后荷兰社会福利与民主巩固的代表。"
+    },
+    {
+      "name": "贝娅特丽克丝",
+      "title": "荷兰女王",
+      "reignStart": 1980,
+      "reignEnd": 2000,
+      "eraNames": [],
+      "achievements": [
+        "1980 年即位。",
+        "推动荷兰在欧洲一体化中的角色。",
+        "2013 年退位。"
+      ],
+      "evaluation": "荷兰现代君主制的稳健象征。",
+      "note": "任期至 2013 年，本条按政权数据下限 2000 年截断。"
+    }
+  ]
+}

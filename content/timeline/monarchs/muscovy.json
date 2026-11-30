@@ -1,0 +1,105 @@
+{
+  "id": "muscovy",
+  "monarchs": [
+    {
+      "name": "丹尼尔",
+      "title": "莫斯科大公",
+      "reignStart": 1283,
+      "reignEnd": 1303,
+      "eraNames": [],
+      "achievements": [
+        "莫斯科公国的实际奠基者。",
+        "扩大莫斯科领地，提升在罗斯诸公国中的地位。"
+      ],
+      "evaluation": "莫斯科公国开创者。"
+    },
+    {
+      "name": "伊凡一世（卡利塔）",
+      "title": "莫斯科大公",
+      "reignStart": 1325,
+      "reignEnd": 1340,
+      "eraNames": [],
+      "achievements": [
+        "获得金帐汗国册封为弗拉基米尔大公。",
+        "以财政与外交手段扩大莫斯科势力。",
+        "迁都莫斯科，确立其宗教与政治中心地位。"
+      ],
+      "evaluation": "莫斯科崛起的奠基者。"
+    },
+    {
+      "name": "德米特里·顿斯科伊",
+      "title": "莫斯科大公",
+      "reignStart": 1359,
+      "reignEnd": 1389,
+      "eraNames": [],
+      "achievements": [
+        "1380 年库利科沃战役击败金帐汗国。",
+        "首次确立莫斯科对蒙古统治的军事挑战。",
+        "推动莫斯科成为罗斯政治中心。"
+      ],
+      "evaluation": "俄罗斯反抗蒙古统治的象征人物。"
+    },
+    {
+      "name": "瓦西里一世",
+      "title": "莫斯科大公",
+      "reignStart": 1389,
+      "reignEnd": 1425,
+      "eraNames": [],
+      "achievements": [
+        "继续扩张莫斯科领地。",
+        "与立陶宛、金帐汗国周旋。"
+      ],
+      "evaluation": "莫斯科扩张的延续者。"
+    },
+    {
+      "name": "瓦西里二世",
+      "title": "莫斯科大公",
+      "reignStart": 1425,
+      "reignEnd": 1462,
+      "eraNames": [],
+      "achievements": [
+        "经历长期内战，最终巩固莫斯科大公地位。",
+        "削弱其他罗斯公国。"
+      ],
+      "evaluation": "莫斯科内战与集权的关键人物。"
+    },
+    {
+      "name": "伊凡三世",
+      "title": "莫斯科大公",
+      "reignStart": 1462,
+      "reignEnd": 1505,
+      "eraNames": [],
+      "achievements": [
+        "1478 年吞并诺夫哥罗德，1480 年摆脱金帐汗国统治。",
+        "统一东北罗斯诸公国。",
+        "娶拜占庭末代公主索菲娅，继承双头鹰象征。"
+      ],
+      "evaluation": "俄罗斯统一国家的主要奠基者。"
+    },
+    {
+      "name": "瓦西里三世",
+      "title": "莫斯科大公",
+      "reignStart": 1505,
+      "reignEnd": 1533,
+      "eraNames": [],
+      "achievements": [
+        "吞并梁赞、普斯科夫等公国。",
+        "完成东北罗斯统一。"
+      ],
+      "evaluation": "莫斯科统一事业的完成者。"
+    },
+    {
+      "name": "伊凡四世",
+      "title": "莫斯科大公（后为沙皇）",
+      "reignStart": 1533,
+      "reignEnd": 1547,
+      "eraNames": [],
+      "achievements": [
+        "幼年即位，由贵族摄政。",
+        "1547 年加冕为沙皇，莫斯科公国变为俄罗斯沙皇国。"
+      ],
+      "evaluation": "俄罗斯沙皇制的开创者。",
+      "note": "1547 年后为俄罗斯沙皇，本条按莫斯科公国下限截断。"
+    }
+  ]
+}

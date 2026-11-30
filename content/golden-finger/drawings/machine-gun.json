@@ -1,0 +1,29 @@
+{
+  "id": "machine-gun",
+  "order": 42,
+  "title": "机枪 · 自动循环示意",
+  "scale": "单位 cm · 侧视示意",
+  "intro": "利用后坐或导气自动完成供弹、闭锁、击发、抽壳，实现持续连发。早期水冷机枪射速 300–600 发/分；枪机与弹药公差要求极高，没有稳定弹药工业就谈不上可靠性。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='368' x2='720' y2='368'/><path class='td-tube-xs td-tube' d='M120 180 L520 180'/><path class='td-tube-xs td-tube-in' d='M120 180 L520 180'/><rect class='td-p td-paper-fill' x='240' y='160' width='180' height='40' rx='18'/><rect class='td-p td-soft' x='420' y='164' width='120' height='32' rx='4'/><rect class='td-p td-paper-fill' x='520' y='150' width='140' height='70' rx='4'/><rect class='td-p td-soft' x='540' y='162' width='100' height='18'/><path class='td-p td-paper-fill' d='M520 220 L660 220 L660 270 L600 300 L520 270 Z'/><path class='td-p td-paper-fill' d='M620 300 L700 300 L700 330 L600 330 Z'/><path class='td-p td-paper-fill' d='M500 220 L500 300 L520 300 L520 220 Z'/><path class='td-p td-paper-fill' d='M600 106 L640 106 L640 150 L600 150 Z'/><path class='td-p' d='M620 106 C 620 84 640 84 640 106'/><path class='td-p' d='M600 120 L560 120 L560 136 L600 136'/><path class='td-p td-soft' d='M540 100 L600 100 L600 116 L540 116 Z'/><path class='td-p' d='M400 340 L400 368'/><path class='td-p' d='M560 330 L560 368'/><path class='td-p' d='M400 340 L560 330'/><path class='td-p' d='M380 368 L420 368'/><path class='td-p' d='M540 368 L580 368'/><line class='td-p' x1='660' y1='190' x2='720' y2='190'/><path class='td-p td-paper-fill' d='M700 176 L724 190 L700 204 Z'/>",
+  "callouts": [
+    { "no": 1, "x": 180, "y": 180, "tx": 180, "ty": 120 },
+    { "no": 2, "x": 330, "y": 180, "tx": 330, "ty": 112 },
+    { "no": 3, "x": 580, "y": 190, "tx": 580, "ty": 128 },
+    { "no": 4, "x": 570, "y": 108, "tx": 640, "ty": 66 },
+    { "no": 5, "x": 460, "y": 340, "tx": 460, "ty": 398 },
+    { "no": 6, "x": 640, "y": 250, "tx": 700, "ty": 280 }
+  ],
+  "parts": [
+    { "no": 1, "name": "枪管", "spec": "厚壁枪管，可快速更换；连续射击需冷却" },
+    { "no": 2, "name": "水套", "spec": "水冷筒，容纳冷却水，防止枪管过热" },
+    { "no": 3, "name": "机匣与枪机", "spec": "完成闭锁、击发、抽壳、复进" },
+    { "no": 4, "name": "弹链/弹带", "spec": "连续供弹，链节间距与枪机行程匹配" },
+    { "no": 5, "name": "三脚架", "spec": "稳定枪身，提供射界与俯仰" },
+    { "no": 6, "name": "握把与扳机", "spec": "控制击发，连发/单发由机构切换" }
+  ],
+  "notes": [
+    "机枪的可靠性一半在枪、一半在弹；弹药公差大就会卡壳。",
+    "水冷机枪要接冷凝管，否则蒸汽遮挡视线并暴露位置。"
+  ]
+}

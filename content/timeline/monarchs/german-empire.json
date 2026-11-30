@@ -1,0 +1,107 @@
+{
+  "id": "german-empire",
+  "monarchs": [
+    {
+      "name": "威廉一世",
+      "title": "德意志皇帝",
+      "reignStart": 1871,
+      "reignEnd": 1888,
+      "eraNames": [],
+      "achievements": [
+        "1871 年凡尔赛宫镜厅加冕为德意志皇帝。",
+        "支持俾斯麦的统合政策。",
+        "帝国建立后维持保守稳定。"
+      ],
+      "evaluation": "德意志帝国的开国皇帝。"
+    },
+    {
+      "name": "奥托·冯·俾斯麦",
+      "title": "帝国首相",
+      "reignStart": 1871,
+      "reignEnd": 1890,
+      "eraNames": [],
+      "achievements": [
+        "主导帝国宪法与内政外交。",
+        "推行「文化斗争」与社会保险立法。",
+        "1890 年被威廉二世解职。"
+      ],
+      "evaluation": "德意志帝国体制的主要设计者。",
+      "note": "首相为实际行政首脑；本条按关键政治领袖收录。"
+    },
+    {
+      "name": "腓特烈三世",
+      "title": "德意志皇帝",
+      "reignStart": 1888,
+      "reignEnd": 1888,
+      "eraNames": [],
+      "achievements": [
+        "在位九十九天。",
+        "自由派改革未及推行即病逝。"
+      ],
+      "evaluation": "德国历史上最短命的皇帝。"
+    },
+    {
+      "name": "威廉二世",
+      "title": "德意志皇帝",
+      "reignStart": 1888,
+      "reignEnd": 1918,
+      "eraNames": [],
+      "achievements": [
+        "推行世界政策与海军扩张。",
+        "一战中帝国体制逐渐军事化。",
+        "1918 年十一月革命后退位。"
+      ],
+      "evaluation": "德意志帝国的末代皇帝。"
+    },
+    {
+      "name": "利奥·冯·卡普里维",
+      "title": "帝国首相",
+      "reignStart": 1890,
+      "reignEnd": 1894,
+      "eraNames": [],
+      "achievements": [
+        "接替俾斯麦，调整外交政策。",
+        "推动贸易条约与劳工立法。"
+      ],
+      "evaluation": "威廉二世初期的过渡首相。"
+    },
+    {
+      "name": "伯恩哈德·冯·比洛",
+      "title": "帝国首相",
+      "reignStart": 1900,
+      "reignEnd": 1909,
+      "eraNames": [],
+      "achievements": [
+        "推动海军扩张与殖民政策。",
+        "1908 年《每日电讯报》事件后失势。"
+      ],
+      "evaluation": "德国世界政策的代表首相。"
+    },
+    {
+      "name": "特奥巴尔德·冯·贝特曼·霍尔维格",
+      "title": "帝国首相",
+      "reignStart": 1909,
+      "reignEnd": 1917,
+      "eraNames": [],
+      "achievements": [
+        "一战爆发时的德国首相。",
+        "试图控制战争目标，但受军方制约。",
+        "1917 年辞职。"
+      ],
+      "evaluation": "一战初期德国政治的关键人物。"
+    },
+    {
+      "name": "马克斯·冯·巴登",
+      "title": "帝国首相",
+      "reignStart": 1918,
+      "reignEnd": 1918,
+      "eraNames": [],
+      "achievements": [
+        "帝国末代首相。",
+        "1918 年推动停战与宪法改革。",
+        "宣布威廉二世退位。"
+      ],
+      "evaluation": "德意志帝国向共和国过渡的过渡首相。"
+    }
+  ]
+}

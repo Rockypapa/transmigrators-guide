@@ -1,0 +1,152 @@
+{
+  "id": "uyghur-khaganate",
+  "monarchs": [
+    {
+      "name": "骨力裴罗",
+      "title": "怀仁可汗",
+      "reignStart": 744,
+      "reignEnd": 747,
+      "eraNames": [],
+      "achievements": [
+        "744 年灭后突厥，建立回鹘汗国。",
+        "受唐朝册封为怀仁可汗，定都斡耳朵八里。"
+      ],
+      "evaluation": "回鹘汗国的开国可汗。"
+    },
+    {
+      "name": "磨延啜",
+      "title": "葛勒可汗",
+      "reignStart": 747,
+      "reignEnd": 759,
+      "eraNames": [],
+      "achievements": [
+        "骨力裴罗之子，回鹘极盛期的可汗。",
+        "安史之乱中出兵助唐收复两京。",
+        "与唐朝和亲，娶宁国公主。"
+      ],
+      "evaluation": "回鹘与唐朝同盟关系的奠基者。"
+    },
+    {
+      "name": "移地健",
+      "title": "牟羽可汗",
+      "reignStart": 759,
+      "reignEnd": 780,
+      "eraNames": [],
+      "achievements": [
+        "继续助唐平定安史之乱。",
+        "将摩尼教定为国教，影响回鹘文化。",
+        "780 年被宰相顿莫贺所杀。"
+      ],
+      "evaluation": "回鹘宗教与文化转型的关键可汗。"
+    },
+    {
+      "name": "顿莫贺",
+      "title": "合骨咄禄毗伽可汗",
+      "reignStart": 780,
+      "reignEnd": 789,
+      "eraNames": [],
+      "achievements": [
+        "杀牟羽可汗自立，调整对唐政策。",
+        "与唐朝维持舅甥关系，减少军事冒险。"
+      ],
+      "evaluation": "回鹘由扩张转向守成的君主。"
+    },
+    {
+      "name": "多逻斯",
+      "title": "忠贞可汗",
+      "reignStart": 789,
+      "reignEnd": 790,
+      "eraNames": [],
+      "achievements": [
+        "顿莫贺之子，在位短暂。",
+        "被部下毒杀，回鹘内部动荡。"
+      ],
+      "evaluation": "短命可汗，回鹘进入内乱期。"
+    },
+    {
+      "name": "阿啜",
+      "title": "奉诚可汗",
+      "reignStart": 790,
+      "reignEnd": 795,
+      "eraNames": [],
+      "achievements": [
+        "年幼即位，由宰相颉于迦斯辅政。",
+        "与唐朝保持册封关系。"
+      ],
+      "evaluation": "回鹘内乱后的过渡可汗。"
+    },
+    {
+      "name": "骨咄禄",
+      "title": "怀信可汗",
+      "reignStart": 795,
+      "reignEnd": 805,
+      "eraNames": [],
+      "achievements": [
+        "出自阿跌氏，取代药罗葛氏王统。",
+        "收复北庭，重新控制天山北路。"
+      ],
+      "evaluation": "回鹘王统转移的关键人物。",
+      "note": "王统由药罗葛氏转入阿跌氏（后称𨁂跌氏）。"
+    },
+    {
+      "name": "保义可汗",
+      "title": "可汗",
+      "reignStart": 808,
+      "reignEnd": 821,
+      "eraNames": [],
+      "achievements": [
+        "回鹘后期强势可汗，西击吐蕃，控制西域。",
+        "与唐朝通好，请求和亲。"
+      ],
+      "evaluation": "回鹘汗国后期的中央兴复者。"
+    },
+    {
+      "name": "崇德可汗",
+      "title": "可汗",
+      "reignStart": 821,
+      "reignEnd": 824,
+      "eraNames": [],
+      "achievements": [
+        "娶唐朝太和公主，维持和亲关系。",
+        "与吐蕃争夺西域。"
+      ],
+      "evaluation": "回鹘与唐朝关系密切的最后阶段。"
+    },
+    {
+      "name": "昭礼可汗",
+      "title": "可汗",
+      "reignStart": 824,
+      "reignEnd": 832,
+      "eraNames": [],
+      "achievements": [
+        "在位期间回鹘国力衰退。",
+        "被部下所杀。"
+      ],
+      "evaluation": "回鹘衰落期的可汗。"
+    },
+    {
+      "name": "彰信可汗",
+      "title": "可汗",
+      "reignStart": 832,
+      "reignEnd": 839,
+      "eraNames": [],
+      "achievements": [
+        "试图挽救汗国，但内乱与灾荒加剧。",
+        "839 年因饥荒与内乱被杀。"
+      ],
+      "evaluation": "回鹘灭亡前夕的君主。"
+    },
+    {
+      "name": "㕎馺可汗",
+      "title": "可汗",
+      "reignStart": 839,
+      "reignEnd": 840,
+      "eraNames": [],
+      "achievements": [
+        "回鹘末代可汗，840 年黠戛斯攻破斡耳朵八里。",
+        "回鹘汗国灭亡，部众西迁与南迁。"
+      ],
+      "evaluation": "回鹘汗国的末代君主，其亡国引发回鹘大迁徙。"
+    }
+  ]
+}

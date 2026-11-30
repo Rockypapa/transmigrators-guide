@@ -1,0 +1,22 @@
+{
+  "id": "xia",
+  "monarchs": [
+    { "name": "禹", "title": "夏后", "reignStart": -2070, "reignEnd": -2025, "eraNames": [], "achievements": ["治理洪水，划定九州，被舜禅让为继承人。", "传统视为夏朝奠基者。"], "evaluation": "治水英雄与圣王典范，其事迹经儒家理想化。", "note": "夏代年代与君主世系主要依据后世文献推算，考古实证有限。" },
+    { "name": "启", "title": "夏后", "reignStart": -2025, "reignEnd": -1996, "eraNames": [], "achievements": ["禹之子，废除禅让、确立世袭，开「家天下」之端。", "平定有扈氏，巩固夏后氏统治。"], "evaluation": "世袭制的开端，传统史观对其评价复杂。" },
+    { "name": "太康", "title": "夏后", "reignStart": -1996, "reignEnd": -1967, "eraNames": [], "achievements": ["沉湎游乐，被后羿夺取政权，史称「太康失国」。"], "evaluation": "失国之君，成为后世警戒荒淫的典型。" },
+    { "name": "仲康", "title": "夏后", "reignStart": -1967, "reignEnd": -1954, "eraNames": [], "achievements": ["后羿控制下的傀儡君主。"], "evaluation": "王权旁落，夏朝一度中断。" },
+    { "name": "相", "title": "夏后", "reignStart": -1954, "reignEnd": -1926, "eraNames": [], "achievements": ["被寒浞攻杀，夏后氏几近覆灭。"], "evaluation": "夏朝最危险的时期。" },
+    { "name": "少康", "title": "夏后", "reignStart": -1926, "reignEnd": -1905, "eraNames": [], "achievements": ["流亡中积聚力量，灭寒浞，恢复夏朝，史称「少康中兴」。"], "evaluation": "中兴之主，其复国故事成为后世励志典范。" },
+    { "name": "杼", "title": "夏后", "reignStart": -1905, "reignEnd": -1888, "eraNames": [], "achievements": ["发明甲与矛，征伐东夷，扩展夏朝势力。"], "evaluation": "夏朝中期有为之君。" },
+    { "name": "槐", "title": "夏后", "reignStart": -1888, "reignEnd": -1862, "eraNames": [], "achievements": ["九夷来朝，夏朝国势稳定。"], "evaluation": "守成时期。" },
+    { "name": "芒", "title": "夏后", "reignStart": -1862, "reignEnd": -1844, "eraNames": [], "achievements": ["举行沉祭黄河的仪式，强化王权神授。"], "evaluation": "礼制发展的时期。" },
+    { "name": "泄", "title": "夏后", "reignStart": -1844, "reignEnd": -1828, "eraNames": [], "achievements": ["继续对东夷施加影响。"], "evaluation": "史料有限。" },
+    { "name": "不降", "title": "夏后", "reignStart": -1828, "reignEnd": -1769, "eraNames": [], "achievements": ["在位长久，夏朝国力强盛。"], "evaluation": "夏朝中期的稳定期。" },
+    { "name": "扃", "title": "夏后", "reignStart": -1769, "reignEnd": -1748, "eraNames": [], "achievements": ["不降之弟，继位后维持稳定。"], "evaluation": "史料有限。" },
+    { "name": "廑", "title": "夏后", "reignStart": -1748, "reignEnd": -1727, "eraNames": [], "achievements": ["国力渐衰，诸侯离心。"], "evaluation": "夏朝衰落的开始。" },
+    { "name": "孔甲", "title": "夏后", "reignStart": -1727, "reignEnd": -1696, "eraNames": [], "achievements": ["好方术鬼神，荒淫无度，诸侯叛离。"], "evaluation": "传统视为夏朝衰败的关键君主。" },
+    { "name": "皋", "title": "夏后", "reignStart": -1696, "reignEnd": -1685, "eraNames": [], "achievements": ["史料极少。"], "evaluation": "过渡君主。" },
+    { "name": "发", "title": "夏后", "reignStart": -1685, "reignEnd": -1674, "eraNames": [], "achievements": ["史料极少。"], "evaluation": "过渡君主。" },
+    { "name": "桀", "title": "夏后", "reignStart": -1674, "reignEnd": -1600, "eraNames": [], "achievements": ["暴虐无道，被商汤在鸣条之战击败，夏朝灭亡。"], "evaluation": "中国历史上第一个被后世定型的「暴君」典型。", "events": [{ "year": -1600, "title": "鸣条之战", "note": "商汤击败夏桀，夏亡。" }] }
+  ]
+}

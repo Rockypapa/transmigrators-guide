@@ -1,0 +1,29 @@
+{
+  "id": "bellows",
+  "order": 17,
+  "title": "双动木风箱 · 纵剖",
+  "scale": "单位 cm · 纵剖示意",
+  "intro": "活塞在箱内往复，两侧进气阀交替打开，空气从出风嘴连续送出。箱体与活塞之间靠羽毛或麻布密封，风压才起得来；风嘴对准炉心，炉温能从 800℃ 推到 1200℃ 以上。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='368' x2='720' y2='368'/><rect class='td-p td-paper-fill' x='150' y='210' width='420' height='130'/><rect class='td-p td-paper-fill' x='300' y='222' width='24' height='106'/><rect class='td-p td-paper-fill' x='324' y='262' width='300' height='16'/><rect class='td-p td-paper-fill' x='606' y='248' width='18' height='44' rx='6'/><line class='td-t' x1='150' y1='230' x2='300' y2='230'/><line class='td-t' x1='324' y1='230' x2='570' y2='230'/><line class='td-t' x1='150' y1='320' x2='300' y2='320'/><line class='td-t' x1='324' y1='320' x2='570' y2='320'/><path class='td-p td-paper-fill' d='M300 226 L286 214 L286 238 Z'/><path class='td-p td-paper-fill' d='M324 316 L338 304 L338 328 Z'/><rect class='td-p td-paper-fill' x='168' y='268' width='18' height='26' rx='2'/><rect class='td-p td-paper-fill' x='534' y='268' width='18' height='26' rx='2'/><path class='td-p td-paper-fill' d='M150 270 L104 270 L104 290 L150 290 Z'/><path class='td-p td-paper-fill' d='M104 274 L84 274 L84 286 L104 286 Z'/><path class='td-w' d='M64 280 C 72 270 82 290 92 280'/><path class='td-w' d='M48 280 C 56 270 66 290 76 280'/><path class='td-t' d='M380 214 L380 190'/><path class='td-t' d='M380 214 L366 200'/><path class='td-t' d='M380 214 L394 200'/>",
+  "callouts": [
+    { "no": 1, "x": 170, "y": 250, "tx": 166, "ty": 166 },
+    { "no": 2, "x": 312, "y": 250, "tx": 312, "ty": 168 },
+    { "no": 3, "x": 470, "y": 270, "tx": 470, "ty": 166 },
+    { "no": 4, "x": 177, "y": 280, "tx": 240, "ty": 356 },
+    { "no": 5, "x": 94, "y": 280, "tx": 94, "ty": 344 },
+    { "no": 6, "x": 380, "y": 200, "tx": 440, "ty": 196 }
+  ],
+  "parts": [
+    { "no": 1, "name": "箱体", "spec": "木板拼合，内壁刨光，接缝用麻灰或蜂蜡密封" },
+    { "no": 2, "name": "活塞板", "spec": "厚 3–5 cm，四周羽毛或麻布密封" },
+    { "no": 3, "name": "拉杆", "spec": "硬木杆，行程 30–50 cm，操作 1–2 次/秒" },
+    { "no": 4, "name": "进气阀", "spec": "皮革或木片单向阀，左右各一，交替进气" },
+    { "no": 5, "name": "出风嘴", "spec": "陶管或铁管，对准炉心，接口用泥封" },
+    { "no": 6, "name": "风道", "spec": "箱内通道，截面变化要缓，减少涡流" }
+  ],
+  "notes": [
+    "风箱越大，风量越足，但一个人推不动；冶铁常用双人推拉。",
+    "出风嘴不能正对炉壁，否则风反弹，火不旺。"
+  ]
+}

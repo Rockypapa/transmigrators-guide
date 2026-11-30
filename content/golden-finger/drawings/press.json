@@ -1,0 +1,29 @@
+{
+  "id": "press",
+  "order": 9,
+  "title": "木榨 · 楔式压榨",
+  "scale": "单位 cm · 侧视/局部剖",
+  "intro": "把甘蔗或油料装进榨槽，两侧楔子越打越紧，压力从横向挤向料饼，汁液顺着槽底孔流到集汁桶。楔子角度要小、木料要干，否则打进去会弹回；回润复榨两三次，出汁率才能上七成。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='368' x2='720' y2='368'/><rect class='td-p td-paper-fill' x='120' y='340' width='540' height='24'/><rect class='td-p td-paper-fill' x='168' y='140' width='24' height='200'/><rect class='td-p td-paper-fill' x='548' y='140' width='24' height='200'/><rect class='td-p td-paper-fill' x='144' y='116' width='452' height='24'/><rect class='td-p td-soft' x='240' y='250' width='270' height='90'/><line class='td-t' x1='240' y1='270' x2='510' y2='270'/><line class='td-t' x1='240' y1='292' x2='510' y2='292'/><line class='td-t' x1='240' y1='314' x2='510' y2='314'/><circle class='td-p td-paper-fill' cx='274' cy='302' r='13'/><circle class='td-p td-paper-fill' cx='314' cy='302' r='13'/><circle class='td-p td-paper-fill' cx='354' cy='302' r='13'/><circle class='td-p td-paper-fill' cx='394' cy='302' r='13'/><circle class='td-p td-paper-fill' cx='434' cy='302' r='13'/><circle class='td-p td-paper-fill' cx='474' cy='302' r='13'/><path class='td-p td-paper-fill' d='M510 262 L548 250 L548 340 L510 340 Z'/><path class='td-p td-soft' d='M516 272 L540 264 L540 330 L516 336 Z'/><line class='td-p' x1='558' y1='232' x2='640' y2='178'/><path class='td-p td-paper-fill' d='M628 164 L654 178 L642 200 L618 186 Z'/><path class='td-p td-paper-fill' d='M226 340 L520 340 L560 360 L186 360 Z'/><path class='td-t' d='M250 344 L500 344'/><path class='td-p td-paper-fill' d='M600 330 L664 330 L654 360 L610 360 Z'/><path class='td-w' d='M560 352 L598 342'/>",
+  "callouts": [
+    { "no": 1, "x": 372, "y": 270, "tx": 300, "ty": 196 },
+    { "no": 2, "x": 532, "y": 300, "tx": 596, "ty": 260 },
+    { "no": 3, "x": 616, "y": 190, "tx": 682, "ty": 144 },
+    { "no": 4, "x": 380, "y": 348, "tx": 348, "ty": 404 },
+    { "no": 5, "x": 632, "y": 344, "tx": 690, "ty": 392 },
+    { "no": 6, "x": 180, "y": 240, "tx": 112, "ty": 214 }
+  ],
+  "parts": [
+    { "no": 1, "name": "榨槽", "spec": "整木挖槽或厚板拼箱，槽底钻排汁孔" },
+    { "no": 2, "name": "楔子", "spec": "硬木楔，锥度 1:8–1:10，成对打入" },
+    { "no": 3, "name": "撞杆", "spec": "重木槌，头部包铁，逐次加力" },
+    { "no": 4, "name": "出汁槽", "spec": "槽底向集汁口倾斜 3–5°" },
+    { "no": 5, "name": "集汁桶", "spec": "木桶或陶缸，上覆纱布过滤粗渣" },
+    { "no": 6, "name": "立柱与横梁", "spec": "承压构件，榫卯加木销，禁止用铁钉硬撑" }
+  ],
+  "notes": [
+    "甘蔗先破碎再装槽，料饼周围留 2–3 cm 排汁通道。",
+    "楔子不要一次打太深；分 3–4 轮逐渐加楔，出汁更匀。"
+  ]
+}

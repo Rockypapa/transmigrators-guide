@@ -1,0 +1,124 @@
+{
+  "id": "dongjin",
+  "monarchs": [
+    { "name": "司马睿", "title": "晋元帝", "polity": "东晋", "reignStart": 317, "reignEnd": 323, "achievements": ["南渡建康，建立东晋。", "依靠王导、王敦，形成「王与马，共天下」。"], "evaluation": "东晋开国皇帝，但皇权受制于门阀士族。" },
+    { "name": "司马绍", "title": "晋明帝", "polity": "东晋", "reignStart": 323, "reignEnd": 325, "achievements": ["平定王敦之乱，稳定东晋政局。", "在位短促但明察，史称有为之君。"], "evaluation": "东晋少有的强势皇帝。" },
+    { "name": "司马衍", "title": "晋成帝", "polity": "东晋", "reignStart": 325, "reignEnd": 342, "achievements": ["苏峻之乱中出奔，后平定。", "王导、庾亮辅政，门阀政治定型。"] },
+    { "name": "司马岳", "title": "晋康帝", "polity": "东晋", "reignStart": 342, "reignEnd": 344, "achievements": ["在位仅两年，庾冰、何充辅政。"] },
+    { "name": "司马聃", "title": "晋穆帝", "polity": "东晋", "reignStart": 344, "reignEnd": 361, "achievements": ["桓温北伐，灭成汉。", "东晋一度收复洛阳。"] },
+    { "name": "司马丕", "title": "晋哀帝", "polity": "东晋", "reignStart": 361, "reignEnd": 365, "achievements": ["桓温专权，东晋皇权进一步削弱。"] },
+    { "name": "司马奕", "title": "晋废帝", "polity": "东晋", "reignStart": 365, "reignEnd": 371, "achievements": ["被桓温废为海西公，东晋皇权跌至谷底。"], "evaluation": "桓温废立皇帝，门阀政治达到顶峰。" },
+    { "name": "司马昱", "title": "晋简文帝", "polity": "东晋", "reignStart": 371, "reignEnd": 372, "achievements": ["桓温所立，在位仅数月。"] },
+    { "name": "司马曜", "title": "晋孝武帝", "polity": "东晋", "reignStart": 372, "reignEnd": 396, "achievements": ["淝水之战击败前秦，东晋转危为安。", "谢安、谢玄主持朝政，门阀政治出现转机。", "晚年沉溺酒色，被宠妃所杀。"], "evaluation": "淝水之战的胜利者，但未能从根本上扭转东晋颓势。", "events": [{ "year": 383, "title": "淝水之战", "note": "东晋以少胜多，前秦大败。" }] },
+    { "name": "司马德宗", "title": "晋安帝", "polity": "东晋", "reignStart": 396, "reignEnd": 418, "achievements": ["孙恩、卢循起义，桓玄篡位。", "刘裕起兵讨平桓玄，东晋名存实亡。"] },
+    { "name": "司马德文", "title": "晋恭帝", "polity": "东晋", "reignStart": 418, "reignEnd": 420, "achievements": ["禅位于刘裕，东晋灭亡。"], "evaluation": "东晋末代皇帝，门阀政治让位于寒门武将。" },
+
+    { "name": "李特", "title": "成汉始祖", "polity": "成汉", "reignStart": 303, "reignEnd": 304, "achievements": ["率流民起义，攻占成都周边。", "战死，其子李雄继续建国。"], "note": "李特未称帝，追尊为始祖。" },
+    { "name": "李雄", "title": "成汉武帝", "polity": "成汉", "reignStart": 304, "reignEnd": 334, "achievements": ["304 年称成都王，306 年称帝，国号成。", "轻徭薄赋，蜀地相对安定。", "成汉是十六国中最早建立的政权之一。"], "evaluation": "成汉开国君主，其宽简政策使蜀地得以休养。" },
+    { "name": "李班", "title": "成汉哀帝", "polity": "成汉", "reignStart": 334, "reignEnd": 334, "note": "李雄之侄，在位仅数月，被李期所杀。" },
+    { "name": "李期", "title": "成汉废帝", "polity": "成汉", "reignStart": 334, "reignEnd": 338, "note": "杀李班自立，后被李寿废黜。" },
+    { "name": "李寿", "title": "成汉昭文帝", "polity": "成汉", "reignStart": 338, "reignEnd": 343, "achievements": ["废李期自立，改国号为汉。", "大兴土木，成汉国力损耗。"], "evaluation": "成汉由盛转衰的君主。" },
+    { "name": "李势", "title": "成汉末帝", "polity": "成汉", "reignStart": 343, "reignEnd": 347, "achievements": ["347 年桓温伐蜀，李势降，成汉亡。"], "evaluation": "成汉末代君主，十六国中最早灭亡的政权之一。" },
+
+    { "name": "刘渊", "title": "汉光文帝", "polity": "汉赵（前赵）", "reignStart": 304, "reignEnd": 310, "achievements": ["304 年称汉王，建立汉赵政权。", "以匈奴贵族身份起兵，揭开十六国序幕。", "308 年称帝，定都平阳。"], "evaluation": "十六国第一位开国君主，其政权开启北方长期分裂。" },
+    { "name": "刘和", "title": "汉废帝", "polity": "汉赵（前赵）", "reignStart": 310, "reignEnd": 310, "note": "刘渊之子，即位后与弟刘聪争位，被杀。" },
+    { "name": "刘聪", "title": "汉昭武帝", "polity": "汉赵（前赵）", "reignStart": 310, "reignEnd": 318, "achievements": ["派刘曜、石勒攻破洛阳、长安，俘晋怀帝、晋愍帝，西晋灭亡。", "汉赵疆域达到极盛。", "晚年荒淫，政事混乱。"], "evaluation": "灭亡西晋的君主，但未能建立稳定统治。", "events": [{ "year": 311, "title": "永嘉之乱", "note": "汉赵军攻破洛阳，俘晋怀帝。" }, { "year": 316, "title": "西晋灭亡", "note": "刘曜攻破长安，晋愍帝降。" }] },
+    { "name": "刘粲", "title": "汉隐帝", "polity": "汉赵（前赵）", "reignStart": 318, "reignEnd": 318, "note": "刘聪之子，即位后不久被靳准所杀。" },
+    { "name": "刘曜", "title": "前赵昭文帝", "polity": "汉赵（前赵）", "reignStart": 318, "reignEnd": 329, "achievements": ["平定靳准之乱，迁都长安，改国号为赵。", "与前凉、后赵争雄。", "洛阳之战被石勒击败俘杀，前赵亡。"], "evaluation": "前赵末代君主，其败亡标志汉赵政权的终结。" },
+
+    { "name": "石勒", "title": "后赵明帝", "polity": "后赵", "reignStart": 319, "reignEnd": 333, "achievements": ["319 年称赵王，建立后赵。", "329 年灭前赵，统一北方大部分地区。", "出身羯族奴隶，是十六国最传奇的开国君主之一。", "重视儒学，定租调制度。"], "evaluation": "后赵开国君主，从奴隶到皇帝，堪称十六国第一枭雄。", "officials": [{ "name": "张宾", "role": "谋主", "note": "石勒的首席谋士，助其定北方。" }], "events": [{ "year": 329, "title": "灭前赵", "note": "洛阳之战俘刘曜，后赵统一北方。" }] },
+    { "name": "石弘", "title": "后赵废帝", "polity": "后赵", "reignStart": 333, "reignEnd": 334, "note": "石勒之子，被石虎废杀。" },
+    { "name": "石虎", "title": "后赵武帝", "polity": "后赵", "reignStart": 334, "reignEnd": 349, "achievements": ["弑君夺位，后赵进入暴政时期。", "大兴土木，征发无度，民不聊生。", "军事上保持后赵强盛，但统治基础严重削弱。"], "evaluation": "以残暴奢侈著称，其统治激化了后赵内部矛盾。" },
+    { "name": "石世", "title": "后赵谯王", "polity": "后赵", "reignStart": 349, "reignEnd": 349, "note": "石虎幼子，即位后被石遵所杀。" },
+    { "name": "石遵", "title": "后赵彭城王", "polity": "后赵", "reignStart": 349, "reignEnd": 349, "note": "杀石世自立，不久被石鉴所杀。" },
+    { "name": "石鉴", "title": "后赵义阳王", "polity": "后赵", "reignStart": 349, "reignEnd": 350, "note": "杀石遵自立，后为冉闵所杀。" },
+    { "name": "石祗", "title": "后赵新兴王", "polity": "后赵", "reignStart": 350, "reignEnd": 351, "achievements": ["冉闵灭后赵后，石祗在襄国称帝。", "351 年被部将所杀，后赵彻底灭亡。"], "evaluation": "后赵残余势力的最后挣扎。" },
+
+    { "name": "张轨", "title": "前凉武王", "polity": "前凉", "reignStart": 301, "reignEnd": 314, "achievements": ["出任凉州刺史，保据河西。", "兴办学校，安置流民，河西相对安定。", "前凉政权的奠基者。"], "evaluation": "十六国乱世中少有的保境安民者。" },
+    { "name": "张寔", "title": "前凉昭王", "polity": "前凉", "reignStart": 314, "reignEnd": 320, "achievements": ["继承父业，继续经营河西。", "对东晋称臣，保持正统名分。"], "note": "前凉君主多称凉王或刺史，未正式称帝。" },
+    { "name": "张茂", "title": "前凉成王", "polity": "前凉", "reignStart": 320, "reignEnd": 324, "achievements": ["修建姑臧城，巩固河西防御。"] },
+    { "name": "张骏", "title": "前凉文王", "polity": "前凉", "reignStart": 324, "reignEnd": 346, "achievements": ["前凉疆域达到极盛，控制西域部分通道。", "发展经济，河西成为北方文化中心之一。"], "evaluation": "前凉最强盛的君主。" },
+    { "name": "张重华", "title": "前凉桓王", "polity": "前凉", "reignStart": 346, "reignEnd": 353, "achievements": ["击败后赵进攻，保住河西。", "前凉在乱世中维持稳定。"], "note": "张重华以后前凉陷入内乱。" },
+    { "name": "张耀灵", "title": "前凉哀王", "polity": "前凉", "reignStart": 353, "reignEnd": 353, "note": "年幼即位，被张祚废杀。" },
+    { "name": "张祚", "title": "前凉威王", "polity": "前凉", "reignStart": 353, "reignEnd": 355, "achievements": ["废张耀灵自立，前凉内乱。", "被国人所杀。"], "evaluation": "前凉由盛转衰的关键人物。" },
+    { "name": "张玄靓", "title": "前凉冲王", "polity": "前凉", "reignStart": 355, "reignEnd": 363, "note": "年幼即位，权臣专权。" },
+    { "name": "张天锡", "title": "前凉悼公", "polity": "前凉", "reignStart": 363, "reignEnd": 376, "achievements": ["376 年前秦苻坚伐凉，张天锡降，前凉亡。"], "evaluation": "前凉末代君主，河西割据结束。" },
+
+    { "name": "吕光", "title": "后凉懿武帝", "polity": "后凉", "reignStart": 386, "reignEnd": 399, "achievements": ["征西域归来，割据凉州，建立后凉。", "后凉一度控制河西走廊。", "晚年信谗，诸子争位。"], "evaluation": "后凉开国君主，其政权在河西昙花一现。" },
+    { "name": "吕绍", "title": "后凉隐王", "polity": "后凉", "reignStart": 399, "reignEnd": 399, "note": "吕光之子，即位后不久被吕纂所杀。" },
+    { "name": "吕纂", "title": "后凉灵帝", "polity": "后凉", "reignStart": 399, "reignEnd": 401, "note": "杀吕绍自立，后被吕隆所杀。" },
+    { "name": "吕隆", "title": "后凉末帝", "polity": "后凉", "reignStart": 401, "reignEnd": 403, "achievements": ["后凉为后秦所灭，吕隆降。"], "evaluation": "后凉末代君主，河西割据政权更替频繁。" },
+
+    { "name": "秃发乌孤", "title": "南凉武王", "polity": "南凉", "reignStart": 397, "reignEnd": 399, "achievements": ["建立南凉，定都乐都。", "河西鲜卑秃发部的领袖。"], "evaluation": "南凉开国君主。" },
+    { "name": "秃发利鹿孤", "title": "南凉康王", "polity": "南凉", "reignStart": 399, "reignEnd": 402, "achievements": ["迁都西平，南凉势力扩张。", "与北凉、后凉争雄。"] },
+    { "name": "秃发傉檀", "title": "南凉景王", "polity": "南凉", "reignStart": 402, "reignEnd": 414, "achievements": ["南凉与西秦、北凉长期交战。", "414 年南凉为西秦所灭，傉檀降。"], "evaluation": "南凉末代君主，河西小国在夹缝中灭亡。" },
+
+    { "name": "段业", "title": "北凉建康公", "polity": "北凉", "reignStart": 397, "reignEnd": 401, "achievements": ["被沮渠蒙逊等拥立，建立北凉。", "后与蒙逊冲突，被蒙逊所杀。"], "evaluation": "北凉政权的名义开国者。" },
+    { "name": "沮渠蒙逊", "title": "北凉武宣王", "polity": "北凉", "reignStart": 401, "reignEnd": 433, "achievements": ["杀段业自立，统一河西走廊。", "北凉与南朝、西域通好，文化繁荣。", "统治河西三十余年，政局相对稳定。"], "evaluation": "十六国后期河西最强的君主之一。" },
+    { "name": "沮渠牧犍", "title": "北凉哀王", "polity": "北凉", "reignStart": 433, "reignEnd": 439, "achievements": ["439 年北魏太武帝攻破姑臧，牧犍降，北凉亡。"], "evaluation": "北凉末代君主，北魏统一北方的最后一步。" },
+
+    { "name": "李暠", "title": "西凉武昭王", "polity": "西凉", "reignStart": 400, "reignEnd": 417, "achievements": ["建立西凉，定都敦煌。", "重视文教，西凉成为河西文化重镇。", "唐朝皇室追尊其为先祖。"], "evaluation": "西凉开国君主，其家族后来建立唐朝。" },
+    { "name": "李歆", "title": "西凉后主", "polity": "西凉", "reignStart": 417, "reignEnd": 420, "achievements": ["与北凉交战，兵败被杀。"], "note": "李歆败死后，其弟李恂据敦煌。" },
+    { "name": "李恂", "title": "西凉敦煌公", "polity": "西凉", "reignStart": 420, "reignEnd": 421, "achievements": ["据敦煌抵抗北凉，421 年城破自杀，西凉亡。"], "evaluation": "西凉末代君主。" },
+
+    { "name": "慕容廆", "title": "前燕武宣帝", "polity": "前燕", "reignStart": 307, "reignEnd": 333, "achievements": ["统一辽东鲜卑诸部，接受东晋封号。", "招纳流亡士人，前燕制度初立。"], "evaluation": "前燕政权的奠基者。" },
+    { "name": "慕容皝", "title": "前燕文明帝", "polity": "前燕", "reignStart": 333, "reignEnd": 348, "achievements": ["337 年称燕王，建立前燕。", "击败后赵、宇文部，统一辽东。", "定都龙城，前燕成为东北强权。"], "evaluation": "前燕开国君主，慕容氏崛起的关键人物。" },
+    { "name": "慕容儁", "title": "前燕景昭帝", "polity": "前燕", "reignStart": 348, "reignEnd": 360, "achievements": ["352 年称帝，迁都邺城。", "灭冉魏，入主中原。", "前燕与东晋、前秦三分天下。"], "evaluation": "前燕进入中原的君主，慕容鲜卑的鼎盛期。" },
+    { "name": "慕容暐", "title": "前燕幽帝", "polity": "前燕", "reignStart": 360, "reignEnd": 370, "achievements": ["370 年前秦苻坚伐燕，慕容暐被俘，前燕亡。"], "evaluation": "前燕末代君主，其亡国为前秦统一北方铺路。" },
+
+    { "name": "冉闵", "title": "冉魏武悼天王", "polity": "冉魏", "reignStart": 350, "reignEnd": 352, "achievements": ["灭后赵，建立冉魏。", "颁布「杀胡令」，民族冲突激化。", "352 年被前燕慕容恪击败俘杀。"], "evaluation": "十六国时期最具争议的人物之一，其政策造成巨大伤亡。", "note": "冉魏通常不计入十六国，但为同期重要政权。" },
+
+    { "name": "慕容垂", "title": "后燕成武帝", "polity": "后燕", "reignStart": 384, "reignEnd": 396, "achievements": ["前燕宗室，前秦淝水之战后复国，建立后燕。", "定都中山，后燕成为北方强权。", "参合陂之战败于北魏，后燕由盛转衰。"], "evaluation": "慕容氏最后的雄主，其复国一度重振燕室。", "events": [{ "year": 395, "title": "参合陂之战", "note": "北魏拓跋珪大败后燕军。" }] },
+    { "name": "慕容宝", "title": "后燕惠愍帝", "polity": "后燕", "reignStart": 396, "reignEnd": 398, "achievements": ["参合陂惨败后即位，后燕失去河北。", "被北魏追击，退保龙城。"], "evaluation": "后燕由盛转衰的君主。" },
+    { "name": "慕容详", "title": "后燕开封公", "polity": "后燕", "reignStart": 398, "reignEnd": 398, "note": "中山城破后短暂称帝，被慕容麟所杀。" },
+    { "name": "慕容麟", "title": "后燕赵王", "polity": "后燕", "reignStart": 398, "reignEnd": 398, "note": "杀慕容详自立，不久被北魏击败出奔，后被慕容德所杀。" },
+    { "name": "慕容盛", "title": "后燕昭武帝", "polity": "后燕", "reignStart": 398, "reignEnd": 401, "achievements": ["平定后燕内乱，一度稳住局势。", "后被部下所杀。"], "note": "慕容宝之子。" },
+    { "name": "慕容熙", "title": "后燕昭文帝", "polity": "后燕", "reignStart": 401, "reignEnd": 407, "achievements": ["荒淫奢侈，大兴土木。", "407 年被慕容云所杀，后燕亡。"], "evaluation": "后燕末代君主，其暴政导致政权覆灭。" },
+
+    { "name": "慕容德", "title": "南燕献武帝", "polity": "南燕", "reignStart": 398, "reignEnd": 405, "achievements": ["后燕分裂后建立南燕，定都广固。", "南燕据有山东，与东晋、北魏对峙。"], "evaluation": "南燕开国君主，慕容氏在山东的最后据点。" },
+    { "name": "慕容超", "title": "南燕末帝", "polity": "南燕", "reignStart": 405, "reignEnd": 410, "achievements": ["410 年刘裕北伐，南燕灭亡，慕容超被俘杀。"], "evaluation": "南燕末代君主，刘裕北伐的第一个战果。" },
+
+    { "name": "高云", "title": "北燕惠懿帝", "polity": "北燕", "reignStart": 407, "reignEnd": 409, "achievements": ["杀慕容熙后称帝，建立北燕。", "被宠臣所杀。"], "note": "高云即慕容云，后燕末帝与北燕开国之君身份重叠。", "evaluation": "北燕开国君主，政权过渡的关键人物。" },
+    { "name": "冯跋", "title": "北燕文成帝", "polity": "北燕", "reignStart": 409, "reignEnd": 430, "achievements": ["平定北燕内乱，稳定政权。", "轻徭薄赋，发展辽东经济。", "北燕在乱世中维持二十余年。"], "evaluation": "北燕最有作为的君主。" },
+    { "name": "冯弘", "title": "北燕昭成帝", "polity": "北燕", "reignStart": 430, "reignEnd": 436, "achievements": ["436 年北魏攻破龙城，冯弘奔高句丽，北燕亡。"], "evaluation": "北燕末代君主，鲜卑慕容氏与冯氏的燕国终结。" },
+
+    { "name": "苻洪", "title": "前秦惠武帝", "polity": "前秦", "reignStart": 350, "reignEnd": 350, "achievements": ["氐族首领，称三秦王，为前秦奠基。", "被部将毒杀。"], "note": "苻洪未正式称帝，追尊为惠武帝。" },
+    { "name": "苻健", "title": "前秦景明帝", "polity": "前秦", "reignStart": 351, "reignEnd": 355, "achievements": ["351 年称帝，建立前秦，定都长安。", "平定关中，与东晋对峙。"], "evaluation": "前秦开国君主。" },
+    { "name": "苻生", "title": "前秦厉王", "polity": "前秦", "reignStart": 355, "reignEnd": 357, "achievements": ["暴虐无道，滥杀大臣。", "被苻坚所杀。"], "evaluation": "以残暴著称，其死为苻坚改革扫清道路。" },
+    { "name": "苻坚", "title": "前秦宣昭帝", "polity": "前秦", "reignStart": 357, "reignEnd": 385, "achievements": ["任用王猛，整顿吏治，前秦国力强盛。", "统一北方，疆域东至海、西至西域。", "淝水之战大败，前秦迅速瓦解。", "宽待降附各族，但未能消化内部矛盾。"], "evaluation": "十六国最接近统一北方的君主，淝水之败使其功业尽毁。", "officials": [{ "name": "王猛", "role": "丞相", "note": "辅佐苻坚改革，号称「功盖诸葛第一人」。" }, { "name": "慕容垂", "role": "冠军将军", "note": "前燕降将，淝水之战后复国。" }], "events": [{ "year": 376, "title": "统一北方", "note": "前秦灭前凉、代国，统一北方。" }, { "year": 383, "title": "淝水之战", "note": "前秦大军败于东晋，北方重新分裂。" }] },
+    { "name": "苻丕", "title": "前秦哀平帝", "polity": "前秦", "reignStart": 385, "reignEnd": 386, "achievements": ["淝水之战后在晋阳称帝。", "与慕容垂、姚苌交战，兵败被杀。"] },
+    { "name": "苻登", "title": "前秦高帝", "polity": "前秦", "reignStart": 386, "reignEnd": 394, "achievements": ["据陇右抵抗后秦，与姚苌长期交战。", "394 年被后秦击败杀死。"], "evaluation": "前秦残余势力的最后抵抗。" },
+    { "name": "苻崇", "title": "前秦末帝", "polity": "前秦", "reignStart": 394, "reignEnd": 394, "note": "苻登之子，即位后不久被西秦所杀，前秦亡。" },
+
+    { "name": "姚苌", "title": "后秦武昭帝", "polity": "后秦", "reignStart": 384, "reignEnd": 393, "achievements": ["羌族首领，淝水之战后起兵，杀苻坚。", "建立后秦，定都长安。", "与苻登长期交战。"], "evaluation": "后秦开国君主，其杀苻坚引发关中长期战乱。" },
+    { "name": "姚兴", "title": "后秦文桓帝", "polity": "后秦", "reignStart": 394, "reignEnd": 416, "achievements": ["灭前秦，后秦成为关中强权。", "崇信佛教，迎鸠摩罗什入长安译经。", "后秦文化兴盛，但军事上受北魏压制。"], "evaluation": "十六国后期最有文化建树的君主之一，鸠摩罗什译经影响深远。", "officials": [{ "name": "鸠摩罗什", "role": "国师", "note": "在长安主持译经，奠定中国佛教义学基础。" }] },
+    { "name": "姚泓", "title": "后秦末帝", "polity": "后秦", "reignStart": 416, "reignEnd": 417, "achievements": ["417 年刘裕北伐，后秦灭亡，姚泓被俘。"], "evaluation": "后秦末代君主，刘裕北伐的第二个战果。" },
+
+    { "name": "乞伏国仁", "title": "西秦宣烈王", "polity": "西秦", "reignStart": 385, "reignEnd": 388, "achievements": ["建立西秦，据陇西。", "鲜卑乞伏部首领。"], "evaluation": "西秦开国君主。" },
+    { "name": "乞伏乾归", "title": "西秦武元王", "polity": "西秦", "reignStart": 388, "reignEnd": 412, "achievements": ["西秦一度附前秦、后秦，后在金城复国。", "与后秦、南凉、吐谷浑交战。"], "note": "乞伏乾归在位期间曾降后秦，后复国。" },
+    { "name": "乞伏炽磐", "title": "西秦文昭王", "polity": "西秦", "reignStart": 412, "reignEnd": 428, "achievements": ["灭南凉，西秦势力达到极盛。", "据有陇右、河西部分地区。"], "evaluation": "西秦最强盛的君主。" },
+    { "name": "乞伏暮末", "title": "西秦末主", "polity": "西秦", "reignStart": 428, "reignEnd": 431, "achievements": ["431 年西秦为胡夏所灭，暮末降。"], "evaluation": "西秦末代君主。" },
+
+    { "name": "赫连勃勃", "title": "胡夏武烈帝", "polity": "胡夏", "reignStart": 407, "reignEnd": 425, "achievements": ["建立胡夏，自称大夏天王。", "修筑统万城，城墙坚硬著称。", "攻占长安，胡夏成为关中强权。", "以残暴著称，杀人如麻。"], "evaluation": "十六国后期最强悍的军事领袖之一，统万城是其留下的标志性遗产。" },
+    { "name": "赫连昌", "title": "胡夏废帝", "polity": "胡夏", "reignStart": 425, "reignEnd": 428, "achievements": ["北魏攻统万城，赫连昌败走，后被俘。"], "note": "赫连勃勃之子。" },
+    { "name": "赫连定", "title": "胡夏末帝", "polity": "胡夏", "reignStart": 428, "reignEnd": 431, "achievements": ["据平凉抵抗北魏，灭西秦。", "431 年被吐谷浑俘获，胡夏亡。"], "evaluation": "胡夏末代君主，十六国时代的尾声。" },
+
+    { "name": "慕容泓", "title": "西燕济北王", "polity": "西燕", "reignStart": 384, "reignEnd": 384, "achievements": ["前燕宗室，淝水之战后起兵反前秦。", "建立西燕。"], "note": "西燕一般不列入十六国，但为同期重要政权。" },
+    { "name": "慕容冲", "title": "西燕威帝", "polity": "西燕", "reignStart": 384, "reignEnd": 386, "achievements": ["攻入长安，前秦苻坚出奔。", "西燕一度据有关中。"] },
+    { "name": "段随", "title": "西燕燕王", "polity": "西燕", "reignStart": 386, "reignEnd": 386, "note": "被慕容永等拥立，同年被杀。" },
+    { "name": "慕容顗", "title": "西燕燕王", "polity": "西燕", "reignStart": 386, "reignEnd": 386, "note": "短暂在位。" },
+    { "name": "慕容瑶", "title": "西燕燕王", "polity": "西燕", "reignStart": 386, "reignEnd": 386, "note": "短暂在位。" },
+    { "name": "慕容忠", "title": "西燕燕王", "polity": "西燕", "reignStart": 386, "reignEnd": 386, "note": "短暂在位。" },
+    { "name": "慕容永", "title": "西燕河东王", "polity": "西燕", "reignStart": 386, "reignEnd": 394, "achievements": ["据长子，西燕政局稳定。", "394 年被后燕慕容垂所灭。"], "evaluation": "西燕末代君主，慕容氏内斗的牺牲品。" },
+
+    { "name": "拓跋猗卢", "title": "代王", "polity": "代国", "reignStart": 315, "reignEnd": 316, "achievements": ["受西晋封为代王，建立代国。", "拓跋鲜卑在代北崛起。"], "note": "代国为北魏前身，世系有异说。" },
+    { "name": "拓跋普根", "title": "代王", "polity": "代国", "reignStart": 316, "reignEnd": 316, "note": "猗卢死后短暂在位。" },
+    { "name": "拓跋郁律", "title": "代王", "polity": "代国", "reignStart": 316, "reignEnd": 321, "achievements": ["代国势力扩张，与后赵、前燕争衡。"] },
+    { "name": "拓跋贺傉", "title": "代王", "polity": "代国", "reignStart": 321, "reignEnd": 325, "note": "代国进入母后临朝时期。" },
+    { "name": "拓跋纥那", "title": "代王", "polity": "代国", "reignStart": 325, "reignEnd": 329, "note": "第一次在位。" },
+    { "name": "拓跋翳槐", "title": "代王", "polity": "代国", "reignStart": 329, "reignEnd": 335, "note": "第一次在位。" },
+    { "name": "拓跋纥那", "title": "代王", "polity": "代国", "reignStart": 335, "reignEnd": 337, "note": "复位。" },
+    { "name": "拓跋翳槐", "title": "代王", "polity": "代国", "reignStart": 337, "reignEnd": 338, "note": "复位。" },
+    { "name": "拓跋什翼犍", "title": "代王", "polity": "代国", "reignStart": 338, "reignEnd": 376, "achievements": ["代国建立制度，设百官，定刑法。", "376 年被前秦苻坚所灭。"], "evaluation": "代国最有作为的君主，为北魏建国奠定基础。" }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "id": "aztec",
+  "monarchs": [
+    {
+      "name": "阿卡马皮奇特利",
+      "title": "特拉托阿尼",
+      "reignStart": 1376,
+      "reignEnd": 1395,
+      "eraNames": [],
+      "achievements": ["墨西加人第一位正式统治者，建立特诺奇蒂特兰的王朝。", "扩张城市与祭祀中心。"],
+      "evaluation": "阿兹特克王权的奠基者。",
+      "events": [{ "year": 1376, "title": "即位", "note": "墨西加人开始确立世袭统治。" }]
+    },
+    {
+      "name": "维茨利维特尔",
+      "title": "特拉托阿尼",
+      "reignStart": 1395,
+      "reignEnd": 1417,
+      "eraNames": [],
+      "achievements": ["对外扩张，击败邻近城邦。", "强化军事贵族地位。"],
+      "evaluation": "阿兹特克早期扩张的重要君主。"
+    },
+    {
+      "name": "奇马尔波波卡",
+      "title": "特拉托阿尼",
+      "reignStart": 1417,
+      "reignEnd": 1427,
+      "eraNames": [],
+      "achievements": ["继续扩张，但被特帕内克人击败并杀死。"],
+      "evaluation": "阿兹特克臣服于特帕内克的时期。"
+    },
+    {
+      "name": "伊茨科阿特尔",
+      "title": "特拉托阿尼",
+      "reignStart": 1427,
+      "reignEnd": 1440,
+      "eraNames": [],
+      "achievements": ["联合特斯科科与特拉科潘，击败特帕内克，建立三城同盟。", "阿兹特克帝国由此形成。"],
+      "evaluation": "阿兹特克帝国的真正建立者。",
+      "events": [{ "year": 1428, "title": "三城同盟", "note": "击败特帕内克，阿兹特克崛起。" }]
+    },
+    {
+      "name": "蒙特苏马一世",
+      "title": "特拉托阿尼",
+      "reignStart": 1440,
+      "reignEnd": 1469,
+      "eraNames": [],
+      "achievements": ["大规模扩张，控制墨西哥谷地与周边。", "改革宗教与贡赋制度，强化中央权力。"],
+      "evaluation": "阿兹特克帝国的主要建构者之一。"
+    },
+    {
+      "name": "阿沙亚卡特尔",
+      "title": "特拉托阿尼",
+      "reignStart": 1469,
+      "reignEnd": 1481,
+      "eraNames": [],
+      "achievements": ["继续扩张，但遭遇多次军事失败。", "加强贡赋征收。"],
+      "evaluation": "扩张受挫的君主。"
+    },
+    {
+      "name": "蒂索克",
+      "title": "特拉托阿尼",
+      "reignStart": 1481,
+      "reignEnd": 1486,
+      "eraNames": [],
+      "achievements": ["扩大帝国疆域，修建大神庙。", "统治残暴，引发贵族不满，被毒杀（一说）。"],
+      "evaluation": "军事有功而政治失败的君主。"
+    },
+    {
+      "name": "阿维索特尔",
+      "title": "特拉托阿尼",
+      "reignStart": 1486,
+      "reignEnd": 1502,
+      "eraNames": [],
+      "achievements": ["帝国疆域达到最大。", "改革行政与贡赋，强化中央集权。"],
+      "evaluation": "阿兹特克最后的强势君主之一。"
+    },
+    {
+      "name": "蒙特苏马二世",
+      "title": "特拉托阿尼",
+      "reignStart": 1502,
+      "reignEnd": 1520,
+      "eraNames": [],
+      "achievements": ["在位期间帝国达到鼎盛。", "1519 年科尔特斯抵达，蒙特苏马被俘，1520 年死于混乱中。"],
+      "evaluation": "阿兹特克末代强势君主，其犹豫与误判加速帝国灭亡。",
+      "events": [{ "year": 1519, "title": "科尔特斯抵达", "note": "西班牙人进入特诺奇蒂特兰。" }]
+    },
+    {
+      "name": "库伊特拉瓦克",
+      "title": "特拉托阿尼",
+      "reignStart": 1520,
+      "reignEnd": 1520,
+      "eraNames": [],
+      "achievements": ["蒙特苏马二世之弟，领导反抗西班牙人。", "在位仅八十天，死于天花。"],
+      "evaluation": "短暂而英勇的抵抗者。"
+    },
+    {
+      "name": "夸乌特莫克",
+      "title": "特拉托阿尼",
+      "reignStart": 1520,
+      "reignEnd": 1521,
+      "eraNames": [],
+      "achievements": ["阿兹特克末代君主，领导特诺奇蒂特兰保卫战。", "1521 年城破被俘，1525 年被西班牙人处死。"],
+      "evaluation": "阿兹特克抵抗的象征，被墨西哥视为民族英雄。",
+      "events": [{ "year": 1521, "title": "特诺奇蒂特兰陷落", "note": "阿兹特克帝国灭亡。" }]
+    }
+  ]
+}

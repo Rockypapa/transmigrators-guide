@@ -1,0 +1,29 @@
+{
+  "id": "water-frame",
+  "order": 41,
+  "title": "水力纺纱机 · 罗拉牵伸",
+  "scale": "单位 cm · 侧视示意",
+  "intro": "四对罗拉逐级加速，把粗纱抽细；水轮经传动轴驱动全部罗拉与锭子。牵伸比与罗拉转速按纱支调，车间湿度 50–60% 才不会断头。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='368' x2='720' y2='368'/><circle class='td-p' cx='130' cy='270' r='76'/><circle class='td-t' cx='130' cy='270' r='62'/><circle class='td-p td-paper-fill' cx='130' cy='270' r='10'/><line class='td-t' x1='130' y1='208' x2='130' y2='332'/><line class='td-t' x1='68' y1='270' x2='192' y2='270'/><line class='td-p' x1='206' y1='270' x2='620' y2='270'/><rect class='td-p td-paper-fill' x='240' y='180' width='20' height='100'/><rect class='td-p td-paper-fill' x='560' y='180' width='20' height='100'/><rect class='td-p td-paper-fill' x='236' y='176' width='348' height='14'/><line class='td-p' x1='300' y1='190' x2='520' y2='150'/><line class='td-t' x1='300' y1='202' x2='520' y2='162'/><circle class='td-p td-paper-fill' cx='310' cy='198' r='9'/><circle class='td-p td-paper-fill' cx='360' cy='190' r='9'/><circle class='td-p td-paper-fill' cx='410' cy='182' r='9'/><circle class='td-p td-paper-fill' cx='460' cy='174' r='9'/><circle class='td-p td-paper-fill' cx='510' cy='166' r='9'/><circle class='td-p td-paper-fill' cx='310' cy='218' r='9'/><circle class='td-p td-paper-fill' cx='360' cy='210' r='9'/><circle class='td-p td-paper-fill' cx='410' cy='202' r='9'/><circle class='td-p td-paper-fill' cx='460' cy='194' r='9'/><circle class='td-p td-paper-fill' cx='510' cy='186' r='9'/><line class='td-p' x1='530' y1='150' x2='620' y2='150'/><line class='td-p' x1='530' y1='186' x2='620' y2='186'/><circle class='td-p td-paper-fill' cx='540' cy='150' r='8'/><circle class='td-p td-paper-fill' cx='580' cy='150' r='8'/><circle class='td-p td-paper-fill' cx='620' cy='150' r='8'/><line class='td-p' x1='540' y1='150' x2='540' y2='128'/><line class='td-p' x1='580' y1='150' x2='580' y2='128'/><line class='td-p' x1='620' y1='150' x2='620' y2='128'/><circle class='td-p td-paper-fill' cx='540' cy='124' r='5'/><circle class='td-p td-paper-fill' cx='580' cy='124' r='5'/><circle class='td-p td-paper-fill' cx='620' cy='124' r='5'/><line class='td-w' x1='310' y1='198' x2='510' y2='166'/><line class='td-w' x1='310' y1='218' x2='510' y2='186'/><line class='td-w' x1='510' y1='166' x2='540' y2='124'/>",
+  "callouts": [
+    { "no": 1, "x": 130, "y": 270, "tx": 70, "ty": 200 },
+    { "no": 2, "x": 300, "y": 270, "tx": 300, "ty": 330 },
+    { "no": 3, "x": 410, "y": 196, "tx": 410, "ty": 110 },
+    { "no": 4, "x": 580, "y": 124, "tx": 640, "ty": 90 },
+    { "no": 5, "x": 246, "y": 230, "tx": 190, "ty": 310 },
+    { "no": 6, "x": 460, "y": 190, "tx": 500, "ty": 260 }
+  ],
+  "parts": [
+    { "no": 1, "name": "水轮", "spec": "直径 3–5 m，功率 1–5 kW，经轴传动" },
+    { "no": 2, "name": "传动轴", "spec": "铁轴或硬木轴，皮带/齿轮分配到各机" },
+    { "no": 3, "name": "罗拉", "spec": "四对，逐级增速，牵伸比按纱支调" },
+    { "no": 4, "name": "锭子", "spec": "水轮驱动加捻，转速与罗拉匹配" },
+    { "no": 5, "name": "机架", "spec": "铸铁或硬木，刚性决定罗拉是否跳动" },
+    { "no": 6, "name": "牵伸区", "spec": "罗拉隔距略大于纤维长度，避免拉断" }
+  ],
+  "notes": [
+    "罗拉表面要光滑无毛刺，否则挂纤维、断头率飙升。",
+    "车间湿度低于 40% 时纤维飞散，可用地面洒水增湿。"
+  ]
+}

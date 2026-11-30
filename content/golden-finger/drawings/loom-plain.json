@@ -1,0 +1,29 @@
+{
+  "id": "loom-plain",
+  "order": 14,
+  "title": "平纹织机 · 侧视结构",
+  "scale": "单位 cm · 侧视示意",
+  "intro": "经线从经轴放出，穿过两片综的综眼，再穿过筘；踏杆让两片综上下交换，形成梭口，梭子带纬线穿过，筘把纬线打紧。平纹是最基础的组织，学会它，其他组织都是在这个骨架上加综。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='368' x2='720' y2='368'/><rect class='td-p td-paper-fill' x='190' y='120' width='18' height='240'/><rect class='td-p td-paper-fill' x='560' y='120' width='18' height='240'/><rect class='td-p td-paper-fill' x='188' y='116' width='392' height='16'/><rect class='td-p td-paper-fill' x='188' y='352' width='392' height='14'/><circle class='td-p td-paper-fill' cx='224' cy='320' r='18'/><circle class='td-t' cx='224' cy='320' r='7'/><circle class='td-p td-paper-fill' cx='246' cy='196' r='10'/><circle class='td-t' cx='246' cy='196' r='4'/><circle class='td-p td-paper-fill' cx='540' cy='320' r='18'/><circle class='td-t' cx='540' cy='320' r='7'/><path class='td-p td-paper-fill' d='M334 190 L348 190 L348 302 L334 302 Z'/><path class='td-p td-paper-fill' d='M386 190 L400 190 L400 302 L386 302 Z'/><line class='td-t' x1='334' y1='214' x2='348' y2='214'/><line class='td-t' x1='334' y1='242' x2='348' y2='242'/><line class='td-t' x1='334' y1='270' x2='348' y2='270'/><line class='td-t' x1='386' y1='214' x2='400' y2='214'/><line class='td-t' x1='386' y1='242' x2='400' y2='242'/><line class='td-t' x1='386' y1='270' x2='400' y2='270'/><path class='td-p td-paper-fill' d='M448 190 L460 190 L460 302 L448 302 Z'/><line class='td-t' x1='448' y1='204' x2='460' y2='204'/><line class='td-t' x1='448' y1='220' x2='460' y2='220'/><line class='td-t' x1='448' y1='236' x2='460' y2='236'/><line class='td-t' x1='448' y1='252' x2='460' y2='252'/><line class='td-t' x1='448' y1='268' x2='460' y2='268'/><line class='td-t' x1='448' y1='284' x2='460' y2='284'/><path class='td-p td-paper-fill' d='M420 310 L486 310 L480 326 L426 326 Z'/><line class='td-w' x1='242' y1='320' x2='540' y2='320'/><line class='td-w' x1='242' y1='316' x2='540' y2='316'/><line class='td-w' x1='242' y1='324' x2='540' y2='324'/><line class='td-p' x1='342' y1='302' x2='306' y2='366'/><line class='td-p' x1='394' y1='302' x2='430' y2='366'/><line class='td-t' x1='306' y1='366' x2='430' y2='366'/><line class='td-t' x1='340' y1='156' x2='340' y2='190'/><line class='td-t' x1='392' y1='156' x2='392' y2='190'/>",
+  "callouts": [
+    { "no": 1, "x": 224, "y": 320, "tx": 150, "ty": 286 },
+    { "no": 2, "x": 340, "y": 230, "tx": 282, "ty": 170 },
+    { "no": 3, "x": 454, "y": 230, "tx": 506, "ty": 166 },
+    { "no": 4, "x": 452, "y": 318, "tx": 510, "ty": 360 },
+    { "no": 5, "x": 540, "y": 320, "tx": 610, "ty": 292 },
+    { "no": 6, "x": 368, "y": 366, "tx": 368, "ty": 404 }
+  ],
+  "parts": [
+    { "no": 1, "name": "经轴", "spec": "卷经线的木轴，两端有制动绳，保持经线张力" },
+    { "no": 2, "name": "综片", "spec": "两片，每片穿一半经线；上下交换形成梭口" },
+    { "no": 3, "name": "筘", "spec": "竹筘或铁筘，齿距决定经密，兼打纬" },
+    { "no": 4, "name": "梭子", "spec": "硬木梭，内装纬纱管，两端包铁尖" },
+    { "no": 5, "name": "卷布轴", "spec": "卷取织好的布，保持纬密均匀" },
+    { "no": 6, "name": "踏杆", "spec": "两根，分别连两片综，脚踏交替" }
+  ],
+  "notes": [
+    "梭口高度 3–5 cm；太低梭子过不去，太高经线易断。",
+    "打纬力要匀，否则布面出现明显的纬向横档。"
+  ]
+}

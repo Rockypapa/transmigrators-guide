@@ -1,0 +1,216 @@
+{
+  "id": "japan-kamakura",
+  "monarchs": [
+    {
+      "name": "源赖朝",
+      "title": "征夷大将军",
+      "polity": "镰仓幕府将军",
+      "reignStart": 1185,
+      "reignEnd": 1199,
+      "eraNames": [{ "name": "文治", "start": 1185, "end": 1190 }, { "name": "建久", "start": 1190, "end": 1199 }],
+      "achievements": [
+        "1185 年灭平氏，在诸国设守护、地头，建立武家支配体系。",
+        "1192 年受任征夷大将军，镰仓幕府正式成立。",
+        "以御家人制度维系主从关系，奠定武士政权的基础。"
+      ],
+      "evaluation": "日本武家政治的奠基者，其制度为此后七百年的幕府政治提供模板。",
+      "note": "1185 年设守护地头，通常以 1192 年任大将军为幕府成立标志。"
+    },
+    {
+      "name": "源赖家",
+      "title": "征夷大将军",
+      "polity": "镰仓幕府将军",
+      "reignStart": 1202,
+      "reignEnd": 1203,
+      "eraNames": [{ "name": "建仁", "start": 1201, "end": 1204 }],
+      "achievements": [
+        "赖朝长子，年轻即位，试图亲政。",
+        "与母族北条氏冲突，1203 年被废，翌年遇害。"
+      ],
+      "evaluation": "短命将军，其被废标志北条氏开始架空将军权力。"
+    },
+    {
+      "name": "源实朝",
+      "title": "征夷大将军",
+      "polity": "镰仓幕府将军",
+      "reignStart": 1203,
+      "reignEnd": 1219,
+      "eraNames": [{ "name": "建仁", "start": 1201, "end": 1204 }, { "name": "元久", "start": 1204, "end": 1206 }, { "name": "建永", "start": 1206, "end": 1207 }, { "name": "承元", "start": 1207, "end": 1211 }, { "name": "建历", "start": 1211, "end": 1214 }, { "name": "建保", "start": 1213, "end": 1219 }, { "name": "承久", "start": 1219, "end": 1222 }],
+      "achievements": [
+        "爱好和歌，与朝廷关系密切，曾计划渡宋。",
+        "1219 年被暗杀，源氏将军世系断绝。"
+      ],
+      "evaluation": "文化型将军，其死使镰仓幕府进入北条氏执权的实质统治。"
+    },
+    {
+      "name": "藤原赖经",
+      "title": "征夷大将军（摄家将军）",
+      "polity": "镰仓幕府将军",
+      "reignStart": 1226,
+      "reignEnd": 1244,
+      "eraNames": [{ "name": "嘉禄", "start": 1225, "end": 1228 }, { "name": "安贞", "start": 1227, "end": 1229 }, { "name": "宽喜", "start": 1229, "end": 1232 }, { "name": "贞永", "start": 1232, "end": 1233 }, { "name": "天福", "start": 1233, "end": 1234 }, { "name": "文历", "start": 1234, "end": 1235 }, { "name": "嘉祯", "start": 1235, "end": 1238 }, { "name": "历仁", "start": 1238, "end": 1239 }, { "name": "延应", "start": 1239, "end": 1240 }, { "name": "仁治", "start": 1240, "end": 1243 }, { "name": "宽元", "start": 1243, "end": 1247 }],
+      "achievements": [
+        "九条道家之子，被北条氏迎为傀儡将军。",
+        "1244 年被解职送回京都，此后将军多由皇族或摄家轮流担任。"
+      ],
+      "evaluation": "摄家将军的代表，其被废说明将军已完全受制于执权。"
+    },
+    {
+      "name": "藤原赖嗣",
+      "title": "征夷大将军（摄家将军）",
+      "polity": "镰仓幕府将军",
+      "reignStart": 1244,
+      "reignEnd": 1252,
+      "eraNames": [{ "name": "宽元", "start": 1243, "end": 1247 }, { "name": "宝治", "start": 1247, "end": 1249 }, { "name": "建长", "start": 1249, "end": 1256 }],
+      "achievements": [
+        "赖经之子，继续担任名义将军。",
+        "1252 年被解职，皇族将军时代开始。"
+      ],
+      "evaluation": "过渡性将军，无实际权力。"
+    },
+    {
+      "name": "宗尊亲王",
+      "title": "征夷大将军（皇族将军）",
+      "polity": "镰仓幕府将军",
+      "reignStart": 1252,
+      "reignEnd": 1266,
+      "eraNames": [{ "name": "建长", "start": 1249, "end": 1256 }, { "name": "康元", "start": 1256, "end": 1257 }, { "name": "正嘉", "start": 1257, "end": 1259 }, { "name": "正元", "start": 1259, "end": 1260 }, { "name": "文应", "start": 1260, "end": 1261 }, { "name": "弘长", "start": 1261, "end": 1264 }, { "name": "文永", "start": 1264, "end": 1275 }],
+      "achievements": [
+        "首位皇族将军，仍为北条氏傀儡。",
+        "在任期间蒙古遣使要求通好，幕府拒绝。"
+      ],
+      "evaluation": "皇族将军制度的开端，将军权威进一步象征化。"
+    },
+    {
+      "name": "惟康亲王",
+      "title": "征夷大将军（皇族将军）",
+      "polity": "镰仓幕府将军",
+      "reignStart": 1266,
+      "reignEnd": 1289,
+      "eraNames": [{ "name": "文永", "start": 1264, "end": 1275 }, { "name": "建治", "start": 1275, "end": 1278 }, { "name": "弘安", "start": 1278, "end": 1288 }, { "name": "正应", "start": 1288, "end": 1293 }],
+      "achievements": [
+        "在位期间经历文永之役（1274）与弘安之役（1281）两次蒙古东征。",
+        "1289 年被解职，返回京都。"
+      ],
+      "evaluation": "蒙古来袭时代的象征性将军，实际指挥者为北条时宗。"
+    },
+    {
+      "name": "久明亲王",
+      "title": "征夷大将军（皇族将军）",
+      "polity": "镰仓幕府将军",
+      "reignStart": 1289,
+      "reignEnd": 1308,
+      "eraNames": [{ "name": "正应", "start": 1288, "end": 1293 }, { "name": "永仁", "start": 1293, "end": 1299 }, { "name": "正安", "start": 1299, "end": 1302 }, { "name": "乾元", "start": 1302, "end": 1303 }, { "name": "嘉元", "start": 1303, "end": 1306 }, { "name": "德治", "start": 1306, "end": 1308 }, { "name": "延庆", "start": 1308, "end": 1311 }],
+      "achievements": [
+        "后深草天皇之子，长期担任将军。",
+        "在位期间幕府财政因蒙古战争后恩赏不足而恶化。"
+      ],
+      "evaluation": "长期在位的傀儡将军，幕府内部矛盾在其任内积累。"
+    },
+    {
+      "name": "守邦亲王",
+      "title": "征夷大将军（皇族将军）",
+      "polity": "镰仓幕府将军",
+      "reignStart": 1308,
+      "reignEnd": 1333,
+      "eraNames": [{ "name": "延庆", "start": 1308, "end": 1311 }, { "name": "应长", "start": 1311, "end": 1312 }, { "name": "正和", "start": 1312, "end": 1317 }, { "name": "文保", "start": 1317, "end": 1319 }, { "name": "元应", "start": 1319, "end": 1321 }, { "name": "元亨", "start": 1321, "end": 1324 }, { "name": "正中", "start": 1324, "end": 1326 }, { "name": "嘉历", "start": 1326, "end": 1329 }, { "name": "元德", "start": 1329, "end": 1331 }, { "name": "元弘", "start": 1331, "end": 1334 }, { "name": "正庆", "start": 1332, "end": 1333 }],
+      "achievements": [
+        "末代镰仓将军，1333 年幕府灭亡时被废。",
+        "在位期间后醍醐天皇发动倒幕运动。"
+      ],
+      "evaluation": "镰仓幕府的末代将军，其退位与足利尊氏崛起相连。"
+    },
+    {
+      "name": "北条时政",
+      "title": "执权",
+      "polity": "执权（北条氏）",
+      "reignStart": 1203,
+      "reignEnd": 1205,
+      "eraNames": [{ "name": "建仁", "start": 1201, "end": 1204 }, { "name": "元久", "start": 1204, "end": 1206 }],
+      "achievements": [
+        "赖朝死后掌握幕府实权，废赖家、立实朝。",
+        "首任执权，确立北条氏在幕府的支配地位。"
+      ],
+      "evaluation": "北条氏专权的开创者。"
+    },
+    {
+      "name": "北条义时",
+      "title": "执权",
+      "polity": "执权（北条氏）",
+      "reignStart": 1205,
+      "reignEnd": 1224,
+      "eraNames": [{ "name": "元久", "start": 1204, "end": 1206 }, { "name": "建永", "start": 1206, "end": 1207 }, { "name": "承元", "start": 1207, "end": 1211 }, { "name": "建历", "start": 1211, "end": 1214 }, { "name": "建保", "start": 1213, "end": 1219 }, { "name": "承久", "start": 1219, "end": 1222 }, { "name": "贞应", "start": 1222, "end": 1224 }, { "name": "元仁", "start": 1224, "end": 1225 }],
+      "achievements": [
+        "1221 年承久之乱中击败后鸟羽上皇，设置六波罗探题监视朝廷。",
+        "1225 年制定《式目》前身，强化御家人统制。"
+      ],
+      "evaluation": "奠定幕府对朝廷优势的关键执权。"
+    },
+    {
+      "name": "北条泰时",
+      "title": "执权",
+      "polity": "执权（北条氏）",
+      "reignStart": 1224,
+      "reignEnd": 1242,
+      "eraNames": [{ "name": "元仁", "start": 1224, "end": 1225 }, { "name": "嘉禄", "start": 1225, "end": 1228 }, { "name": "安贞", "start": 1227, "end": 1229 }, { "name": "宽喜", "start": 1229, "end": 1232 }, { "name": "贞永", "start": 1232, "end": 1233 }, { "name": "天福", "start": 1233, "end": 1234 }, { "name": "文历", "start": 1234, "end": 1235 }, { "name": "嘉祯", "start": 1235, "end": 1238 }, { "name": "历仁", "start": 1238, "end": 1239 }, { "name": "延应", "start": 1239, "end": 1240 }, { "name": "仁治", "start": 1240, "end": 1243 }],
+      "achievements": [
+        "1232 年制定《贞永式目》（御成败式目），武家法的基础。",
+        "设置连署与评定众，建立合议制执权政治。"
+      ],
+      "evaluation": "镰仓幕府制度最完善时期的执权，被誉为名政治家。"
+    },
+    {
+      "name": "北条时赖",
+      "title": "执权",
+      "polity": "执权（北条氏）",
+      "reignStart": 1246,
+      "reignEnd": 1256,
+      "eraNames": [{ "name": "宽元", "start": 1243, "end": 1247 }, { "name": "宝治", "start": 1247, "end": 1249 }, { "name": "建长", "start": 1249, "end": 1256 }, { "name": "康元", "start": 1256, "end": 1257 }],
+      "achievements": [
+        "1247 年宝治合战消灭三浦氏，北条氏独占权力。",
+        "强化得宗专制，健全幕府司法。"
+      ],
+      "evaluation": "得宗专制确立者，其治世被视为镰仓幕府中期稳定期。"
+    },
+    {
+      "name": "北条时宗",
+      "title": "执权",
+      "polity": "执权（北条氏）",
+      "reignStart": 1268,
+      "reignEnd": 1284,
+      "eraNames": [{ "name": "文永", "start": 1264, "end": 1275 }, { "name": "建治", "start": 1275, "end": 1278 }, { "name": "弘安", "start": 1278, "end": 1288 }],
+      "achievements": [
+        "1274 年文永之役、1281 年弘安之役两次击退蒙古东征。",
+        "拒绝元朝国书，强化九州防御（石垒）。",
+        "以禅宗为精神支柱，邀请兰溪道隆、无学祖元赴日。"
+      ],
+      "evaluation": "日本史上抵御外敌的代表人物，但其战争动员加剧御家人负担。"
+    },
+    {
+      "name": "北条贞时",
+      "title": "执权",
+      "polity": "执权（北条氏）",
+      "reignStart": 1284,
+      "reignEnd": 1301,
+      "eraNames": [{ "name": "弘安", "start": 1278, "end": 1288 }, { "name": "正应", "start": 1288, "end": 1293 }, { "name": "永仁", "start": 1293, "end": 1299 }, { "name": "正安", "start": 1299, "end": 1302 }],
+      "achievements": [
+        "蒙古战争后处理恩赏与财政危机，发布德政令。",
+        "1293 年平禅门之乱，清除平赖纲势力。"
+      ],
+      "evaluation": "战后重建时期的执权，幕府财政与御家人不满成为长期隐患。"
+    },
+    {
+      "name": "北条高时",
+      "title": "执权",
+      "polity": "执权（北条氏）",
+      "reignStart": 1316,
+      "reignEnd": 1326,
+      "eraNames": [{ "name": "正和", "start": 1312, "end": 1317 }, { "name": "文保", "start": 1317, "end": 1319 }, { "name": "元应", "start": 1319, "end": 1321 }, { "name": "元亨", "start": 1321, "end": 1324 }, { "name": "正中", "start": 1324, "end": 1326 }, { "name": "嘉历", "start": 1326, "end": 1329 }],
+      "achievements": [
+        "末代实权执权，沉溺游乐，幕府统治动摇。",
+        "1333 年新田义贞攻陷镰仓时自尽。"
+      ],
+      "evaluation": "镰仓幕府衰亡的象征，其失败标志武家政权第一次更替。"
+    }
+  ]
+}

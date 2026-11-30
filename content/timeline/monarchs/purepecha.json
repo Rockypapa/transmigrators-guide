@@ -1,0 +1,70 @@
+{
+  "id": "purepecha",
+  "monarchs": [
+    {
+      "name": "塔里亚库里",
+      "title": "卡松西",
+      "reignStart": 1300,
+      "reignEnd": 1350,
+      "eraNames": [],
+      "achievements": ["传说中乌阿库塞查王朝的奠基者，统一帕茨夸罗湖区。", "建立以钦聪灿为中心的普雷佩查国家雏形。"],
+      "evaluation": "普雷佩查王权的开国者，其事迹主要见于殖民初期《米却肯记述》。",
+      "note": "早期年代为学者据口述传统推算，仅作示意。"
+    },
+    {
+      "name": "伊金加赫",
+      "title": "卡松西",
+      "reignStart": 1350,
+      "reignEnd": 1380,
+      "eraNames": [],
+      "achievements": ["继承塔里亚库里，巩固湖区霸权。", "与周边部落联姻，扩大联盟基础。"],
+      "evaluation": "王朝早期的守成君主，史料有限。"
+    },
+    {
+      "name": "希里潘",
+      "title": "卡松西",
+      "reignStart": 1380,
+      "reignEnd": 1410,
+      "eraNames": [],
+      "achievements": ["将统治中心迁至伊瓦齐奥。", "推动军事扩张与贡赋制度。"],
+      "evaluation": "普雷佩查由部落联盟转向地域国家的关键君主。"
+    },
+    {
+      "name": "坦加肖安一世",
+      "title": "卡松西",
+      "reignStart": 1410,
+      "reignEnd": 1440,
+      "eraNames": [],
+      "achievements": ["定都钦聪灿，建立更集中的宫廷与官僚体系。", "加强对外防御，抵御阿兹特克势力西进。"],
+      "evaluation": "钦聪灿时代的开创者。"
+    },
+    {
+      "name": "齐万瓜",
+      "title": "卡松西",
+      "reignStart": 1440,
+      "reignEnd": 1470,
+      "eraNames": [],
+      "achievements": ["继续扩张，控制今米却肯与格雷罗部分地区。", "发展铜器铸造与建筑工艺。"],
+      "evaluation": "普雷佩查国力上升期的君主。"
+    },
+    {
+      "name": "苏安加",
+      "title": "卡松西",
+      "reignStart": 1490,
+      "reignEnd": 1520,
+      "eraNames": [],
+      "achievements": ["在位时普雷佩查与阿兹特克维持对峙，未遭征服。", "加强钦聪灿的城防与祭祀建筑。"],
+      "evaluation": "西班牙人到来前最后一位强势卡松西。",
+      "note": "1470–1490 年间的统治者记载残缺，本表仅选录关键君主。"
+    },
+    {
+      "name": "坦加肖安二世",
+      "title": "卡松西",
+      "reignStart": 1520,
+      "reignEnd": 1530,
+      "eraNames": [],
+      "achievements": ["末代卡松西，面对西班牙入侵曾试图谈判。", "1530 年被西班牙人努尼奥·德·古斯曼处死，普雷佩查国家灭亡。"],
+      "evaluation": "亡国之君，其被处死标志米却肯地区独立政权的终结。"
+    }
+  ]
+}

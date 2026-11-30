@@ -1,0 +1,96 @@
+{
+  "id": "roman-kingdom",
+  "monarchs": [
+    {
+      "name": "罗慕路斯",
+      "title": "国王（传说）",
+      "reignStart": -753,
+      "reignEnd": -717,
+      "eraNames": [],
+      "achievements": [
+        "传说与雷穆斯共建罗马，为罗马首任国王。",
+        "建立元老院与罗马早期制度。"
+      ],
+      "evaluation": "罗马建城传说中的开国君主，其历史性存疑。",
+      "note": "王政时代早期史料多为传说，年代为传统纪年。"
+    },
+    {
+      "name": "努马·庞皮利乌斯",
+      "title": "国王（传说）",
+      "reignStart": -717,
+      "reignEnd": -673,
+      "eraNames": [],
+      "achievements": [
+        "传说建立罗马宗教制度、祭司团与历法。",
+        "被视为罗马和平与法治传统的象征。"
+      ],
+      "evaluation": "罗马宗教与法律传统的传说奠基者。",
+      "note": "传说人物。"
+    },
+    {
+      "name": "图卢斯·霍斯提利乌斯",
+      "title": "国王（传说）",
+      "reignStart": -673,
+      "reignEnd": -642,
+      "eraNames": [],
+      "achievements": [
+        "传说征服阿尔巴隆加，扩张罗马势力。",
+        "以军事扩张著称。"
+      ],
+      "evaluation": "罗马早期扩张的传说君主。",
+      "note": "传说人物。"
+    },
+    {
+      "name": "安库斯·马尔基乌斯",
+      "title": "国王（传说）",
+      "reignStart": -642,
+      "reignEnd": -617,
+      "eraNames": [],
+      "achievements": [
+        "传说修建罗马第一座桥梁与奥斯提亚港。",
+        "继续扩张罗马领土。"
+      ],
+      "evaluation": "罗马基础设施建设的传说先驱。",
+      "note": "传说人物。"
+    },
+    {
+      "name": "卢基乌斯·塔克文·普里斯库斯",
+      "title": "国王",
+      "reignStart": -617,
+      "reignEnd": -579,
+      "eraNames": [],
+      "achievements": [
+        "伊特鲁里亚出身，建立罗马排水系统与竞技场。",
+        "开启塔克文王朝。"
+      ],
+      "evaluation": "罗马王政后期伊特鲁里亚影响的代表。",
+      "note": "王政后期史料可靠性有所提高，但仍有传说成分。"
+    },
+    {
+      "name": "塞尔维乌斯·图利乌斯",
+      "title": "国王",
+      "reignStart": -579,
+      "reignEnd": -535,
+      "eraNames": [],
+      "achievements": [
+        "传说实行百人队改革，按财产划分公民等级。",
+        "修建塞尔维乌斯城墙。"
+      ],
+      "evaluation": "罗马共和制度的重要前驱。",
+      "note": "改革内容可能反映后世制度记忆。"
+    },
+    {
+      "name": "卢基乌斯·塔克文·苏佩布",
+      "title": "国王",
+      "reignStart": -535,
+      "reignEnd": -509,
+      "eraNames": [],
+      "achievements": [
+        "末代罗马国王，以暴政著称。",
+        "前 509 年被驱逐，罗马共和国建立。"
+      ],
+      "evaluation": "罗马王政终结的象征人物。",
+      "note": "其暴政叙事可能经过共和派后世加工。"
+    }
+  ]
+}

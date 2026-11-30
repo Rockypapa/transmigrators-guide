@@ -1,0 +1,29 @@
+{
+  "id": "well-lift",
+  "order": 10,
+  "title": "辘轳 · 井口提水",
+  "scale": "单位 cm · 侧视",
+  "intro": "井架托住横轴，卷筒上绕绳，摇柄一转就把桶提上来。卷筒直径决定省力程度，棘轮或制动杆防止倒转；深井换成双人盘车，绳索要选耐磨的麻绳或竹篾。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='368' x2='720' y2='368'/><line class='td-p' x1='250' y1='368' x2='250' y2='300'/><line class='td-p' x1='430' y1='368' x2='430' y2='300'/><line class='td-p' x1='220' y1='300' x2='460' y2='300'/><line class='td-p' x1='250' y1='368' x2='280' y2='392'/><line class='td-p' x1='430' y1='368' x2='400' y2='392'/><rect class='td-p td-paper-fill' x='236' y='120' width='20' height='180'/><rect class='td-p td-paper-fill' x='444' y='120' width='20' height='180'/><rect class='td-p td-paper-fill' x='236' y='116' width='228' height='18'/><rect class='td-p td-paper-fill' x='300' y='150' width='96' height='62' rx='8'/><line class='td-t' x1='300' y1='166' x2='396' y2='166'/><line class='td-t' x1='300' y1='182' x2='396' y2='182'/><line class='td-t' x1='300' y1='198' x2='396' y2='198'/><line class='td-p' x1='396' y1='181' x2='470' y2='181'/><rect class='td-p td-paper-fill' x='466' y='164' width='12' height='34' rx='4'/><line class='td-t' x1='348' y1='212' x2='348' y2='286'/><path class='td-p td-paper-fill' d='M326 286 L370 286 L362 326 L334 326 Z'/><path class='td-p td-paper-fill' d='M300 188 L264 168 L256 182 L292 202 Z'/><line class='td-t' x1='256' y1='182' x2='236' y2='210'/><circle class='td-t' cx='300' cy='181' r='9'/><circle class='td-t' cx='396' cy='181' r='9'/>",
+  "callouts": [
+    { "no": 1, "x": 250, "y": 180, "tx": 174, "ty": 136 },
+    { "no": 2, "x": 348, "y": 174, "tx": 348, "ty": 96 },
+    { "no": 3, "x": 466, "y": 181, "tx": 544, "ty": 150 },
+    { "no": 4, "x": 348, "y": 244, "tx": 434, "ty": 248 },
+    { "no": 5, "x": 348, "y": 310, "tx": 264, "ty": 350 },
+    { "no": 6, "x": 268, "y": 180, "tx": 180, "ty": 232 }
+  ],
+  "parts": [
+    { "no": 1, "name": "井架", "spec": "四柱或两柱，横梁承轴，埋深 ≥50 cm" },
+    { "no": 2, "name": "卷筒", "spec": "硬木整料，直径 20–30 cm，两端加铁箍" },
+    { "no": 3, "name": "摇柄", "spec": "曲柄半径 25–40 cm，柄头可自由转动" },
+    { "no": 4, "name": "井绳", "spec": "麻绳或竹篾绞索，安全系数 ≥6" },
+    { "no": 5, "name": "水桶", "spec": "木桶加铁箍，桶梁用整根硬木" },
+    { "no": 6, "name": "制动杆", "spec": "木杆压住卷筒或棘爪，防止倒转" }
+  ],
+  "notes": [
+    "深井提水改用双人盘车或畜力，单靠手臂撑不住。",
+    "卷筒与轴之间留 0.5–1 mm 间隙，定期加脂，避免干磨起热。"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "telegraph",
+  "order": 43,
+  "title": "电报机 · 电键与发声器",
+  "scale": "单位 cm · 系统示意",
+  "intro": "电键控制电路通断，电流沿导线到接收端，电磁铁吸动衔铁发出「嗒嗒」声，按莫尔斯码读出字母。线路每 50–100 km 设中继站，电池电压 12–100 V；导线绝缘与接头防水决定能不能通。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='368' x2='720' y2='368'/><rect class='td-p td-paper-fill' x='80' y='300' width='140' height='22'/><rect class='td-p td-soft' x='100' y='276' width='100' height='24' rx='3'/><circle class='td-p td-paper-fill' cx='150' cy='264' r='10'/><line class='td-p' x1='120' y1='276' x2='100' y2='300'/><line class='td-t' x1='150' y1='276' x2='150' y2='300'/><rect class='td-p td-paper-fill' x='240' y='286' width='30' height='36'/><rect class='td-p td-paper-fill' x='276' y='286' width='30' height='36'/><rect class='td-p td-paper-fill' x='312' y='286' width='30' height='36'/><line class='td-t' x1='150' y1='300' x2='150' y2='322'/><path class='td-t' d='M150 322 L240 322'/><path class='td-t' d='M342 322 L430 322'/><line class='td-t' x1='430' y1='322' x2='430' y2='220'/><path class='td-t' d='M430 220 L610 220'/><line class='td-t' x1='610' y1='220' x2='610' y2='300'/><path class='td-p' d='M560 190 L560 110'/><path class='td-p' d='M660 190 L660 110'/><path class='td-t' d='M560 110 L660 110'/><path class='td-t' d='M560 190 L660 190'/><rect class='td-p td-paper-fill' x='590' y='150' width='40' height='80' rx='4'/><line class='td-t' x1='590' y1='166' x2='630' y2='166'/><line class='td-t' x1='590' y1='184' x2='630' y2='184'/><line class='td-t' x1='590' y1='202' x2='630' y2='202'/><line class='td-t' x1='590' y1='220' x2='630' y2='220'/><path class='td-p' d='M690 180 L720 180 L720 196 L690 196 Z'/><path class='td-p td-paper-fill' d='M690 240 L720 240 L720 256 L690 256 Z'/><line class='td-t' x1='610' y1='188' x2='690' y2='188'/><line class='td-t' x1='610' y1='248' x2='690' y2='248'/><path class='td-p td-paper-fill' d='M480 320 L700 320 L680 350 L500 350 Z'/><path class='td-t' d='M500 334 L680 334'/><circle class='td-p td-paper-fill' cx='500' cy='280' r='8'/><circle class='td-p td-paper-fill' cx='700' cy='280' r='8'/><line class='td-t' x1='508' y1='280' x2='692' y2='280'/>",
+  "callouts": [
+    { "no": 1, "x": 150, "y": 276, "tx": 120, "ty": 214 },
+    { "no": 2, "x": 290, "y": 304, "tx": 260, "ty": 258 },
+    { "no": 3, "x": 480, "y": 220, "tx": 480, "ty": 150 },
+    { "no": 4, "x": 610, "y": 190, "tx": 548, "ty": 124 },
+    { "no": 5, "x": 640, "y": 150, "tx": 700, "ty": 106 },
+    { "no": 6, "x": 600, "y": 334, "tx": 600, "ty": 392 }
+  ],
+  "parts": [
+    { "no": 1, "name": "电键", "spec": "杠杆式，按下闭合、松开断开；触点清洁" },
+    { "no": 2, "name": "电池", "spec": "伏打电堆或丹尼尔电池，12–100 V" },
+    { "no": 3, "name": "线路", "spec": "铁线或铜线，瓷瓶绝缘，每 50–100 km 中继" },
+    { "no": 4, "name": "电磁铁", "spec": "线圈+铁芯，吸动衔铁产生声音或记录" },
+    { "no": 5, "name": "发声器", "spec": "衔铁与铁砧，按电流通断发出嗒嗒声" },
+    { "no": 6, "name": "记录纸带", "spec": "纸带由钟机拉动，笔针记录点划" }
+  ],
+  "notes": [
+    "线路接头必须防水；一处漏电，整段信号就弱。",
+    "先通断测试再发报；长线路要调继电器灵敏度。"
+  ]
+}
