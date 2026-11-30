@@ -183,9 +183,11 @@ jobs:
           npm ci
           npm run build
 
+      # Capacitor 8 的 cap add ios 默认用 SPM 生成工程（没有 Podfile），
+      # 而后续归档走的是 App.xcworkspace，必须显式指定 CocoaPods。
       - name: 生成原生工程（CocoaPods）
         working-directory: app
-        run: npx cap add ios
+        run: npx cap add ios --packagemanager CocoaPods
 
       - name: 安装 Pods
         working-directory: app/ios/App
