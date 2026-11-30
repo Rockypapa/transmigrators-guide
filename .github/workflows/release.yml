@@ -1,0 +1,341 @@
+name: 发布安装包
+
+# 打 tag（如 v1.0.0）即构建 Android APK / AAB 与 iOS IPA，并挂到 GitHub Release。
+# 手动触发（workflow_dispatch）只出 artifact，不建 Release。
+
+on:
+  push:
+    tags:
+      - 'v*.*.*'
+  workflow_dispatch:
+    inputs:
+      version:
+        description: '版本号，例如 1.0.0（tag 触发时忽略此项）'
+        required: false
+        default: '0.0.0-dev'
+
+permissions:
+  contents: write
+
+env:
+  NODE_VERSION: '22'
+  JAVA_VERSION: '21'
+  ANDROID_COMPILE_SDK: '36'
+  ANDROID_BUILD_TOOLS: '36.0.0'
+  # 与 app/capacitor.config.ts 的 appId / appName 保持一致
+  APP_ID: cn.transmigrator.guide
+  APP_NAME: 穿越者指南
+
+jobs:
+  version:
+    name: 解析版本号
+    runs-on: ubuntu-latest
+    outputs:
+      version: ${{ steps.v.outputs.version }}
+      code: ${{ steps.v.outputs.code }}
+      is_tag: ${{ steps.v.outputs.is_tag }}
+    steps:
+      - id: v
+        run: |
+          set -euo pipefail
+          if [ "${GITHUB_REF_TYPE}" = "tag" ]; then
+            VERSION="${GITHUB_REF_NAME#v}"
+            IS_TAG=true
+          else
+            VERSION="${{ inputs.version }}"
+            IS_TAG=false
+          fi
+          MAJOR="$(echo "$VERSION" | cut -d. -f1)"; MAJOR="${MAJOR:-0}"
+          MINOR="$(echo "$VERSION" | cut -d. -f2)"; MINOR="${MINOR:-0}"
+          PATCH="$(echo "$VERSION" | cut -d. -f3 | cut -d- -f1)"; PATCH="${PATCH:-0}"
+          CODE=$(( MAJOR * 10000 + MINOR * 100 + PATCH ))
+          [ "$CODE" -ge 1 ] || CODE=1
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "code=$CODE" >> "$GITHUB_OUTPUT"
+          echo "is_tag=$IS_TAG" >> "$GITHUB_OUTPUT"
+          echo "版本 $VERSION / versionCode $CODE / tag=$IS_TAG"
+
+  android:
+    name: Android
+    needs: version
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: ${{ env.JAVA_VERSION }}
+
+      - uses: android-actions/setup-android@v3
+
+      - name: 安装 Android SDK 组件
+        run: |
+          yes | sdkmanager --licenses > /dev/null 2>&1 || true
+          sdkmanager "platform-tools" "platforms;android-${ANDROID_COMPILE_SDK}" "build-tools;${ANDROID_BUILD_TOOLS}"
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: 安装依赖并构建 Web 产物
+        working-directory: app
+        run: |
+          npm ci
+          npm run build
+
+      - name: 生成原生工程
+        working-directory: app
+        run: npx cap add android
+
+      - name: 注入版本号
+        working-directory: app/android
+        run: |
+          set -euo pipefail
+          VERSION="${{ needs.version.outputs.version }}"
+          CODE="${{ needs.version.outputs.code }}"
+          sed -i -E "s/versionCode [0-9]+/versionCode ${CODE}/" app/build.gradle
+          sed -i -E "s/versionName \"[^\"]*\"/versionName \"${VERSION}\"/" app/build.gradle
+          grep -nE "versionCode|versionName" app/build.gradle
+
+      - name: 构建 APK 与 AAB
+        working-directory: app/android
+        run: ./gradlew assembleRelease bundleRelease --no-daemon --console=plain
+
+      - name: 签名 APK
+        working-directory: app/android
+        env:
+          KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          set -euo pipefail
+          VERSION="${{ needs.version.outputs.version }}"
+          UNSIGNED="app/build/outputs/apk/release/app-release-unsigned.apk"
+          AAB="app/build/outputs/bundle/release/app-release.aab"
+          OUT="dist"
+          mkdir -p "$OUT"
+
+          if [ -z "${KEYSTORE_BASE64}" ]; then
+            echo "::warning::未配置 ANDROID_KEYSTORE_BASE64，产出未签名 APK / AAB（不能直接安装或上架）。"
+            cp "$UNSIGNED" "$OUT/TransmigratorGuide-${VERSION}-unsigned.apk"
+            cp "$AAB" "$OUT/TransmigratorGuide-${VERSION}-unsigned.aab"
+            exit 0
+          fi
+
+          BT="${ANDROID_HOME}/build-tools/${ANDROID_BUILD_TOOLS}"
+          echo "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/release.jks"
+
+          # APK 用 v1/v2/v3 方案签名（minSdk 24，v2 起即可安装）
+          "$BT/zipalign" -p -f 4 "$UNSIGNED" "$RUNNER_TEMP/aligned.apk"
+          "$BT/apksigner" sign \
+            --ks "$RUNNER_TEMP/release.jks" \
+            --ks-key-alias "${KEY_ALIAS}" \
+            --ks-pass "pass:${KEYSTORE_PASSWORD}" \
+            --key-pass "pass:${KEY_PASSWORD}" \
+            --out "$OUT/TransmigratorGuide-${VERSION}.apk" \
+            "$RUNNER_TEMP/aligned.apk"
+          "$BT/apksigner" verify --verbose "$OUT/TransmigratorGuide-${VERSION}.apk"
+
+          # AAB 走 JAR 签名，apksigner 不适用；未签名 AAB 无法上传 Play
+          cp "$AAB" "$OUT/TransmigratorGuide-${VERSION}.aab"
+          jarsigner -sigalg SHA256withRSA -digestalg SHA-256 \
+            -keystore "$RUNNER_TEMP/release.jks" \
+            -storepass "${KEYSTORE_PASSWORD}" \
+            -keypass "${KEY_PASSWORD}" \
+            "$OUT/TransmigratorGuide-${VERSION}.aab" "${KEY_ALIAS}"
+          jarsigner -verify "$OUT/TransmigratorGuide-${VERSION}.aab"
+
+          rm -f "$RUNNER_TEMP/release.jks"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: android
+          path: app/android/dist/*
+          if-no-files-found: error
+          retention-days: 30
+
+  ios:
+    name: iOS
+    needs: version
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+
+      - name: 安装依赖并构建 Web 产物
+        working-directory: app
+        run: |
+          npm ci
+          npm run build
+
+      - name: 生成原生工程（CocoaPods）
+        working-directory: app
+        run: npx cap add ios
+
+      - name: 安装 Pods
+        working-directory: app/ios/App
+        run: pod install
+
+      - name: 注入版本号与标识
+        working-directory: app/ios
+        env:
+          VERSION: ${{ needs.version.outputs.version }}
+          CODE: ${{ needs.version.outputs.code }}
+        run: |
+          set -euo pipefail
+          PLIST="App/App/Info.plist"
+          PBX="App/App.xcodeproj/project.pbxproj"
+
+          # 模板的 Info.plist 用的是 $(MARKETING_VERSION) / $(CURRENT_PROJECT_VERSION) 变量，
+          # 真正的版本号来自工程文件，所以两处都写：先改 pbxproj（权威），再覆盖 plist（兜底）。
+          sed -i '' -E "s/PRODUCT_BUNDLE_IDENTIFIER = [^;]*;/PRODUCT_BUNDLE_IDENTIFIER = ${APP_ID};/g" "$PBX"
+          sed -i '' -E "s/MARKETING_VERSION = [^;]*;/MARKETING_VERSION = ${VERSION};/g" "$PBX"
+          sed -i '' -E "s/CURRENT_PROJECT_VERSION = [^;]*;/CURRENT_PROJECT_VERSION = ${CODE};/g" "$PBX"
+
+          /usr/libexec/PlistBuddy -c "Set :CFBundleShortVersionString ${VERSION}" "$PLIST"
+          /usr/libexec/PlistBuddy -c "Set :CFBundleVersion ${CODE}" "$PLIST"
+          /usr/libexec/PlistBuddy -c "Set :CFBundleDisplayName ${APP_NAME}" "$PLIST"
+
+          echo "--- 工程文件 ---"
+          grep -E "MARKETING_VERSION|CURRENT_PROJECT_VERSION|PRODUCT_BUNDLE_IDENTIFIER" "$PBX" | sort -u
+          echo "--- Info.plist ---"
+          /usr/libexec/PlistBuddy -c "Print :CFBundleShortVersionString" "$PLIST"
+          /usr/libexec/PlistBuddy -c "Print :CFBundleVersion" "$PLIST"
+          /usr/libexec/PlistBuddy -c "Print :CFBundleDisplayName" "$PLIST"
+
+      # Capacitor 的 iOS 模板只带 project.pbxproj，没有 xcshareddata 下的共享 scheme，
+      # 全新检出的机器上 xcodebuild -scheme 会报 "does not contain a scheme"。
+      # 这里按工程里 App target 的真实 UUID 补一个共享 scheme（Archive 用 Release）。
+      - name: 生成共享 scheme
+        working-directory: app/ios/App
+        run: |
+          set -euo pipefail
+          PBX="App.xcodeproj/project.pbxproj"
+          TARGET_ID="$(awk '/Begin PBXNativeTarget section/,/End PBXNativeTarget section/' "$PBX" \
+            | grep -E '^[[:space:]]+[0-9A-Fa-f]{24} /\* App \*/ = \{' | head -1 | awk '{print $1}')"
+          if [ -z "$TARGET_ID" ]; then
+            echo "::error::在 project.pbxproj 中找不到 App target"
+            exit 1
+          fi
+          echo "App target UUID: $TARGET_ID"
+
+          mkdir -p App.xcodeproj/xcshareddata/xcschemes
+          cat > App.xcodeproj/xcshareddata/xcschemes/App.xcscheme <<'SCHEME'
+          <?xml version="1.0" encoding="UTF-8"?>
+          <Scheme LastUpgradeVersion = "1600" version = "1.7">
+             <BuildAction parallelizeBuildables = "YES" buildImplicitDependencies = "YES">
+                <BuildActionEntries>
+                   <BuildActionEntry buildForTesting = "YES" buildForRunning = "YES"
+                      buildForProfiling = "YES" buildForArchiving = "YES" buildForAnalyzing = "YES">
+                      <BuildableReference BuildableIdentifier = "primary"
+                         BlueprintIdentifier = "__TARGET_ID__" BuildableName = "App.app"
+                         BlueprintName = "App" ReferencedContainer = "container:App.xcodeproj">
+                      </BuildableReference>
+                   </BuildActionEntry>
+                </BuildActionEntries>
+             </BuildAction>
+             <TestAction buildConfiguration = "Debug" selectedDebuggerIdentifier = "Xcode.DebuggerFoundation.Debugger.LLDB"
+                selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
+                shouldUseLaunchSchemeArgsEnv = "YES">
+                <Testables>
+                </Testables>
+             </TestAction>
+             <LaunchAction buildConfiguration = "Debug"
+                selectedDebuggerIdentifier = "Xcode.DebuggerFoundation.Debugger.LLDB"
+                selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
+                launchStyle = "0" useCustomWorkingDirectory = "NO"
+                ignoresPersistentStateOnLaunch = "NO" debugDocumentVersioning = "YES"
+                debugServiceExtension = "internal" allowLocationSimulation = "YES">
+                <BuildableProductRunnable runnableDebuggingMode = "0">
+                   <BuildableReference BuildableIdentifier = "primary"
+                      BlueprintIdentifier = "__TARGET_ID__" BuildableName = "App.app"
+                      BlueprintName = "App" ReferencedContainer = "container:App.xcodeproj">
+                   </BuildableReference>
+                </BuildableProductRunnable>
+             </LaunchAction>
+             <ProfileAction buildConfiguration = "Release" shouldUseLaunchSchemeArgsEnv = "YES"
+                savedToolIdentifier = "" useCustomWorkingDirectory = "NO" debugDocumentVersioning = "YES">
+                <BuildableProductRunnable runnableDebuggingMode = "0">
+                   <BuildableReference BuildableIdentifier = "primary"
+                      BlueprintIdentifier = "__TARGET_ID__" BuildableName = "App.app"
+                      BlueprintName = "App" ReferencedContainer = "container:App.xcodeproj">
+                   </BuildableReference>
+                </BuildableProductRunnable>
+             </ProfileAction>
+             <AnalyzeAction buildConfiguration = "Debug"/>
+             <ArchiveAction buildConfiguration = "Release" revealArchiveInOrganizer = "YES"/>
+          </Scheme>
+          SCHEME
+          sed -i '' -e "s/__TARGET_ID__/${TARGET_ID}/g" App.xcodeproj/xcshareddata/xcschemes/App.xcscheme
+
+      - name: 列出可用 scheme
+        working-directory: app/ios/App
+        run: xcodebuild -workspace App.xcworkspace -list
+
+      - name: 归档（未签名）
+        working-directory: app/ios/App
+        run: |
+          set -euo pipefail
+          xcodebuild \
+            -workspace App.xcworkspace \
+            -scheme App \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -archivePath "$RUNNER_TEMP/App.xcarchive" \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            archive
+
+      - name: 打包 IPA
+        run: |
+          set -euo pipefail
+          VERSION="${{ needs.version.outputs.version }}"
+          mkdir -p "$RUNNER_TEMP/Payload" app/dist
+          cp -R "$RUNNER_TEMP/App.xcarchive/Products/Applications/App.app" "$RUNNER_TEMP/Payload/"
+          ( cd "$RUNNER_TEMP" && zip -qr - Payload ) > "app/dist/TransmigratorGuide-${VERSION}-unsigned.ipa"
+          ls -lh app/dist/
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ios
+          path: app/dist/*.ipa
+          if-no-files-found: error
+          retention-days: 30
+
+  release:
+    name: 创建 Release
+    needs: [version, android, ios]
+    if: needs.version.outputs.is_tag == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: dist
+          merge-multiple: true
+
+      - name: 列出产物
+        run: ls -lh dist/
+
+      - name: 发布
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          gh release create "${GITHUB_REF_NAME}" \
+            --repo "${GITHUB_REPOSITORY}" \
+            --title "穿越者指南 ${GITHUB_REF_NAME}" \
+            --generate-notes \
+            dist/*

@@ -136,7 +136,33 @@ npx tsc -b           # 类型检查
 
 ### 📱 打包 Android / iOS
 
-原生工程目录尚未初始化（仓库只含 Web 层），首次打包需在本机补齐：
+原生工程不入库（`app/android/`、`app/ios/` 均在 `.gitignore` 内），一律由 Capacitor 现场生成。
+
+**打 tag 自动出包**
+
+推一个 `v*.*.*` 形式的 tag，[`.github/workflows/release.yml`](.github/workflows/release.yml) 会自动构建并把产物挂到 GitHub Release：
+
+```bash
+git tag v1.0.0
+git push origin v1.0.0
+```
+
+产出：`TransmigratorGuide-<版本>.apk`（已签名）、`.aab`（已 JAR 签名，可直接传 Play）、`-unsigned.ipa`（iOS 未签名，见下）。版本号由 tag 推导，`versionCode` = 主 × 10000 + 次 × 100 + 修订。
+
+Android 签名需在仓库 Secrets 中配置：
+
+| Secret | 内容 |
+|---|---|
+| `ANDROID_KEYSTORE_BASE64` | 证书文件 base64：`base64 -w0 release.jks`（macOS 上为 `base64 -i release.jks`） |
+| `ANDROID_KEY_ALIAS` | 密钥别名，如 `transmigrator` |
+| `ANDROID_KEYSTORE_PASSWORD` | 证书库密码 |
+| `ANDROID_KEY_PASSWORD` | 密钥密码 |
+
+未配置时构建不会失败，只会降级产出未签名包并给出 warning。
+
+**iOS 说明**：没有 Apple 开发者证书时，CI 以 `CODE_SIGNING_ALLOWED=NO` 归档，产出的是**未签名 IPA** —— 只能用于归档、体积验证或后续重签名，无法直接装到真机。要产出可安装的 IPA / 上传 TestFlight，需要在 Secrets 里补开发者证书（`.p12`）与描述文件，并把 workflow 的导出步骤改为 `xcodebuild -exportArchive`。
+
+**本地打包**
 
 ```bash
 cd app
@@ -149,6 +175,8 @@ npx cap sync             # 每次改完 Web 代码后同步
 npx cap open android     # Android Studio 中构建 APK / AAB
 npx cap open ios         # Xcode 中构建 IPA
 ```
+
+本地构建 Android 需 JDK 21 + Android SDK（`platforms;android-36`、`build-tools;36.0.0`），Gradle 由 wrapper 自动下载。注意：AGP 会把含中文的项目路径判为硬错误，若仓库放在中文目录下，需在 `app/android/gradle.properties` 保留 `android.overridePathCheck=true`。
 
 应用 ID：`cn.transmigrator.guide`；图标、签名证书与应用商店元数据需自行准备。
 
