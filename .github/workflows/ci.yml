@@ -42,12 +42,23 @@ jobs:
 
       - name: 检查 seed.json 是否与内容源同步
         run: |
-          if [ -n "$(git status --porcelain app/src/data/seed.json)" ]; then
-            echo "::error::app/src/data/seed.json 与 content/ 不同步。请在本地运行 npm run content:build 并把生成的 seed.json 一起提交。"
-            git --no-pager diff --stat app/src/data/seed.json
-            exit 1
-          fi
-          echo "seed.json 已同步。"
+          # seed.json 含 builtAt 构建时间戳，每次构建都不同，必须先剔除再比。
+          git show HEAD:app/src/data/seed.json > /tmp/seed_committed.json
+          node -e '
+            const fs = require("fs");
+            const strip = (p) => {
+              const o = JSON.parse(fs.readFileSync(p, "utf8"));
+              delete o.builtAt;
+              return JSON.stringify(o);
+            };
+            const a = strip("/tmp/seed_committed.json");
+            const b = strip("app/src/data/seed.json");
+            if (a !== b) {
+              console.error("::error::app/src/data/seed.json 与 content/ 不同步。请在本地运行 npm run content:build，并把生成的 seed.json 一起提交。");
+              process.exit(1);
+            }
+            console.log("seed.json 已同步。");
+          '
 
       - name: 生产构建
         working-directory: app
