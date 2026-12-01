@@ -1,0 +1,30 @@
+{
+  "id": "magic-lantern",
+  "order": 77,
+  "title": "幻灯机 · 聚光与投影",
+  "scale": "单位 cm · 侧视示意，烛光投影",
+  "intro": "烛光经聚光镜汇聚，穿过画片，再由物镜成像到墙上。聚光镜让光尽量多地穿过画片，物镜决定投影大小与清晰度；灯室要遮光散热，画片要耐热。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='376' x2='720' y2='376'/><rect class='td-p td-paper-fill' x='180' y='212' width='240' height='116' rx='6'/><rect class='td-p td-soft' x='196' y='228' width='208' height='84'/><line class='td-p' x1='220' y1='296' x2='250' y2='296'/><path class='td-p td-soft' d='M228 296 L240 296 L240 270 L228 270 Z'/><path class='td-w' d='M234 270 C226 258 242 252 234 244'/><ellipse class='td-p td-paper-fill' cx='420' cy='270' rx='9' ry='42'/><rect class='td-p td-paper-fill' x='470' y='222' width='12' height='96'/><rect class='td-p td-soft' x='486' y='236' width='34' height='68' rx='3'/><ellipse class='td-p td-paper-fill' cx='548' cy='270' rx='8' ry='30'/><line class='td-w' x1='440' y1='248' x2='540' y2='252'/><line class='td-w' x1='440' y1='292' x2='540' y2='288'/><line class='td-w' x1='556' y1='252' x2='690' y2='180'/><line class='td-w' x1='556' y1='288' x2='690' y2='344'/><line class='td-w' x1='556' y1='270' x2='690' y2='262'/><rect class='td-p td-paper-fill' x='690' y='140' width='16' height='210' rx='3'/><path class='td-hid' d='M548 270 L690 262'/><text class='td-txt td-txt-s' x='300' y='354' text-anchor='middle'>遮光箱</text><text class='td-txt td-txt-s' x='680' y='390' text-anchor='end'>投影幕</text>",
+  "callouts": [
+    { "no": 1, "x": 234, "y": 284, "tx": 150, "ty": 250 },
+    { "no": 2, "x": 420, "y": 240, "tx": 380, "ty": 170 },
+    { "no": 3, "x": 500, "y": 270, "tx": 500, "ty": 150 },
+    { "no": 4, "x": 548, "y": 246, "tx": 620, "ty": 220 },
+    { "no": 5, "x": 240, "y": 216, "tx": 210, "ty": 140 },
+    { "no": 6, "x": 692, "y": 260, "tx": 620, "ty": 120 }
+  ],
+  "parts": [
+    { "no": 1, "name": "灯室", "spec": "铜或铁皮灯箱，内壁涂黑，留通风孔散热，烛火要稳" },
+    { "no": 2, "name": "聚光镜", "spec": "凸透镜，焦距 5–15 cm，把烛光汇聚到画片中心" },
+    { "no": 3, "name": "画片", "spec": "玻璃幻灯片或油纸画片，图案朝物镜，尺寸 5–10 cm" },
+    { "no": 4, "name": "物镜", "spec": "凸透镜，焦距 10–30 cm，负责成像与调焦" },
+    { "no": 5, "name": "箱体", "spec": "木箱或铁箱，遮光防漏光，内壁黑化减少反射" },
+    { "no": 6, "name": "投影幕", "spec": "白布或白墙，越平整越亮；投影距离 2–10 m" }
+  ],
+  "notes": [
+    "烛火离聚光镜太近会烤坏画片，留 10–15 cm 并加隔热门。",
+    "画片要倒插，物镜成的是倒像，正插投出来是反的。",
+    "灯室通风不好会积烟，屏幕很快变暗。"
+  ]
+}

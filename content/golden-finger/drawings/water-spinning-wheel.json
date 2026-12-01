@@ -1,0 +1,30 @@
+{
+  "id": "water-spinning-wheel",
+  "order": 64,
+  "title": "水力大纺车 · 水轮与锭子",
+  "scale": "单位 cm · 侧视示意，多锭同时加捻",
+  "intro": "水轮经齿轮把动力传到长轴，长轴上排着一列锭子，每个锭子配一个纱管。粗纱从导纱杆引出，经锭子加捻后卷绕。锭子的同轴度与转速一致性，决定纱线是否均匀、会不会断头。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='376' x2='720' y2='376'/><path class='td-w' d='M60 342 C110 332 160 352 210 342 C260 332 300 354 340 342'/><circle class='td-p' cx='160' cy='262' r='86'/><circle class='td-t' cx='160' cy='262' r='72'/><circle class='td-p td-paper-fill' cx='160' cy='262' r='12'/><line class='td-t' x1='160' y1='176' x2='160' y2='348'/><line class='td-t' x1='74' y1='262' x2='246' y2='262'/><line class='td-t' x1='99' y1='201' x2='221' y2='323'/><line class='td-t' x1='221' y1='201' x2='99' y2='323'/><line class='td-p' x1='160' y1='262' x2='300' y2='262'/><circle class='td-p' cx='300' cy='262' r='42'/><circle class='td-t' cx='300' cy='262' r='28'/><circle class='td-p td-paper-fill' cx='300' cy='262' r='8'/><g transform='rotate(0 300 262)'><rect class='td-p td-paper-fill' x='294' y='214' width='12' height='14'/></g><g transform='rotate(45 300 262)'><rect class='td-p td-paper-fill' x='294' y='214' width='12' height='14'/></g><g transform='rotate(90 300 262)'><rect class='td-p td-paper-fill' x='294' y='214' width='12' height='14'/></g><g transform='rotate(135 300 262)'><rect class='td-p td-paper-fill' x='294' y='214' width='12' height='14'/></g><g transform='rotate(180 300 262)'><rect class='td-p td-paper-fill' x='294' y='214' width='12' height='14'/></g><g transform='rotate(225 300 262)'><rect class='td-p td-paper-fill' x='294' y='214' width='12' height='14'/></g><g transform='rotate(270 300 262)'><rect class='td-p td-paper-fill' x='294' y='214' width='12' height='14'/></g><g transform='rotate(315 300 262)'><rect class='td-p td-paper-fill' x='294' y='214' width='12' height='14'/></g><line class='td-p' x1='342' y1='262' x2='680' y2='262'/><line class='td-p' x1='420' y1='210' x2='420' y2='314'/><line class='td-p' x1='480' y1='210' x2='480' y2='314'/><line class='td-p' x1='540' y1='210' x2='540' y2='314'/><line class='td-p' x1='600' y1='210' x2='600' y2='314'/><line class='td-p' x1='660' y1='210' x2='660' y2='314'/><rect class='td-p td-paper-fill' x='410' y='236' width='20' height='38' rx='3'/><rect class='td-p td-paper-fill' x='470' y='236' width='20' height='38' rx='3'/><rect class='td-p td-paper-fill' x='530' y='236' width='20' height='38' rx='3'/><rect class='td-p td-paper-fill' x='590' y='236' width='20' height='38' rx='3'/><rect class='td-p td-paper-fill' x='650' y='236' width='20' height='38' rx='3'/><line class='td-p' x1='380' y1='190' x2='700' y2='190'/><path class='td-w' d='M410 190 C420 204 430 204 440 190'/><path class='td-w' d='M470 190 C480 204 490 204 500 190'/><path class='td-w' d='M530 190 C540 204 550 204 560 190'/><text class='td-txt td-txt-s' x='540' y='352' text-anchor='middle'>32 锭同轴</text>",
+  "callouts": [
+    { "no": 1, "x": 160, "y": 176, "tx": 100, "ty": 124 },
+    { "no": 2, "x": 300, "y": 220, "tx": 220, "ty": 178 },
+    { "no": 3, "x": 360, "y": 262, "tx": 370, "ty": 140 },
+    { "no": 4, "x": 480, "y": 280, "tx": 470, "ty": 346 },
+    { "no": 5, "x": 480, "y": 246, "tx": 560, "ty": 330 },
+    { "no": 6, "x": 600, "y": 190, "tx": 660, "ty": 142 }
+  ],
+  "parts": [
+    { "no": 1, "name": "水轮", "spec": "卧式或立式，直径 2–4 m，功率约 1–5 kW" },
+    { "no": 2, "name": "传动齿轮", "spec": "木齿轮或铁齿轮，把水轮转速放大到锭子所需转速" },
+    { "no": 3, "name": "长轴", "spec": "硬木包铁或铁轴，全长 3–6 m，轴承每隔 1 m 一个" },
+    { "no": 4, "name": "锭子", "spec": "铁杆或硬木杆，5–10 cm 长，顶端弯钩，同轴度要一致" },
+    { "no": 5, "name": "纱管", "spec": "竹管或木管套在锭子上，随锭子旋转卷绕纱线" },
+    { "no": 6, "name": "导纱杆", "spec": "横杆加导纱钩，把粗纱均匀送到每个锭子" }
+  ],
+  "notes": [
+    "先做 4–8 锭小模型，确认传动与张力，再扩到 32 锭。",
+    "长轴中间要加轴承，悬空太长会甩动，锭子跟着抖。",
+    "锭速越高，断头越多；粗纱捻度不足时先降速。"
+  ]
+}

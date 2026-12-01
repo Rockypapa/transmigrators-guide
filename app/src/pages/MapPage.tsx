@@ -5,6 +5,10 @@ import { WorldGlobe } from '../components/WorldGlobe'
 import {
   controlTypes,
   eras,
+  eraHolderColor,
+  eraHolderGroups,
+  eraRegionHolder,
+  eraRegionOffice,
   fmtRange,
   getDynasty,
   globalControlLabels,
@@ -12,7 +16,7 @@ import {
   mapNote,
   mapRegions,
 } from '../data/access'
-import type { ControlType, GlobalPower } from '../data/access'
+import type { ControlType, Era, GlobalPower } from '../data/access'
 import { IconChevL, IconChevR, IconPause, IconPin, IconPlay } from '../components/Layout'
 import { toast } from '../components/Toast'
 import { numericColumns, numClass } from '../num-col'
@@ -37,13 +41,13 @@ const DEFAULT_ERA = 'tang'
 /** >16 个标签时 vassal/sphere 文字标签已收起（02 §5），在图例旁注明 */
 const SOFT_LABELS_HIDDEN = mapRegions.length > 16
 
-function regionRows(eraId: string): { id: string; name: string; type: ControlType }[] {
-  const era = eras.find((e) => e.id === eraId)
-  if (!era) return []
+function regionRows(era: Era): { id: string; name: string; type: ControlType; holder: string | null; office: string | null }[] {
   return mapRegions.map((r) => ({
     id: r.id,
     name: r.name.replace('（华北）', ''),
     type: era.control[r.id] ?? 'none',
+    holder: eraRegionHolder(era, r.id),
+    office: eraRegionOffice(era, r.id),
   }))
 }
 
@@ -322,19 +326,34 @@ function GlobalMap({
 
             <div className="divider" />
             <div className="section-title">本期势力分布</div>
+            <p className="tiny muted mt4">
+              按控制方式分组 · 填充色表示控制强弱，政权名以标注与列表为准
+            </p>
             <div className="power-list mt8">
-              {period.powers.map((p) => (
-                <button
-                  key={p.id}
-                  className="power-row"
-                  onClick={() => setSelected(p)}
-                >
-                  <span className="legend-swatch" style={{ background: `var(--ctl-${p.control})` }} />
-                  <span className="power-name">{p.name}</span>
-                  {p.disputed && <span className="power-warn" title="疆域有争议或史料不足">⚠</span>}
-                  <span className="tiny muted">{POWER_TYPE_LABEL[p.type] ?? p.type}</span>
-                </button>
-              ))}
+              {(['core', 'vassal', 'sphere', 'contested'] as const).map((type) => {
+                const list = period.powers.filter((p) => p.control === type)
+                if (list.length === 0) return null
+                return (
+                  <div className="power-group" key={type}>
+                    <div className="power-group-head">
+                      <span className="legend-swatch" style={{ background: `var(--ctl-${type})` }} />
+                      <span>{globalControlLabels[type]}</span>
+                      <span className="power-group-count">{list.length}</span>
+                    </div>
+                    {list.map((p) => (
+                      <button
+                        key={p.id}
+                        className="power-row"
+                        onClick={() => setSelected(p)}
+                      >
+                        <span className="power-name">{p.name}</span>
+                        {p.disputed && <span className="power-warn" title="疆域有争议或史料不足">⚠</span>}
+                        <span className="tiny muted">{POWER_TYPE_LABEL[p.type] ?? p.type}</span>
+                      </button>
+                    ))}
+                  </div>
+                )
+              })}
             </div>
           </div>
 
@@ -402,6 +421,7 @@ export function MapPage({
     return d >= 0 ? d : 0
   })
   const [legendDim, setLegendDim] = useState<ControlType | null>(null)
+  const [holderDim, setHolderDim] = useState<string | null>(null)
   const [showRegions, setShowRegions] = useState(false)
   const [pinnedId, setPinnedId] = useState<string | null>(null)
   const [switching, setSwitching] = useState(false)
@@ -428,11 +448,13 @@ export function MapPage({
   }, [era, onEraChange])
 
   useEffect(() => {
-    if (!legendDim) return
-    const onKey = (e: globalThis.KeyboardEvent) => { if (e.key === 'Escape') setLegendDim(null) }
+    if (!legendDim && !holderDim) return
+    const onKey = (e: globalThis.KeyboardEvent) => {
+      if (e.key === 'Escape') { setLegendDim(null); setHolderDim(null) }
+    }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [legendDim])
+  }, [legendDim, holderDim])
 
   const touch = useRef<{ x: number; y: number } | null>(null)
   const onTouchStart = (e: React.TouchEvent<HTMLDivElement>) => {
@@ -479,6 +501,7 @@ export function MapPage({
   if (!era) return <div className="empty">暂无地图数据</div>
 
   const dynasty = getDynasty(era.id)
+  const holderGroups = eraHolderGroups(era)
   const fillPct = ((index / (eras.length - 1)) * 100).toFixed(1)
   const sliderStyle = { '--fill': `${fillPct}%` } as CSSProperties
 
@@ -525,6 +548,7 @@ export function MapPage({
               </div>
               <div className="tiny muted" style={{ textAlign: 'center', fontVariantNumeric: 'tabular-nums' }}>
                 {index + 1} / {eras.length} · 拖动时间轴看疆域变迁
+                {holderGroups.length > 1 ? ` · 本期 ${holderGroups.length} 个政权/势力` : ''}
               </div>
             </div>
 
@@ -577,7 +601,10 @@ export function MapPage({
                 era={era}
                 switching={switching}
                 dimType={legendDim}
-                onRegionTap={(r, type) => toast(`${r.name.replace('（华北）', '')} · ${controlTypes[type]}`)}
+                dimHolder={holderDim}
+                onRegionTap={(r, type, holder) =>
+                  toast(`${r.name.replace('（华北）', '')} · ${holder ? `${holder} · ` : ''}${controlTypes[type]}`)
+                }
               />
             )}
           </div>
@@ -585,7 +612,33 @@ export function MapPage({
 
         <div className="map-side">
           <div className="card">
-            <div className="legend">
+            {holderGroups.length > 1 && (
+              <>
+                <div className="section-title">本期政权分区</div>
+                <div className="legend holder-legend mt8">
+                  {holderGroups.map((g) => (
+                    <button
+                      key={g.name}
+                      className="legend-item"
+                      aria-pressed={holderDim === g.name}
+                      onClick={() => setHolderDim((cur) => (cur === g.name ? null : g.name))}
+                    >
+                      <span className="legend-swatch" style={{ background: eraHolderColor(g.colorIndex) }} />
+                      {g.name}
+                      <span className="holder-count">{g.regionIds.length} 区</span>
+                    </button>
+                  ))}
+                </div>
+                <p className="legend-note">
+                  {holderDim
+                    ? `已高亮「${holderDim}」的辖区，点击图例或按 Esc 恢复`
+                    : '填充色 = 政权，深浅与描边 = 控制方式 · 点击政权可只看其辖区'}
+                </p>
+                <div className="divider" />
+              </>
+            )}
+            <div className="section-title">控制方式</div>
+            <div className="legend mt8">
               {LEGEND.map((l) => (
                 <button
                   key={l.type}
@@ -599,7 +652,7 @@ export function MapPage({
               ))}
             </div>
             <p className="legend-note">
-              {legendDim ? `已高亮「${controlTypes[legendDim]}」，点击图例或按 Esc 恢复` : '点击图例可高亮对应控制类型'}
+              {legendDim ? `已高亮「${controlTypes[legendDim]}」，点击图例或按 Esc 恢复` : '点按图例可高亮对应控制方式'}
               {SOFT_LABELS_HIDDEN ? ' · 部分次要标签已收起，点按地图区域可查看' : ''}
             </p>
             <div className="divider" />
@@ -626,22 +679,28 @@ export function MapPage({
               <span className="tiny muted">{showRegions ? '收起' : '展开'}（键盘 / 读屏可访问）</span>
             </button>
             {showRegions && (() => {
-              const rows = regionRows(era.id)
-              const numCols = numericColumns(rows.map((r) => [r.name, controlTypes[r.type]]))
+              const rows = regionRows(era)
+              const cells = rows.map((r) => [r.name, r.holder ?? '无有效控制', controlTypes[r.type]])
+              const numCols = numericColumns(cells)
               return (
                 <div className="mt8" style={{ overflowX: 'auto' }}>
                   <table className="region-table">
                     <thead>
                       <tr>
                         <th className={numClass(numCols, 0)}>区域</th>
-                        <th className={numClass(numCols, 1)}>控制类型</th>
+                        <th className={numClass(numCols, 1)}>所属政权</th>
+                        <th className={numClass(numCols, 2)}>控制方式</th>
                       </tr>
                     </thead>
                     <tbody>
                       {rows.map((r) => (
                         <tr key={r.id}>
                           <td className={numClass(numCols, 0)}>{r.name}</td>
-                          <td className={numClass(numCols, 1)}>{controlTypes[r.type]}</td>
+                          <td className={numClass(numCols, 1)}>
+                            {r.holder ?? <span className="muted">无有效控制</span>}
+                            {r.office && <div className="tiny muted">{r.office}</div>}
+                          </td>
+                          <td className={numClass(numCols, 2)}>{controlTypes[r.type]}</td>
                         </tr>
                       ))}
                     </tbody>

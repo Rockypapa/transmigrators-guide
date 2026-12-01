@@ -1,0 +1,30 @@
+{
+  "id": "faraday-disk",
+  "order": 75,
+  "title": "法拉第盘 · 磁场中旋转的铜盘",
+  "scale": "单位 cm · 正视示意，瓦级输出",
+  "intro": "铜盘在两磁极之间旋转，盘面切割磁力线，盘心与盘缘之间产生感应电动势；电刷分别压在盘心和盘缘，把电流引出。手摇永磁机只能输出瓦级电力，但足以驱动电报、电镀与演示。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='376' x2='720' y2='376'/><circle class='td-p td-paper-fill' cx='360' cy='230' r='100'/><circle class='td-t' cx='360' cy='230' r='84'/><circle class='td-p td-paper-fill' cx='360' cy='230' r='14'/><rect class='td-p td-soft' x='232' y='170' width='28' height='120' rx='3'/><rect class='td-p td-soft' x='460' y='170' width='28' height='120' rx='3'/><text class='td-txt td-txt-s' x='246' y='158' text-anchor='middle'>N</text><text class='td-txt td-txt-s' x='474' y='158' text-anchor='middle'>S</text><line class='td-p' x1='180' y1='230' x2='560' y2='230'/><circle class='td-p td-paper-fill' cx='560' cy='230' r='18'/><line class='td-p' x1='560' y1='212' x2='604' y2='196'/><circle class='td-p td-paper-fill' cx='610' cy='192' r='8'/><rect class='td-p td-paper-fill' x='338' y='118' width='44' height='14' rx='2'/><rect class='td-p td-paper-fill' x='338' y='328' width='44' height='14' rx='2'/><line class='td-p' x1='360' y1='132' x2='360' y2='110'/><line class='td-p' x1='360' y1='328' x2='360' y2='350'/><line class='td-p' x1='360' y1='110' x2='640' y2='110'/><line class='td-p' x1='360' y1='350' x2='640' y2='350'/><line class='td-p' x1='640' y1='110' x2='640' y2='276'/><line class='td-p' x1='640' y1='350' x2='640' y2='344'/><circle class='td-p td-paper-fill' cx='650' cy='310' r='34'/><circle class='td-t' cx='650' cy='310' r='24'/><line class='td-p' x1='650' y1='310' x2='662' y2='288'/><circle class='td-p' cx='650' cy='310' r='4'/><path class='td-hid' d='M300 150 C340 170 380 170 420 150'/><path class='td-hid' d='M300 310 C340 290 380 290 420 310'/><line class='td-t' x1='360' y1='230' x2='440' y2='164'/><circle class='td-p td-paper-fill' cx='444' cy='160' r='6'/><text class='td-txt td-txt-s' x='650' y='390' text-anchor='middle'>电流表</text>",
+  "callouts": [
+    { "no": 1, "x": 400, "y": 260, "tx": 470, "ty": 300 },
+    { "no": 2, "x": 246, "y": 200, "tx": 170, "ty": 170 },
+    { "no": 3, "x": 360, "y": 126, "tx": 270, "ty": 96 },
+    { "no": 4, "x": 560, "y": 230, "tx": 560, "ty": 300 },
+    { "no": 5, "x": 300, "y": 230, "tx": 240, "ty": 260 },
+    { "no": 6, "x": 650, "y": 310, "tx": 720, "ty": 300 }
+  ],
+  "parts": [
+    { "no": 1, "name": "铜盘", "spec": "厚 1–3 mm 的紫铜圆盘，盘面平整，与磁极气隙 1–3 mm" },
+    { "no": 2, "name": "磁极", "spec": "永磁体或电磁铁，N/S 两极夹住盘缘，磁力线穿过盘面" },
+    { "no": 3, "name": "电刷", "spec": "铜片或碳块，分别压在盘缘与盘心，接触压力要稳定" },
+    { "no": 4, "name": "集流环", "spec": "盘轴上的铜环，把盘心电流引到外电路" },
+    { "no": 5, "name": "转轴", "spec": "铁轴或黄铜轴，装轴承与手摇曲柄，转动要平稳" },
+    { "no": 6, "name": "电流表", "spec": "检流计或小灯泡，显示感应电流方向与大小" }
+  ],
+  "notes": [
+    "转速越高电压越高，但电刷火花与摩擦也越大。",
+    "磁极与铜盘的气隙越小，磁阻越低，输出越好；但盘面不能蹭到磁极。",
+    "电刷接触不良会时有时无，先检查接触面再怀疑磁铁。"
+  ]
+}

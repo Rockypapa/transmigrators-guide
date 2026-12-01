@@ -1,0 +1,30 @@
+{
+  "id": "seed-drill",
+  "order": 46,
+  "title": "耧车 · 三脚条播机侧视",
+  "scale": "单位 cm · 侧视示意，三脚只画出一脚",
+  "intro": "耧车把开沟、下种、覆土合成一道工序。耧斗里的种子经闸板落入三根输种管，耧脚在田面开出浅沟，种子随即落下并被覆土。行距由三脚间距决定，播量由闸板开口决定。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='352' x2='720' y2='352'/><path class='td-p td-paper-fill' d='M250 252 L560 252 L560 274 L250 274 Z'/><path class='td-p td-paper-fill' d='M300 158 L444 158 L424 232 L320 232 Z'/><path class='td-p td-soft' d='M324 232 L420 232 L412 248 L332 248 Z'/><line class='td-p' x1='338' y1='248' x2='326' y2='330'/><line class='td-p' x1='360' y1='248' x2='354' y2='330'/><line class='td-p' x1='384' y1='248' x2='382' y2='330'/><path class='td-p' d='M314 330 L342 330 L334 352 L322 352 Z'/><path class='td-p' d='M362 330 L390 330 L386 352 L366 352 Z'/><path class='td-p' d='M374 330 L402 330 L398 352 L378 352 Z'/><line class='td-p' x1='250' y1='262' x2='182' y2='300'/><circle class='td-p td-paper-fill' cx='170' cy='306' r='10'/><line class='td-p' x1='560' y1='262' x2='650' y2='232'/><line class='td-p' x1='560' y1='274' x2='642' y2='296'/><line class='td-hid' x1='322' y1='352' x2='322' y2='386'/><line class='td-hid' x1='398' y1='352' x2='398' y2='386'/><line class='td-dim' x1='322' y1='386' x2='398' y2='386' marker-start='url(#__A__)' marker-end='url(#__A__)'/><text class='td-txt td-txt-s' x='360' y='410' text-anchor='middle'>行距 20–30</text><line class='td-dim' x1='300' y1='148' x2='444' y2='148' marker-start='url(#__A__)' marker-end='url(#__A__)'/><text class='td-txt td-txt-s' x='372' y='134' text-anchor='middle'>耧斗容种</text>",
+  "callouts": [
+    { "no": 1, "x": 372, "y": 180, "tx": 560, "ty": 120 },
+    { "no": 2, "x": 372, "y": 240, "tx": 600, "ty": 196 },
+    { "no": 3, "x": 356, "y": 300, "tx": 238, "ty": 250 },
+    { "no": 4, "x": 382, "y": 348, "tx": 448, "ty": 392 },
+    { "no": 5, "x": 270, "y": 263, "tx": 206, "ty": 196 },
+    { "no": 6, "x": 170, "y": 306, "tx": 92, "ty": 342 }
+  ],
+  "parts": [
+    { "no": 1, "name": "耧斗", "spec": "木板拼成上大下小的斗，容种 5–15 L，底部留狭长漏口" },
+    { "no": 2, "name": "播量闸板", "spec": "插在漏口下方的活动木片，按种子大小调开口 2–8 mm" },
+    { "no": 3, "name": "输种管", "spec": "竹管或中空木管，上口接闸板，下口对准耧脚后方" },
+    { "no": 4, "name": "耧脚", "spec": "三只硬木或包铁开沟器，行距 20–30 cm，入土 3–6 cm" },
+    { "no": 5, "name": "耧架与扶手", "spec": "硬木榫接，扶手高度按扶耧者身高，尾部可挂配重" },
+    { "no": 6, "name": "牵引环", "spec": "铁环或硬木环，接牛马套绳，牵引高度略高于耧脚" }
+  ],
+  "notes": [
+    "播种前先在晒场试播，量出一尺内落粒数，再下田。",
+    "湿土粘耧脚时，把耧脚后缘削薄，或等田面稍干再播。",
+    "三脚的行距要与代田法的沟垄对齐，否则中耕时容易伤苗。"
+  ]
+}

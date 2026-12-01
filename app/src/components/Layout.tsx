@@ -59,6 +59,10 @@ export const IconPulse = () => (
 export const IconMineral = () => (
   <svg {...svgProps}><path d="M12 3 5 9l2.5 10h9L19 9l-7-6Z" /><path d="M5 9h14" /><path d="m12 3-2 6 2 10 2-10-2-6Z" /></svg>
 )
+/** 文化经商 · 天平 */
+export const IconTrade = () => (
+  <svg {...svgProps}><path d="M12 4v17" /><path d="M7 21h10" /><path d="M4 7h16" /><path d="M4 7 1.6 12.2a3.2 3.2 0 0 0 4.8 0L4 7Z" /><path d="M20 7l-2.4 5.2a3.2 3.2 0 0 0 4.8 0L20 7Z" /></svg>
+)
 export const IconFlash = () => (
   <svg {...svgProps}><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2Z" /></svg>
 )

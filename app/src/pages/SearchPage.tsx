@@ -1,20 +1,21 @@
 import { useEffect, useMemo, useState } from 'react'
 import type { ReactNode } from 'react'
-import { eras, medicalGuides, mineralSites, polities, searchAll, survivalGuides, techCatalogMeta } from '../data/access'
+import { cultureGuides, cultureMoney, culturePrices, cultureRoutes, eras, medicalGuides, mineralSites, polities, searchAll, survivalGuides, techCatalogMeta } from '../data/access'
 import type { SearchHit } from '../data/access'
 import { IconClose, IconSearch, SegmentedControl, SegmentedPanel } from '../components/Layout'
 
-const HOT = ['取火', '净水', '蛇咬', '疟疾', '青霉素', '金矿', '硝石', '铜绿山', '明朝']
+const HOT = ['取火', '净水', '疟疾', '青霉素', '金矿', '硝石', '白银', '盐引', '香料', '明朝']
 
 const KIND_LABEL: Record<SearchHit['kind'], string> = {
   golden: '科技详解',
   technode: '科技节点',
   medical: '医学',
-  survival: '求生',
+  survival: '生存',
   dynasty: '政权',
   era: '疆域',
   global: '史地',
   mineral: '矿藏',
+  culture: '文化经商',
 }
 
 const HIST_KEY = 'czzn.search.history'
@@ -60,6 +61,7 @@ export function SearchPage({
   onGolden,
   onTechNode,
   onMedical,
+  onCulture,
   onMineral,
   onSurvival,
   onDynasty,
@@ -72,6 +74,7 @@ export function SearchPage({
   onGolden: (id: string) => void
   onTechNode: (id: string) => void
   onMedical: (id: string) => void
+  onCulture: (id: string) => void
   onMineral: (id: string) => void
   onSurvival: (id: string) => void
   onDynasty: (id: string) => void
@@ -96,6 +99,7 @@ export function SearchPage({
       golden: hits.filter((h) => h.kind === 'golden').length,
       technode: hits.filter((h) => h.kind === 'technode').length,
       medical: hits.filter((h) => h.kind === 'medical').length,
+      culture: hits.filter((h) => h.kind === 'culture').length,
       mineral: hits.filter((h) => h.kind === 'mineral').length,
       survival: hits.filter((h) => h.kind === 'survival').length,
       dynasty: hits.filter((h) => h.kind === 'dynasty').length,
@@ -105,7 +109,7 @@ export function SearchPage({
     [hits],
   )
   const shown = kind === 'all' ? hits : hits.filter((h) => h.kind === kind)
-  const groups: SearchHit['kind'][] = kind === 'all' ? ['golden', 'technode', 'medical', 'mineral', 'survival', 'dynasty', 'era', 'global'] : [kind]
+  const groups: SearchHit['kind'][] = kind === 'all' ? ['golden', 'technode', 'medical', 'mineral', 'culture', 'survival', 'dynasty', 'era', 'global'] : [kind]
 
   const commitHistory = (text: string) => {
     const t = text.trim()
@@ -122,6 +126,7 @@ export function SearchPage({
     if (h.kind === 'golden') onGolden(h.id)
     else if (h.kind === 'technode') onTechNode(h.id)
     else if (h.kind === 'medical') onMedical(h.id)
+    else if (h.kind === 'culture') onCulture(h.id)
     else if (h.kind === 'mineral') onMineral(h.id)
     else if (h.kind === 'survival') onSurvival(h.id)
     else if (h.kind === 'dynasty') onDynasty(h.id)
@@ -140,7 +145,7 @@ export function SearchPage({
           onKeyDown={(e) => {
             if (e.key === 'Enter') commitHistory(q)
           }}
-          placeholder="搜求生 / 科技 / 医学 / 矿藏 / 朝代 / 疆域…"
+          placeholder="搜生存 / 科技 / 医学 / 矿藏 / 文化经商…"
           enterKeyHint="search"
           aria-label="搜索关键词"
         />
@@ -185,7 +190,7 @@ export function SearchPage({
 
           <div className="card">
             <p className="setting-desc">
-              搜索范围覆盖：{survivalGuides.length} 篇求生指南、科技总目录 {techCatalogMeta.total} 项（{techCatalogMeta.entries} 篇详解 + {techCatalogMeta.nodes} 个科技节点）、{medicalGuides.length} 篇疾病医学、{mineralSites.length} 处矿藏（古今地名/矿种/开采方法）、{polities.length} 个政权档案（名称/皇族/都城/君主/大事记）、{eras.length} 个时代疆域描述。
+              搜索范围覆盖：{survivalGuides.length} 篇生存基座（求生指南）、科技总目录 {techCatalogMeta.total} 项（{techCatalogMeta.entries} 篇详解 + {techCatalogMeta.nodes} 个科技节点）、{medicalGuides.length} 篇疾病医学、{mineralSites.length} 处矿藏（古今地名/矿种/开采方法）、{cultureGuides.length} 篇文化经商（另有 {cultureMoney.length} 条币制、{culturePrices.length} 类价差、{cultureRoutes.length} 条路线）、{polities.length} 个政权档案（名称/皇族/都城/君主/大事记）、{eras.length} 个时代疆域描述。
               更多模块上线后自动纳入检索。
             </p>
           </div>
@@ -205,6 +210,7 @@ export function SearchPage({
               { id: 'golden', label: KIND_LABEL.golden, count: counts.golden },
               { id: 'technode', label: KIND_LABEL.technode, count: counts.technode },
               { id: 'medical', label: KIND_LABEL.medical, count: counts.medical },
+              { id: 'culture', label: KIND_LABEL.culture, count: counts.culture },
               { id: 'mineral', label: KIND_LABEL.mineral, count: counts.mineral },
               { id: 'dynasty', label: KIND_LABEL.dynasty, count: counts.dynasty },
               { id: 'era', label: KIND_LABEL.era, count: counts.era },

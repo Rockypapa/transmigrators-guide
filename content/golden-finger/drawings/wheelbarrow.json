@@ -1,0 +1,30 @@
+{
+  "id": "wheelbarrow",
+  "order": 69,
+  "title": "独轮车 · 轮轴与把手",
+  "scale": "单位 cm · 侧视示意，载重 100–200 kg",
+  "intro": "独轮车把载荷集中在一个轮子上，轮子承担大部分重量，人手只负责平衡与推进。货斗重心要靠近轮轴，把手高度与推车人腰部齐平；下坡时靠人后拉与支脚控制。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='376' x2='720' y2='376'/><circle class='td-p' cx='210' cy='306' r='42'/><circle class='td-t' cx='210' cy='306' r='30'/><circle class='td-p td-paper-fill' cx='210' cy='306' r='10'/><line class='td-t' x1='210' y1='264' x2='210' y2='348'/><line class='td-t' x1='168' y1='306' x2='252' y2='306'/><line class='td-t' x1='180' y1='276' x2='240' y2='336'/><line class='td-t' x1='240' y1='276' x2='180' y2='336'/><line class='td-p' x1='210' y1='306' x2='620' y2='250'/><line class='td-p' x1='210' y1='316' x2='620' y2='268'/><path class='td-p td-paper-fill' d='M290 274 L560 226 L574 252 L304 296 Z'/><path class='td-p td-paper-fill' d='M300 296 L574 252 L574 274 L304 314 Z'/><line class='td-p' x1='560' y1='238' x2='650' y2='212'/><line class='td-p' x1='570' y1='264' x2='650' y2='246'/><path class='td-p td-paper-fill' d='M640 204 L664 200 L664 224 L640 228 Z'/><path class='td-p td-paper-fill' d='M636 238 L660 238 L660 262 L636 262 Z'/><line class='td-p' x1='500' y1='282' x2='500' y2='360'/><path class='td-p' d='M486 360 L514 360'/><line class='td-dim' x1='210' y1='348' x2='210' y2='390'/><line class='td-dim' x1='210' y1='390' x2='640' y2='390' marker-start='url(#__A__)' marker-end='url(#__A__)'/><text class='td-txt td-txt-s' x='420' y='412' text-anchor='middle'>轮距 100–140</text>",
+  "callouts": [
+    { "no": 1, "x": 210, "y": 306, "tx": 120, "ty": 250 },
+    { "no": 2, "x": 400, "y": 264, "tx": 360, "ty": 190 },
+    { "no": 3, "x": 646, "y": 220, "tx": 690, "ty": 160 },
+    { "no": 4, "x": 430, "y": 260, "tx": 520, "ty": 200 },
+    { "no": 5, "x": 210, "y": 316, "tx": 120, "ty": 320 },
+    { "no": 6, "x": 500, "y": 356, "tx": 580, "ty": 350 }
+  ],
+  "parts": [
+    { "no": 1, "name": "车轮", "spec": "硬木轮或辐条轮，直径 40–60 cm，外箍铁圈耐磨" },
+    { "no": 2, "name": "车架", "spec": "两根硬木纵梁，前窄后宽，承受货斗与把手传来的力" },
+    { "no": 3, "name": "把手", "spec": "硬木手柄，高 60–80 cm，末端略上翘，便于提拉" },
+    { "no": 4, "name": "货斗", "spec": "木板或竹编斗，重心放在轮轴正上方，前后配重可调" },
+    { "no": 5, "name": "轮轴", "spec": "硬木轴或铁轴，轴套磨损后可换，定期涂脂" },
+    { "no": 6, "name": "支脚", "spec": "两根短腿，停车时支撑车体，避免货斗着地" }
+  ],
+  "notes": [
+    "装货时把重物放在轮轴上方，人只需平衡，不要全压在两臂上。",
+    "下坡要倒着拉或加刹车绳，独轮车翻车比两轮车更难救。",
+    "轴套干磨会很快松旷，每班上一次脂。"
+  ]
+}

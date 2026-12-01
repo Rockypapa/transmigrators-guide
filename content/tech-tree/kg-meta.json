@@ -19,10 +19,10 @@
     { "kg": "lodestone", "domain": "material", "difficulty": 2, "feasibility": "hand" },
     { "kg": "pot-clay", "domain": "material", "difficulty": 2, "feasibility": "workshop" },
     { "kg": "alloy-bronze", "domain": "material", "difficulty": 3, "feasibility": "workshop" },
-    { "kg": "iron-smelt", "domain": "material", "difficulty": 4, "feasibility": "workshop-plus" },
-    { "kg": "glass-melt", "domain": "material", "difficulty": 4, "feasibility": "workshop-plus" },
+    { "kg": "iron-smelt", "domain": "material", "difficulty": 4, "feasibility": "workshop-plus", "caution": "块炼铁与炒钢可在作坊级完成，但炉温、鼓风与矿石品位决定产量；连续冶炼与铸铁需要更大炉体、耐火材料与稳定原料，个人不要贸然建高炉。" },
+    { "kg": "glass-melt", "domain": "material", "difficulty": 4, "feasibility": "workshop-plus", "caution": "熔制玻璃需要 1400℃ 以上持续高温与低铁原料；普通陶窑温度不够，窑衬还会被玻璃液侵蚀。坩埚小批量试熔可以，但无色透明玻璃需要更纯的原料与更严格的温度控制。" },
     { "kg": "glaze", "domain": "material", "difficulty": 3, "feasibility": "workshop" },
-    { "kg": "mirror", "domain": "material", "difficulty": 4, "feasibility": "workshop-plus" },
+    { "kg": "mirror", "domain": "material", "difficulty": 4, "feasibility": "workshop-plus", "caution": "玻璃镜需要平整玻璃、锡汞齐背镀与熟练抛光；汞蒸气剧毒，通风不良会中毒。没有平板玻璃与可靠防护时，不要在家尝试汞齐镀镜。" },
 
     { "kg": "saltpeter", "domain": "chemical", "difficulty": 3, "feasibility": "workshop" },
     { "kg": "sulfur", "domain": "chemical", "difficulty": 2, "feasibility": "workshop" },

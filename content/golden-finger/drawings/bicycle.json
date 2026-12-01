@@ -1,0 +1,30 @@
+{
+  "id": "bicycle",
+  "order": 72,
+  "title": "脚踏两轮车 · 车架与链条",
+  "scale": "单位 cm · 侧视示意，链条驱动后轮",
+  "intro": "两轮前后排布，脚踏曲柄经链条带动后轮。链条把踏频放大到车轮转速，车架把载荷分配到两轮；前叉可转向，车闸压轮缘减速。难点是链条、轴承与轮圈的同轴度。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='376' x2='720' y2='376'/><circle class='td-p' cx='210' cy='292' r='72'/><circle class='td-t' cx='210' cy='292' r='58'/><circle class='td-p td-paper-fill' cx='210' cy='292' r='10'/><circle class='td-p' cx='556' cy='292' r='72'/><circle class='td-t' cx='556' cy='292' r='58'/><circle class='td-p td-paper-fill' cx='556' cy='292' r='10'/><line class='td-p' x1='210' y1='292' x2='338' y2='292'/><line class='td-p' x1='338' y1='292' x2='338' y2='206'/><line class='td-p' x1='338' y1='206' x2='430' y2='206'/><line class='td-p' x1='430' y1='206' x2='556' y2='292'/><line class='td-p' x1='338' y1='292' x2='430' y2='206'/><line class='td-p' x1='430' y1='206' x2='338' y2='292'/><line class='td-p' x1='430' y1='206' x2='430' y2='160'/><line class='td-p' x1='430' y1='160' x2='460' y2='150'/><path class='td-p td-soft' d='M428 148 L470 146 L472 160 L430 162 Z'/><line class='td-p' x1='210' y1='292' x2='190' y2='206'/><line class='td-p' x1='190' y1='206' x2='170' y2='196'/><line class='td-p' x1='150' y1='196' x2='210' y2='196'/><line class='td-p' x1='210' y1='196' x2='230' y2='206'/><circle class='td-p' cx='338' cy='292' r='24'/><circle class='td-t' cx='338' cy='292' r='12'/><path class='td-p' d='M338 268 L338 240'/><path class='td-p' d='M338 316 L338 344'/><path class='td-p td-paper-fill' d='M326 238 L350 238 L350 248 L326 248 Z'/><path class='td-p td-paper-fill' d='M326 336 L350 336 L350 346 L326 346 Z'/><path class='td-hid' d='M338 268 L556 236'/><path class='td-hid' d='M338 316 L556 348'/><circle class='td-p' cx='556' cy='292' r='24'/><circle class='td-t' cx='556' cy='292' r='12'/><path class='td-p td-soft' d='M260 214 L300 206 L306 216 L266 224 Z'/><text class='td-txt td-txt-s' x='390' y='382' text-anchor='middle'>轮径 60–70</text>",
+  "callouts": [
+    { "no": 1, "x": 210, "y": 220, "tx": 120, "ty": 190 },
+    { "no": 2, "x": 556, "y": 220, "tx": 640, "ty": 190 },
+    { "no": 3, "x": 430, "y": 206, "tx": 500, "ty": 130 },
+    { "no": 4, "x": 338, "y": 292, "tx": 260, "ty": 330 },
+    { "no": 5, "x": 470, "y": 268, "tx": 560, "ty": 200 },
+    { "no": 6, "x": 180, "y": 196, "tx": 110, "ty": 140 }
+  ],
+  "parts": [
+    { "no": 1, "name": "前轮", "spec": "辐条轮，轮径 60–70 cm，轮圈要正，辐条张力均匀" },
+    { "no": 2, "name": "后轮", "spec": "同前轮，后轴装飞轮与链轮，承受驱动扭矩" },
+    { "no": 3, "name": "车架", "spec": "三角车架，硬木包铁或钢管，座管与头管角度决定操控" },
+    { "no": 4, "name": "曲柄", "spec": "左右曲柄相差 180°，柄长 15–18 cm，脚踏装轴承" },
+    { "no": 5, "name": "链条", "spec": "滚子链或皮带的替代，链轮齿数与后飞轮决定传动比" },
+    { "no": 6, "name": "车把与前叉", "spec": "前叉可转向，车把宽度与后掠角影响操控与舒适" }
+  ],
+  "notes": [
+    "链条松紧以上下摆动 1–2 cm 为宜，太紧会磨损轴承。",
+    "木轮包铁的前驱车不需要链条，作坊即可做，但骑起来更颠。",
+    "下坡前先检查刹车，木轮圈遇水制动会明显变差。"
+  ]
+}

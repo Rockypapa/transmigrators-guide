@@ -1,0 +1,30 @@
+{
+  "id": "lens-grinding",
+  "order": 50,
+  "title": "磨镜 · 镜片与抛光",
+  "scale": "单位 cm · 左：研磨 右：成品透镜",
+  "intro": "镜片先粗磨出球面，再逐级换细磨料，最后用沥青盘抛光。镜片曲率半径决定焦距：曲率越弯，焦距越短。粗磨用砂，细磨用石英粉或刚玉粉，抛光用氧化铁红。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='380' x2='720' y2='380'/><rect class='td-p td-soft' x='118' y='330' width='204' height='34' rx='6'/><line class='td-p' x1='220' y1='330' x2='220' y2='262'/><ellipse class='td-p td-paper-fill' cx='220' cy='256' rx='74' ry='18'/><path class='td-p' d='M146 234 C172 176 268 176 294 234'/><path class='td-hid' d='M146 234 C172 186 268 186 294 234'/><line class='td-p' x1='220' y1='190' x2='220' y2='152'/><circle class='td-p td-paper-fill' cx='220' cy='144' r='9'/><path class='td-w' d='M160 250 C190 244 250 258 280 250'/><path class='td-p' d='M560 232 C512 232 512 328 560 328 C608 328 608 232 560 232 Z'/><line class='td-p' x1='560' y1='232' x2='560' y2='152'/><line class='td-p' x1='560' y1='328' x2='560' y2='392'/><line class='td-hid' x1='560' y1='152' x2='560' y2='392'/><circle class='td-p td-paper-fill' cx='560' cy='280' r='4'/><path class='td-w' d='M462 202 L556 276'/><path class='td-w' d='M658 202 L564 276'/><path class='td-w' d='M462 258 L556 280'/><path class='td-w' d='M658 258 L564 280'/><circle class='td-p' cx='560' cy='280' r='4'/><text class='td-txt td-txt-s' x='560' y='408' text-anchor='middle'>焦点 F</text><line class='td-dim' x1='560' y1='232' x2='700' y2='232'/><line class='td-dim' x1='560' y1='280' x2='700' y2='280'/><line class='td-dim' x1='700' y1='232' x2='700' y2='280' marker-start='url(#__A__)' marker-end='url(#__A__)'/><text class='td-txt td-txt-s' x='714' y='262'>f</text>",
+  "callouts": [
+    { "no": 1, "x": 220, "y": 256, "tx": 120, "ty": 178 },
+    { "no": 2, "x": 180, "y": 212, "tx": 92, "ty": 122 },
+    { "no": 3, "x": 262, "y": 206, "tx": 330, "ty": 150 },
+    { "no": 4, "x": 220, "y": 300, "tx": 330, "ty": 330 },
+    { "no": 5, "x": 560, "y": 280, "tx": 640, "ty": 350 },
+    { "no": 6, "x": 560, "y": 232, "tx": 650, "ty": 170 }
+  ],
+  "parts": [
+    { "no": 1, "name": "玻璃坯", "spec": "无气泡、条纹少的平板玻璃或坩埚玻璃，厚 3–8 mm" },
+    { "no": 2, "name": "粗磨盘", "spec": "铁盘或硬木盘，涂 60–120 目砂与水，磨出球面" },
+    { "no": 3, "name": "精磨与抛光盘", "spec": "先换 400–800 目石英粉，再用沥青盘加氧化铁红抛光" },
+    { "no": 4, "name": "主轴与卡具", "spec": "镜片用沥青粘在木卡具上，转速 60–200 r/min" },
+    { "no": 5, "name": "焦点与焦距", "spec": "平行光经凸透镜会聚于焦点，焦距 f 决定放大率与镜筒长度" },
+    { "no": 6, "name": "成品透镜", "spec": "凸透镜会聚、凹透镜发散；曲率半径决定焦距" }
+  ],
+  "notes": [
+    "每换一级磨料，镜片与工具都要洗净，粗砂粒残留会划伤镜面。",
+    "抛光时保持沥青盘微湿，太干发热、太稀抛不亮。",
+    "镜片边缘要倒角，装框时受力才不会崩边。"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "carriage",
+  "order": 70,
+  "title": "四轮马车 · 转向与板簧",
+  "scale": "单位 cm · 侧视示意，前轴铰接",
+  "intro": "四轮马车的前轴通过转盘与车厢铰接，可以相对后轴偏转，转弯半径因此变小。板簧把路面冲击变成缓慢弯曲，车厢不直接坐在硬轴上；辕杆把马的拉力传到车架。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='376' x2='720' y2='376'/><circle class='td-p' cx='230' cy='306' r='50'/><circle class='td-t' cx='230' cy='306' r='36'/><circle class='td-p td-paper-fill' cx='230' cy='306' r='10'/><circle class='td-p' cx='566' cy='306' r='60'/><circle class='td-t' cx='566' cy='306' r='44'/><circle class='td-p td-paper-fill' cx='566' cy='306' r='10'/><line class='td-p' x1='230' y1='306' x2='566' y2='306'/><rect class='td-p td-paper-fill' x='270' y='196' width='300' height='54' rx='4'/><path class='td-p td-paper-fill' d='M270 196 L290 166 L550 166 L570 196 Z'/><rect class='td-p td-paper-fill' x='300' y='176' width='50' height='30' rx='2'/><rect class='td-p td-paper-fill' x='370' y='176' width='50' height='30' rx='2'/><rect class='td-p td-paper-fill' x='440' y='176' width='50' height='30' rx='2'/><path class='td-p' d='M230 280 C260 254 320 254 360 280'/><path class='td-p' d='M430 280 C480 250 540 250 580 280'/><path class='td-p' d='M230 280 L230 306'/><path class='td-p' d='M566 280 L566 306'/><circle class='td-p td-paper-fill' cx='230' cy='274' r='14'/><line class='td-p' x1='230' y1='260' x2='120' y2='286'/><line class='td-p' x1='230' y1='268' x2='120' y2='312'/><line class='td-p' x1='120' y1='286' x2='84' y2='292'/><line class='td-p' x1='120' y1='312' x2='84' y2='306'/><path class='td-p' d='M270 250 L250 306'/><path class='td-p td-soft' d='M640 250 L664 246 L664 270 L640 274 Z'/><line class='td-p' x1='640' y1='262' x2='566' y2='250'/><circle class='td-p td-paper-fill' cx='566' cy='246' r='7'/><line class='td-dim' x1='230' y1='366' x2='566' y2='366'/><text class='td-txt td-txt-s' x='398' y='392' text-anchor='middle'>轴距 200–300</text>",
+  "callouts": [
+    { "no": 1, "x": 230, "y": 274, "tx": 300, "ty": 128 },
+    { "no": 2, "x": 360, "y": 274, "tx": 390, "ty": 138 },
+    { "no": 3, "x": 430, "y": 214, "tx": 470, "ty": 128 },
+    { "no": 4, "x": 566, "y": 306, "tx": 660, "ty": 330 },
+    { "no": 5, "x": 120, "y": 300, "tx": 66, "ty": 250 },
+    { "no": 6, "x": 650, "y": 262, "tx": 690, "ty": 196 }
+  ],
+  "parts": [
+    { "no": 1, "name": "前轴转向", "spec": "前轴与车厢之间装转盘，可相对偏转 30–40°，减小转弯半径" },
+    { "no": 2, "name": "板簧", "spec": "3–8 片弧形钢片叠成，片间润滑，两端挂在车架与车轴上" },
+    { "no": 3, "name": "车厢", "spec": "硬木框架加木板，重心低，前部留车夫座，后部载货" },
+    { "no": 4, "name": "车轮", "spec": "前轮小、后轮大，轮径按载荷；铁箍热套，轴套可换" },
+    { "no": 5, "name": "辕杆", "spec": "两根硬木杆，前端接马具，后端铰接在前轴转盘上" },
+    { "no": 6, "name": "制动", "spec": "手拉木闸或铁闸，压在后轮踏面，下坡时控制速度" }
+  ],
+  "notes": [
+    "前轮要小于后轮，给转向留出空间，否则车厢会碰轮。",
+    "板簧夹紧螺栓不能拧死，要留片间相对滑动。",
+    "重载下坡必须用制动或拖木，不能只靠马匹后坐。"
+  ]
+}

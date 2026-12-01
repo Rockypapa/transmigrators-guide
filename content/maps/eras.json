@@ -11,6 +11,7 @@
       "id": "xia", "name": "夏", "start": -2070, "end": -1600,
       "desc": "部落联盟方国格局，王畿限于晋南豫西，周边部族时服时叛。",
       "control": { "zhongyuan": "core", "hebei": "vassal", "shandong": "vassal", "guanzhong": "vassal", "hetao": "sphere", "jingchu": "sphere", "jiangnan": "sphere" },
+      "holders": { "hebei": "韦·顾", "shandong": "有仍氏", "guanzhong": "有扈氏", "hetao": "荤粥", "jingchu": "三苗", "jiangnan": "百越" },
       "foreignLabels": [],
       "world": [
         { "name": "古埃及", "note": "中王国时期" },
@@ -22,6 +23,7 @@
       "id": "shang", "name": "商", "start": -1600, "end": -1046,
       "desc": "王畿扩至豫北冀南，青铜礼器与甲骨占卜鼎盛，四方方伯服属。",
       "control": { "zhongyuan": "core", "hebei": "core", "guanzhong": "vassal", "shandong": "vassal", "hetao": "vassal", "jingchu": "sphere", "jiangnan": "sphere", "bashu": "sphere" },
+      "holders": { "guanzhong": "周方", "shandong": "奄·蒲姑", "hetao": "鬼方", "jingchu": "荆楚", "jiangnan": "百越", "bashu": "蜀·巴" },
       "foreignLabels": [],
       "world": [
         { "name": "赫梯", "note": "安纳托利亚铁器帝国兴起" },
@@ -33,6 +35,7 @@
       "id": "xizhou", "name": "西周", "start": -1046, "end": -771,
       "desc": "封建亲戚以藩屏周，姬姓诸侯分据战略要地，王畿在关中与洛邑。",
       "control": { "zhongyuan": "core", "guanzhong": "core", "hebei": "core", "shandong": "core", "hetao": "core", "jingchu": "vassal", "jiangnan": "vassal", "bashu": "vassal", "liaodong": "sphere" },
+      "holders": { "jingchu": "楚", "jiangnan": "吴·越", "bashu": "巴·蜀", "liaodong": "肃慎·东胡" },
       "foreignLabels": [],
       "world": [
         { "name": "新亚述", "note": "铁骑帝国席卷西亚" },
@@ -44,6 +47,7 @@
       "id": "chunqiu", "name": "春秋", "start": -770, "end": -476,
       "desc": "王纲解纽，齐晋秦楚争霸，尊王攘夷；吴越崛起于东南。",
       "control": { "zhongyuan": "core", "guanzhong": "vassal", "hebei": "vassal", "shandong": "vassal", "jingchu": "vassal", "jiangnan": "vassal", "hetao": "sphere", "bashu": "vassal", "liaodong": "sphere" },
+      "holders": { "zhongyuan": "周室", "guanzhong": "秦", "hebei": "晋", "shandong": "齐·鲁", "jingchu": "楚", "jiangnan": "吴·越", "hetao": "戎狄", "bashu": "巴·蜀", "liaodong": "燕·东胡" },
       "foreignLabels": [],
       "world": [
         { "name": "罗马", "note": "王政时代终结，共和国建立（前509）" },
@@ -55,6 +59,7 @@
       "id": "zhanguo", "name": "战国", "start": -475, "end": -221,
       "desc": "七雄并立，变法竞赛，铁器牛耕普及，华夏文明青春期总爆发。",
       "control": { "zhongyuan": "core", "guanzhong": "vassal", "bashu": "vassal", "hebei": "vassal", "shandong": "vassal", "jingchu": "vassal", "jiangnan": "vassal", "hetao": "sphere", "liaodong": "sphere", "yungui": "sphere" },
+      "holders": { "zhongyuan": "三晋", "guanzhong": "秦", "hebei": "赵·燕", "shandong": "齐", "jingchu": "楚", "jiangnan": "楚", "hetao": "匈奴", "bashu": "秦", "liaodong": "燕", "yungui": "夜郎·滇" },
       "foreignLabels": [],
       "world": [
         { "name": "亚历山大帝国", "note": "东征至印度河（前327）" },
@@ -66,6 +71,8 @@
       "id": "qin", "name": "秦", "start": -221, "end": -207,
       "desc": "首次大一统：郡县到底、书同文车同轨，北却匈奴南平百越。",
       "control": { "zhongyuan": "core", "hebei": "core", "shandong": "core", "guanzhong": "core", "hetao": "core", "bashu": "core", "jingchu": "core", "jiangnan": "core", "lingnan": "core", "hexi": "sphere", "minyue": "vassal", "yungui": "vassal" },
+      "holders": { "hexi": "月氏匈奴", "yungui": "夜郎·滇" },
+      "offices": { "minyue": "闽中郡" },
       "foreignLabels": [{ "name": "匈奴", "at": "menggu" }],
       "world": [
         { "name": "罗马共和国", "note": "布匿战争前夜" },
@@ -77,6 +84,8 @@
       "id": "xihan", "name": "西汉", "start": -202, "end": 8,
       "desc": "文景休养、武帝拓边，河西置郡、西域都护，丝路凿空。",
       "control": { "zhongyuan": "core", "hebei": "core", "shandong": "core", "guanzhong": "core", "hetao": "core", "hexi": "core", "bashu": "core", "jingchu": "core", "jiangnan": "core", "minyue": "core", "lingnan": "core", "xiyu": "vassal", "yungui": "vassal", "dongbei": "sphere", "liaodong": "sphere" },
+      "holders": { "dongbei": "夫余肃慎" },
+      "offices": { "xiyu": "西域都护府" },
       "foreignLabels": [{ "name": "匈奴", "at": "menggu" }],
       "world": [
         { "name": "罗马", "note": "共和国转向帝国" },
@@ -88,6 +97,7 @@
       "id": "xin", "name": "新", "start": 9, "end": 23,
       "desc": "王莽托古改制触怒豪强，天下大乱，西域关系亦中断。",
       "control": { "zhongyuan": "core", "hebei": "core", "shandong": "core", "guanzhong": "core", "hetao": "core", "hexi": "core", "bashu": "core", "jingchu": "core", "jiangnan": "core", "lingnan": "core", "xiyu": "none", "yungui": "vassal" },
+      "holders": { "yungui": "西南夷" },
       "foreignLabels": [{ "name": "匈奴", "at": "menggu" }],
       "world": [
         { "name": "罗马", "note": "提比略治世" },
@@ -98,6 +108,8 @@
       "id": "donghan", "name": "东汉", "start": 25, "end": 220,
       "desc": "光武中兴，班超再通西域，造纸术问世；末年黄巾一起而土崩。",
       "control": { "zhongyuan": "core", "hebei": "core", "shandong": "core", "guanzhong": "core", "hetao": "core", "hexi": "core", "bashu": "core", "jingchu": "core", "jiangnan": "core", "minyue": "core", "lingnan": "core", "xiyu": "vassal", "yungui": "vassal", "liaodong": "sphere" },
+      "holders": { "liaodong": "乌桓鲜卑" },
+      "offices": { "xiyu": "西域都护府" },
       "foreignLabels": [{ "name": "鲜卑/乌桓", "at": "menggu" }],
       "world": [
         { "name": "罗马帝国", "note": "五贤帝尾声" },
@@ -109,6 +121,7 @@
       "id": "sanguo", "name": "三国", "start": 220, "end": 280,
       "desc": "魏据中原，蜀有益州，吴抚江东，屯田开发江南荆襄。",
       "control": { "zhongyuan": "core", "hebei": "core", "shandong": "core", "guanzhong": "core", "hetao": "core", "hexi": "core", "liaodong": "core", "bashu": "core", "jingchu": "core", "jiangnan": "core", "minyue": "core", "lingnan": "core", "yungui": "vassal", "xiyu": "none" },
+      "holders": { "zhongyuan": "曹魏", "hebei": "曹魏", "shandong": "曹魏", "guanzhong": "曹魏", "hetao": "曹魏", "hexi": "曹魏", "liaodong": "曹魏", "bashu": "蜀汉", "jingchu": "魏·吴", "jiangnan": "孙吴", "minyue": "孙吴", "lingnan": "孙吴", "yungui": "蜀汉" },
       "foreignLabels": [{ "name": "鲜卑", "at": "menggu" }, { "name": "西域诸国", "at": "xiyu" }],
       "world": [
         { "name": "罗马", "note": "三世纪危机开端" },
@@ -119,6 +132,8 @@
       "id": "xijin", "name": "西晋", "start": 266, "end": 316,
       "desc": "短暂统一，门阀与宗王内耗，八王之乱后五胡入主中原。",
       "control": { "zhongyuan": "core", "hebei": "core", "shandong": "core", "guanzhong": "core", "hetao": "core", "hexi": "core", "bashu": "core", "jingchu": "core", "jiangnan": "core", "minyue": "core", "lingnan": "core", "liaodong": "core", "xiyu": "vassal", "yungui": "vassal", "dongbei": "vassal" },
+      "holders": { "dongbei": "夫余鲜卑" },
+      "offices": { "xiyu": "西域长史府" },
       "foreignLabels": [{ "name": "鲜卑", "at": "menggu" }],
       "world": [
         { "name": "罗马帝国", "note": "君士坦丁大帝时代" },
@@ -129,6 +144,7 @@
       "id": "dongjin", "name": "东晋十六国", "start": 317, "end": 420,
       "desc": "衣冠南渡据江东，北方五胡十六国迭起，淝水一战保半壁。",
       "control": { "jiangnan": "core", "jingchu": "core", "minyue": "core", "lingnan": "core", "yungui": "sphere", "zhongyuan": "foreign", "hebei": "foreign", "shandong": "foreign", "guanzhong": "foreign", "hetao": "foreign", "hexi": "foreign", "bashu": "foreign", "liaodong": "foreign" },
+      "holders": { "jiangnan": "东晋", "jingchu": "东晋", "minyue": "东晋", "lingnan": "东晋", "yungui": "爨氏", "zhongyuan": "十六国", "hebei": "十六国", "shandong": "十六国", "guanzhong": "前秦", "hetao": "十六国", "hexi": "前凉", "bashu": "成汉", "liaodong": "前燕" },
       "foreignLabels": [{ "name": "十六国", "at": "zhongyuan" }, { "name": "前燕", "at": "hebei" }, { "name": "成汉", "at": "bashu" }],
       "world": [
         { "name": "罗马帝国", "note": "东西分裂（395）" },
@@ -139,6 +155,7 @@
       "id": "nanbeichao", "name": "南北朝", "start": 420, "end": 589,
       "desc": "南朝坐断东南，北朝汉化改革；佛教鼎盛，均田府兵奠基隋唐。",
       "control": { "jiangnan": "core", "jingchu": "core", "minyue": "core", "lingnan": "core", "zhongyuan": "core", "hebei": "core", "shandong": "core", "guanzhong": "core", "hetao": "core", "hexi": "core", "yungui": "vassal", "bashu": "core" },
+      "holders": { "jiangnan": "南朝", "jingchu": "南朝", "minyue": "南朝", "lingnan": "南朝", "zhongyuan": "北朝", "hebei": "北朝", "shandong": "北朝", "guanzhong": "北朝", "hetao": "北朝", "hexi": "北朝", "bashu": "北朝", "yungui": "爨氏" },
       "foreignLabels": [{ "name": "柔然", "at": "menggu" }, { "name": "突厥（6世纪中）", "at": "xiyu" }],
       "world": [
         { "name": "拜占庭", "note": "查士丁尼编纂罗马法" },
@@ -149,6 +166,7 @@
       "id": "sui", "name": "隋", "start": 581, "end": 618,
       "desc": "再造统一，开皇之治；大运河贯通南北，科举与律令开后世制。",
       "control": { "zhongyuan": "core", "hebei": "core", "shandong": "core", "guanzhong": "core", "hetao": "core", "hexi": "core", "bashu": "core", "jingchu": "core", "jiangnan": "core", "minyue": "core", "lingnan": "core", "yungui": "vassal" },
+      "offices": { "yungui": "南宁州总管府" },
       "foreignLabels": [{ "name": "东/西突厥", "at": "menggu" }],
       "world": [
         { "name": "拜占庭", "note": "希拉克略王朝前夜" },
@@ -159,6 +177,8 @@
       "id": "tang", "name": "唐", "start": 618, "end": 907,
       "desc": "天可汗体系：安西、北庭都护控西域，安东都护府及辽东，吐蕃独霸高原。",
       "control": { "zhongyuan": "core", "hebei": "core", "shandong": "core", "guanzhong": "core", "hetao": "core", "hexi": "core", "bashu": "core", "jingchu": "core", "jiangnan": "core", "minyue": "core", "lingnan": "core", "xiyu": "vassal", "menggu": "vassal", "liaodong": "vassal", "dongbei": "vassal", "yungui": "vassal" },
+      "holders": { "yungui": "南诏" },
+      "offices": { "xiyu": "安西·北庭都护府", "menggu": "安北都护府", "liaodong": "安东都护府", "dongbei": "室韦都督府" },
       "foreignLabels": [{ "name": "吐蕃", "at": "zang" }, { "name": "渤海国", "at": "dongbei" }],
       "world": [
         { "name": "阿拉伯帝国", "note": "伍麦叶→阿拔斯，怛罗斯之战（751）" },
@@ -170,6 +190,7 @@
       "id": "wudai", "name": "五代十国", "start": 907, "end": 979,
       "desc": "中原五代走马换王，南方十国偏安富庶，契丹据燕云虎视河北。",
       "control": { "zhongyuan": "core", "jiangnan": "core", "bashu": "core", "lingnan": "core", "minyue": "core", "shandong": "core", "jingchu": "core", "guanzhong": "vassal", "hebei": "foreign", "hetao": "foreign", "hexi": "foreign", "liaodong": "foreign", "dongbei": "foreign", "yungui": "vassal" },
+      "holders": { "zhongyuan": "五代", "shandong": "五代", "guanzhong": "五代", "jiangnan": "吴·南唐", "bashu": "前蜀后蜀", "lingnan": "南汉", "minyue": "吴越·闽", "jingchu": "楚", "hebei": "辽", "hetao": "定难军", "hexi": "归义军", "liaodong": "辽", "dongbei": "渤海·辽", "yungui": "大理" },
       "foreignLabels": [{ "name": "契丹（辽）", "at": "menggu" }, { "name": "定难军（党项）", "at": "hexi" }],
       "world": [
         { "name": "拜占庭", "note": "马其顿王朝复兴" },
@@ -179,7 +200,8 @@
     {
       "id": "beisong", "name": "北宋", "start": 960, "end": 1127,
       "desc": "据有中原江南而缺燕云十六州，辽峙河北、西夏断河西，三朝并立。",
-      "control": { "zhongyuan": "core", "shandong": "core", "guanzhong": "core", "bashu": "core", "jingchu": "core", "jiangnan": "core", "minyue": "core", "lingnan": "core", "yungui": "core", "hebei": "foreign", "hetao": "foreign", "hexi": "foreign", "liaodong": "foreign", "dongbei": "foreign" },
+      "control": { "zhongyuan": "core", "shandong": "core", "guanzhong": "core", "bashu": "core", "jingchu": "core", "jiangnan": "core", "minyue": "core", "lingnan": "core", "yungui": "foreign", "hebei": "foreign", "hetao": "foreign", "hexi": "foreign", "liaodong": "foreign", "dongbei": "foreign" },
+      "holders": { "hebei": "辽", "hetao": "西夏", "hexi": "西夏", "liaodong": "辽", "dongbei": "辽", "yungui": "大理" },
       "foreignLabels": [{ "name": "辽", "at": "dongbei" }, { "name": "西夏", "at": "hexi" }],
       "world": [
         { "name": "神圣罗马", "note": "奥托加冕（962）" },
@@ -190,7 +212,8 @@
     {
       "id": "nansong", "name": "南宋", "start": 1127, "end": 1279,
       "desc": "偏安江左而经济文化再攀高峰；金据中原、西夏峙西北、蒙古高原崛起。",
-      "control": { "jiangnan": "core", "jingchu": "core", "minyue": "core", "lingnan": "core", "bashu": "core", "yungui": "core", "hexi": "foreign", "zhongyuan": "foreign", "hebei": "foreign", "shandong": "foreign", "guanzhong": "foreign", "hetao": "foreign", "menggu": "foreign", "liaodong": "foreign" },
+      "control": { "jiangnan": "core", "jingchu": "core", "minyue": "core", "lingnan": "core", "bashu": "core", "yungui": "foreign", "hexi": "foreign", "zhongyuan": "foreign", "hebei": "foreign", "shandong": "foreign", "guanzhong": "foreign", "hetao": "foreign", "menggu": "foreign", "liaodong": "foreign" },
+      "holders": { "jiangnan": "南宋", "jingchu": "南宋", "minyue": "南宋", "lingnan": "南宋", "bashu": "南宋", "yungui": "大理", "hexi": "西夏", "zhongyuan": "金", "hebei": "金", "shandong": "金", "guanzhong": "金", "hetao": "金", "menggu": "蒙古", "liaodong": "金" },
       "foreignLabels": [{ "name": "金", "at": "zhongyuan" }, { "name": "西夏", "at": "hexi" }, { "name": "蒙古", "at": "menggu" }],
       "world": [
         { "name": "十字军", "note": "三次东征（1189-1192）" },
@@ -211,6 +234,8 @@
       "id": "ming", "name": "明", "start": 1368, "end": 1644,
       "desc": "两京十三省坐断内地，奴儿干都抚东北，乌思藏羁縻青藏，鞑靼瓦剌屡犯北边。",
       "control": { "zhongyuan": "core", "hebei": "core", "shandong": "core", "guanzhong": "core", "hetao": "core", "hexi": "core", "bashu": "core", "jingchu": "core", "jiangnan": "core", "minyue": "core", "lingnan": "core", "yungui": "core", "liaodong": "core", "dongbei": "vassal", "zang": "vassal", "menggu": "vassal", "xiyu": "foreign" },
+      "holders": { "menggu": "蒙古", "xiyu": "察合台" },
+      "offices": { "dongbei": "奴儿干都司", "zang": "乌思藏都司" },
       "foreignLabels": [{ "name": "吐鲁番/叶尔羌", "at": "xiyu" }, { "name": "鞑靼·瓦剌", "at": "menggu" }],
       "world": [
         { "name": "帖木儿帝国", "note": "中亚征服者" },
@@ -233,6 +258,7 @@
       "id": "minguo", "name": "中华民国", "start": 1912, "end": 1949,
       "desc": "共和肇建而外蒙独立、台湾割日；抗战后台湾光复，1949 年民国时期在大陆结束。",
       "control": { "zhongyuan": "core", "hebei": "core", "shandong": "core", "guanzhong": "core", "hetao": "core", "hexi": "core", "xiyu": "core", "bashu": "core", "jingchu": "core", "jiangnan": "core", "minyue": "core", "lingnan": "core", "yungui": "core", "liaodong": "core", "dongbei": "core", "zang": "vassal" },
+      "holders": { "zang": "西藏地方" },
       "foreignLabels": [{ "name": "外蒙古", "at": "menggu" }, { "name": "台湾（1895-1945）", "at": "minyue" }],
       "world": [
         { "name": "第一次大战", "note": "1914-1918" },

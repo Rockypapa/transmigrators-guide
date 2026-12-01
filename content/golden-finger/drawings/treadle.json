@@ -1,0 +1,30 @@
+{
+  "id": "treadle",
+  "order": 58,
+  "title": "脚踏机构 · 踏板与飞轮",
+  "scale": "单位 cm · 侧视示意，绳带传动",
+  "intro": "脚踏板绕支点上下摆动，连杆把运动传给曲柄，曲柄带动飞轮旋转；飞轮再经绳带或皮带驱动工作轴。飞轮的惯量让转速平滑，脚踏节奏不必非常均匀。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='372' x2='720' y2='372'/><line class='td-p' x1='150' y1='170' x2='150' y2='360'/><line class='td-p' x1='540' y1='170' x2='540' y2='360'/><line class='td-p' x1='140' y1='170' x2='550' y2='170'/><line class='td-p' x1='150' y1='360' x2='540' y2='360'/><circle class='td-p' cx='540' cy='276' r='72'/><circle class='td-t' cx='540' cy='276' r='58'/><circle class='td-p td-paper-fill' cx='540' cy='276' r='10'/><line class='td-t' x1='540' y1='204' x2='540' y2='348'/><line class='td-t' x1='468' y1='276' x2='612' y2='276'/><line class='td-t' x1='489' y1='225' x2='591' y2='327'/><line class='td-t' x1='591' y1='225' x2='489' y2='327'/><circle class='td-p td-paper-fill' cx='489' cy='225' r='9'/><circle class='td-p' cx='232' cy='230' r='34'/><circle class='td-t' cx='232' cy='230' r='20'/><circle class='td-p td-paper-fill' cx='232' cy='230' r='6'/><path class='td-hid' d='M540 212 L232 196'/><path class='td-hid' d='M540 340 L232 264'/><line class='td-p' x1='232' y1='230' x2='150' y2='230'/><circle class='td-p td-paper-fill' cx='300' cy='352' r='8'/><line class='td-p' x1='300' y1='352' x2='390' y2='330'/><line class='td-p' x1='390' y1='330' x2='489' y2='225'/><line class='td-p' x1='250' y1='300' x2='300' y2='352'/><path class='td-p td-paper-fill' d='M290 344 L410 322 L414 336 L294 358 Z'/><path class='td-dim' d='M232 230 C260 210 300 214 320 230'/><text class='td-txt td-txt-s' x='300' y='176' text-anchor='middle'>绳带</text>",
+  "callouts": [
+    { "no": 1, "x": 330, "y": 344, "tx": 340, "ty": 398 },
+    { "no": 2, "x": 404, "y": 318, "tx": 470, "ty": 372 },
+    { "no": 3, "x": 489, "y": 225, "tx": 600, "ty": 184 },
+    { "no": 4, "x": 540, "y": 204, "tx": 660, "ty": 244 },
+    { "no": 5, "x": 232, "y": 200, "tx": 160, "ty": 130 },
+    { "no": 6, "x": 150, "y": 340, "tx": 84, "ty": 330 }
+  ],
+  "parts": [
+    { "no": 1, "name": "踏板", "spec": "硬木板，宽 12–20 cm，前端铰接在机架上，行程 15–30 cm" },
+    { "no": 2, "name": "连杆", "spec": "硬木包铁，连接踏板与曲柄销，两端用销轴，长度可调" },
+    { "no": 3, "name": "曲柄销", "spec": "偏心固定在飞轮上，曲柄半径 10–20 cm" },
+    { "no": 4, "name": "飞轮", "spec": "木轮缘加铁块或整铸，直径 60–100 cm，用来储能使转速平滑" },
+    { "no": 5, "name": "工作轴", "spec": "由绳带或皮带驱动，轴端装砂轮、纺锭或车床主轴" },
+    { "no": 6, "name": "机架与轴承", "spec": "硬木榫接，轴承用硬木或青铜套，踏板支点要能拆换" }
+  ],
+  "notes": [
+    "踏板支点与曲柄销要在同一平面内，偏斜会让连杆别劲。",
+    "飞轮先做木轮包铁，动平衡不好时会跳，试转时远离轮缘。",
+    "绳带打滑可在轮槽内涂少量松香，不要涂油。"
+  ]
+}

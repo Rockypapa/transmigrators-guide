@@ -158,6 +158,93 @@ medicalGuides.sort(
     String(a.id).localeCompare(String(b.id)),
 );
 
+/* ================= 文化经商：门类 + 八节固定条目 + 币制/价差/路线 =================
+ * 七个门类对应提纲 M7.1–M7.7；条目沿用「固定八节」长文格式，
+ * 另附三张结构化表（币制 / 价差 / 路线），由页面直接渲染成对照视图。
+ */
+const CULTURE_SECTIONS = [
+  '一句话原则',
+  '适用年代与地域',
+  '立即行动',
+  '规矩与红线',
+  '门道与数字',
+  '常见错误',
+  '风险与退路',
+  '时代与地域变体',
+];
+const cultureGuides = readMarkdownDir(join(CONTENT, 'culture'));
+const culturePath = join(CONTENT, 'culture', 'categories.json');
+const cultureData = readJson(culturePath);
+const cultureCategories = cultureData.categories || [];
+if (cultureCategories.length === 0) throw new Error('culture/categories.json 未定义任何门类');
+const cultureCatIds = new Set();
+for (const c of cultureCategories) {
+  for (const k of ['id', 'name', 'mark', 'desc']) {
+    if (!c[k]) throw new Error(`文化经商门类缺少字段 ${k}（${c.id || '?'}）`);
+  }
+  if (cultureCatIds.has(c.id)) throw new Error(`重复的文化经商门类 id: ${c.id}`);
+  cultureCatIds.add(c.id);
+}
+const cultureIds = new Set();
+for (const g of cultureGuides) {
+  for (const k of ['id', 'title', 'subtitle', 'category', 'priority', 'difficulty', 'risk', 'scene']) {
+    if (g[k] === undefined || g[k] === '') throw new Error(`文化经商条目 ${g.id || '?'} 缺少字段 ${k}`);
+  }
+  if (cultureIds.has(g.id)) throw new Error(`重复的文化经商条目 id: ${g.id}`);
+  cultureIds.add(g.id);
+  if (!cultureCatIds.has(g.category)) throw new Error(`文化经商条目 ${g.id} 的 category「${g.category}」不在 categories.json 中`);
+  const headings = g.sections.map((x) => x.heading);
+  if (headings.length !== CULTURE_SECTIONS.length || headings.some((h, i) => h !== CULTURE_SECTIONS[i])) {
+    throw new Error(`文化经商条目 ${g.id} 的章节不符合固定八节：${headings.join(' / ')}`);
+  }
+}
+const emptyCultureCats = cultureCategories.filter((c) => !cultureGuides.some((g) => g.category === c.id));
+if (emptyCultureCats.length) throw new Error(`以下文化经商门类没有任何条目: ${emptyCultureCats.map((c) => c.name).join('、')}`);
+const cultureCatOrder = new Map(cultureCategories.map((c, i) => [c.id, i]));
+cultureGuides.sort(
+  (a, b) =>
+    (cultureCatOrder.get(a.category) ?? 99) - (cultureCatOrder.get(b.category) ?? 99) ||
+    (b.priority ?? 0) - (a.priority ?? 0) ||
+    String(a.id).localeCompare(String(b.id)),
+);
+
+/* 币制 / 价差 / 路线：数值一律史料区间与量级，门禁只校验结构与必填字段 */
+const cultureMarketPath = join(CONTENT, 'culture', 'markets.json');
+const cultureMarketData = existsSync(cultureMarketPath) ? readJson(cultureMarketPath) : {};
+const cultureMoney = cultureMarketData.money || [];
+const culturePrices = cultureMarketData.prices || [];
+const cultureRoutes = cultureMarketData.routes || [];
+if (cultureMoney.length === 0) throw new Error('culture/markets.json 未定义任何币制条目');
+if (culturePrices.length === 0) throw new Error('culture/markets.json 未定义任何价差条目');
+if (cultureRoutes.length === 0) throw new Error('culture/markets.json 未定义任何贸易路线');
+const moneyIds = new Set();
+for (const m of cultureMoney) {
+  for (const k of ['id', 'era', 'region', 'name', 'main', 'anchor', 'note']) {
+    if (!m[k]) throw new Error(`币制条目 ${m.id || '?'} 缺少字段 ${k}`);
+  }
+  if (moneyIds.has(m.id)) throw new Error(`重复的币制条目 id: ${m.id}`);
+  moneyIds.add(m.id);
+}
+const priceIds = new Set();
+for (const p of culturePrices) {
+  for (const k of ['id', 'good', 'origin', 'dest', 'era', 'fromPrice', 'toPrice', 'bulk', 'risk', 'note']) {
+    if (!p[k]) throw new Error(`价差条目 ${p.id || '?'} 缺少字段 ${k}`);
+  }
+  if (priceIds.has(p.id)) throw new Error(`重复的价差条目 id: ${p.id}`);
+  priceIds.add(p.id);
+  if (!Number.isFinite(p.multipleMin) || !Number.isFinite(p.multipleMax)) throw new Error(`价差条目 ${p.id} 的价差倍数非法`);
+  if (p.multipleMin <= 0 || p.multipleMax < p.multipleMin) throw new Error(`价差条目 ${p.id} 的价差区间非法（${p.multipleMin}–${p.multipleMax}）`);
+}
+const routeIds = new Set();
+for (const r of cultureRoutes) {
+  for (const k of ['id', 'name', 'origin', 'dest', 'km', 'days', 'season', 'goods', 'risk', 'note']) {
+    if (!r[k]) throw new Error(`贸易路线 ${r.id || '?'} 缺少字段 ${k}`);
+  }
+  if (routeIds.has(r.id)) throw new Error(`重复的贸易路线 id: ${r.id}`);
+  routeIds.add(r.id);
+  if (!Number.isFinite(r.km) || r.km <= 0) throw new Error(`贸易路线 ${r.id} 的里程非法: ${r.km}`);
+}
+
 /* 科技板块门类表：顺序即展示顺序；条目 domain 必须命中，且每个板块至少一条 */
 const domainsPath = join(CONTENT, 'golden-finger', 'domains.json');
 const domainData = readJson(domainsPath);
@@ -467,6 +554,41 @@ const timelineMeta = {
 const mapData = readJson(join(CONTENT, 'maps', 'china-regions.json'));
 const eraData = readJson(join(CONTENT, 'maps', 'eras.json'));
 
+/**
+ * 中国详图门禁：区域 id 必须存在；每个时代可登记 holders（区域 → 政权/势力），
+ * 用于「同一时代不同政权各据何处」的标注。无 holders 的区域由 UI 回落到王朝名。
+ */
+const mapRegionIds = new Set(mapData.regions.map((r) => r.id));
+const holderCount = { eras: 0, regions: 0 };
+const officeCount = { eras: 0, regions: 0 };
+for (const era of eraData.eras) {
+  if (!era.id || !era.name) throw new Error('eras.json 存在缺少 id/name 的时代');
+  if (!(era.start <= era.end)) throw new Error(`时代 ${era.id} 的 start 大于 end`);
+  for (const rid of Object.keys(era.control || {})) {
+    if (!mapRegionIds.has(rid)) throw new Error(`时代 ${era.id} 的 control 指向未知区域: ${rid}`);
+  }
+  for (const [rid, holder] of Object.entries(era.holders || {})) {
+    if (!mapRegionIds.has(rid)) throw new Error(`时代 ${era.id} 的 holders 指向未知区域: ${rid}`);
+    const type = era.control?.[rid];
+    if (!type || type === 'none') throw new Error(`时代 ${era.id}/${rid} 登记了政权归属，但 control 未定义或为 none`);
+    if (!String(holder).trim()) throw new Error(`时代 ${era.id}/${rid} 的政权名称为空`);
+  }
+  /* offices：本朝设在边地的都护府/羁縻机构，属于本朝，因而不能与 holders 同时登记 */
+  for (const [rid, office] of Object.entries(era.offices || {})) {
+    if (!mapRegionIds.has(rid)) throw new Error(`时代 ${era.id} 的 offices 指向未知区域: ${rid}`);
+    const type = era.control?.[rid];
+    if (!type || type === 'none') throw new Error(`时代 ${era.id}/${rid} 登记了羁縻机构，但 control 未定义或为 none`);
+    if (era.holders?.[rid]) throw new Error(`时代 ${era.id}/${rid} 同时登记了 holders 与 offices`);
+    if (!String(office).trim()) throw new Error(`时代 ${era.id}/${rid} 的机构名称为空`);
+    officeCount.regions += 1;
+  }
+  if (era.offices) officeCount.eras += 1;
+  if (era.holders) {
+    holderCount.eras += 1;
+    holderCount.regions += Object.keys(era.holders).length;
+  }
+}
+
 /* 全球史地：三段时期数据 + 世界海岸线（可选存在） */
 const GLOBAL_FILES = ['global-eras-ancient.json', 'global-eras-medieval.json', 'global-eras-modern.json'];
 const globalParts = [];
@@ -711,6 +833,41 @@ for (const item of techCatalogById.values()) {
   delete item.prereqSource;
 }
 
+/* 4.5 前置图必须是 DAG：纵向路径视图与能力自评都依赖拓扑序，成环会死循环 */
+{
+  const color = new Map(); // 0/未访问 1/递归栈中 2/已完成
+  const stack = [];
+  const visit = (id) => {
+    color.set(id, 1);
+    stack.push(id);
+    for (const pid of techCatalogById.get(id)?.prereqs ?? []) {
+      const c = color.get(pid) ?? 0;
+      if (c === 1) {
+        const cycle = [...stack.slice(stack.indexOf(pid)), pid];
+        throw new Error(`科技前置图存在环，无法构成 DAG：${cycle.join(' -> ')}（改图谱边或 M5 prereqs）`);
+      }
+      if (c === 0) visit(pid);
+    }
+    stack.pop();
+    color.set(id, 2);
+  };
+  for (const id of techCatalogById.keys()) if (!color.get(id)) visit(id);
+}
+
+/* 4.6 节点内容完整性：取材、出处与能力边界不能靠 UI 兜底 */
+for (const item of techCatalogById.values()) {
+  if (item.kind !== 'node') continue;
+  if (!item.source || !item.source.trim()) {
+    throw new Error(`科技节点 ${item.id} 缺少出处 source（图谱节点取 knowledge/*.json，M5 节点取 tech-tree/nodes.json）`);
+  }
+  if (!['industrial', 'reference'].includes(item.feasibility) && (!item.obtain || item.obtain.length === 0)) {
+    throw new Error(`科技节点 ${item.id}（${item.feasibility}）缺少就地取材 obtain`);
+  }
+  if (['workshop-plus', 'industrial'].includes(item.feasibility) && !item.caution) {
+    throw new Error(`科技节点 ${item.id}（${item.feasibility}）缺少能力边界 caution`);
+  }
+}
+
 /* 5. 覆盖与门类完整性 */
 if (knowledge) {
   const represented = new Set(techCatalogById.keys());
@@ -759,6 +916,15 @@ const seed = {
   medicalGuides,
   medicalCategories,
   medicalNote: medicalData.note || '',
+  cultureGuides,
+  cultureCategories,
+  cultureNote: cultureData.note || '',
+  cultureSources: cultureData.sources || [],
+  cultureMoney,
+  culturePrices,
+  cultureRoutes,
+  cultureMarketNote: cultureMarketData.note || '',
+  cultureMarketSources: cultureMarketData.sources || [],
   mineralCategories,
   mineralSites,
   mineralGuide,
@@ -794,6 +960,9 @@ console.log(`  设计图纸:   ${techDrawings.length}（${techDrawings.map((d) =
 console.log(`  求生指南:   ${survivalGuides.length}（${survivalCategories.map((c) => `${c.name} ${survivalGuides.filter((s) => s.category === c.id).length}`).join(' / ')}）`);
 console.log(`  疾病医学:   ${medicalGuides.length}（${medicalCategories.map((c) => `${c.name} ${medicalGuides.filter((m) => m.category === c.id).length}`).join(' / ')}）`);
 console.log(
+  `  文化经商:   ${cultureGuides.length}（${cultureCategories.map((c) => `${c.name} ${cultureGuides.filter((g) => g.category === c.id).length}`).join(' / ')}）；币制 ${cultureMoney.length} / 价差 ${culturePrices.length} / 路线 ${cultureRoutes.length}`,
+);
+console.log(
   `  矿藏图鉴:   ${mineralSites.length} 矿点 / ${mineralCategories.length} 类（古代 ${mineralSites.filter((s) => s.status === 'ancient').length} / 后世 ${mineralSites.filter((s) => s.status === 'later').length}；${mineralCategories.map((c) => `${c.name} ${mineralSites.filter((s) => s.category === c.id).length}`).join(' / ')}）`,
 );
 console.log(`  朝代条目:   ${china.dynasties.length}`);
@@ -801,7 +970,7 @@ console.log(
   `  王朝知识库: ${polities.length} 政权 / ${monarchTotal} 君主（${continents.map((c) => `${c.name} ${polities.filter((p) => p.continent === c.id).length}`).join(' / ')}）`,
 );
 console.log(`  地图区域:   ${mapData.regions.length}`);
-console.log(`  时代分期:   ${eraData.eras.length}`);
+console.log(`  时代分期:   ${eraData.eras.length}（政权分区：${holderCount.eras} 个时代 / ${holderCount.regions} 条区域归属；羁縻机构：${officeCount.eras} 个时代 / ${officeCount.regions} 条）`);
 console.log(`  全球时期:   ${globalPeriods.length}（${globalPeriods.reduce((a, p) => a + p.powers.length, 0)} 个政权，${globalPeriods.reduce((a, p) => a + p.powers.filter((x) => x.disputed).length, 0)} 项争议）`);
 console.log(`  世界海岸线: ${worldLand ? `${worldLand.land.length} 环 / ${worldLand.meta.pointCount} 点` : '无'}`);
 console.log(`  知识图谱:   ${knowledge ? `${knowledge.nodes.length} 节点 / ${knowledge.edges.length} 边` : '无'}`);

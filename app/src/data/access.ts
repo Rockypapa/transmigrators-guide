@@ -2,8 +2,8 @@ import seed from './seed.json'
 
 export type ControlType = 'core' | 'vassal' | 'sphere' | 'foreign' | 'none'
 
-/** 知识百科大板块下的小板块：科技 / 医学 / 矿藏 */
-export const BOARD_NAMES = { tech: '科技板块', medical: '疾病医学', mineral: '矿藏图鉴' } as const
+/** 知识百科大板块下的小板块：生存 / 科技 / 医学 / 矿藏 / 文化经商（顺序即选择页顺序） */
+export const BOARD_NAMES = { survival: '生存基座', tech: '科技板块', medical: '疾病医学', mineral: '矿藏图鉴', culture: '文化经商' } as const
 export type LibraryBoard = keyof typeof BOARD_NAMES
 
 export interface GoldenSection {
@@ -142,6 +142,130 @@ export function medicalCategoryName(id: string): string {
 /** 每个医学门类的条目数，按 categories.json 顺序 */
 export function medicalCounts(): { category: MedicalCategory; count: number }[] {
   return medicalCategories.map((c) => ({ category: c, count: medicalGuides.filter((m) => m.category === c.id).length }))
+}
+
+/* ================= 文化经商（content/culture） ================= */
+
+export interface CultureSection {
+  heading: string
+  body: string
+}
+
+export interface CultureGuide {
+  id: string
+  title: string
+  subtitle: string
+  /** 门类 id（见 cultureCategories） */
+  category: string
+  /** 紧要度 1–5：5 = 落地/做生意最先要懂 */
+  priority: number
+  /** 上手难度 1–5 */
+  difficulty: number
+  /** 踩错风险 1–5 */
+  risk: number
+  /** 适用场景一句话 */
+  scene: string
+  tags: string[]
+  sections: CultureSection[]
+}
+
+export interface CultureCategory {
+  id: string
+  name: string
+  mark: string
+  desc: string
+}
+
+/** 币制档案：主币 / 辅币 / 成色 / 购买力锚点 */
+export interface CultureMoney {
+  id: string
+  era: string
+  region: string
+  name: string
+  main: string
+  sub?: string
+  fineness?: string
+  /** 购买力锚点：米价、日工钱 */
+  anchor: string
+  note: string
+  source?: string
+}
+
+/** 商品套利：产地价 / 销地价 / 价差区间（数量级，非报价单） */
+export interface CulturePrice {
+  id: string
+  good: string
+  origin: string
+  dest: string
+  era: string
+  fromPrice: string
+  toPrice: string
+  multipleMin: number
+  multipleMax: number
+  /** 体积重量与保存特性 */
+  bulk: string
+  risk: string
+  note: string
+  source?: string
+}
+
+/** 贸易路线：里程 / 单程耗时 / 季节窗口 / 主要货 / 风险 */
+export interface CultureRoute {
+  id: string
+  name: string
+  origin: string
+  dest: string
+  km: number
+  days: string
+  season: string
+  goods: string
+  risk: string
+  note: string
+  source?: string
+}
+
+export const cultureGuides = ((seed as unknown as { cultureGuides?: CultureGuide[] }).cultureGuides ?? []) as CultureGuide[]
+export const cultureCategories = ((seed as unknown as { cultureCategories?: CultureCategory[] }).cultureCategories ?? []) as CultureCategory[]
+export const cultureNote = (seed as unknown as { cultureNote?: string }).cultureNote ?? ''
+export const cultureSources = ((seed as unknown as { cultureSources?: string[] }).cultureSources ?? []) as string[]
+export const cultureMoney = ((seed as unknown as { cultureMoney?: CultureMoney[] }).cultureMoney ?? []) as CultureMoney[]
+export const culturePrices = ((seed as unknown as { culturePrices?: CulturePrice[] }).culturePrices ?? []) as CulturePrice[]
+export const cultureRoutes = ((seed as unknown as { cultureRoutes?: CultureRoute[] }).cultureRoutes ?? []) as CultureRoute[]
+export const cultureMarketNote = (seed as unknown as { cultureMarketNote?: string }).cultureMarketNote ?? ''
+export const cultureMarketSources = ((seed as unknown as { cultureMarketSources?: string[] }).cultureMarketSources ?? []) as string[]
+
+export function getCulture(id: string): CultureGuide | undefined {
+  return cultureGuides.find((c) => c.id === id)
+}
+
+export function getCultureCategory(id: string): CultureCategory | undefined {
+  return cultureCategories.find((c) => c.id === id)
+}
+
+/** 门类名（未知门类回落原值，避免数据缺失时 UI 空白） */
+export function cultureCategoryName(id: string): string {
+  return getCultureCategory(id)?.name ?? id
+}
+
+/** 每个门类的条目数，按 categories.json 顺序 */
+export function cultureCounts(): { category: CultureCategory; count: number }[] {
+  return cultureCategories.map((c) => ({ category: c, count: cultureGuides.filter((g) => g.category === c.id).length }))
+}
+
+/** 价差区间文案：8 → "8 倍"，5–20 → "5–20 倍" */
+export function culturePriceMultiple(p: CulturePrice): string {
+  return p.multipleMin === p.multipleMax ? `${p.multipleMin} 倍` : `${p.multipleMin}–${p.multipleMax} 倍`
+}
+
+/** 搜索命中来源：八节条目直接进详情，币制/价差/路线回到对应视图 */
+export type CultureTarget = { kind: 'guide' | 'money' | 'price' | 'route'; id: string }
+
+export function cultureSearchTarget(id: string): CultureTarget | null {
+  if (cultureGuides.some((g) => g.id === id)) return { kind: 'guide', id }
+  if (cultureMoney.some((m) => m.id === id)) return { kind: 'money', id }
+  if (culturePrices.some((p) => p.id === id)) return { kind: 'price', id }
+  if (cultureRoutes.some((r) => r.id === id)) return { kind: 'route', id }
+  return null
 }
 
 /* ================= 矿藏图鉴（content/minerals） ================= */
@@ -390,9 +514,73 @@ export interface Era {
   end: number
   desc: string
   control: Record<string, ControlType>
+  /**
+   * 区域 → 政权/势力名的覆盖项：同一时代并立多个政权时（三国、东晋十六国、
+   * 南北朝、五代十国、宋辽夏金…）用它标出「哪块地归谁」。
+   * 未登记的区域回落到该时代的王朝名（单政权时代无需重复登记）。
+   */
+  holders?: Record<string, string>
+  /**
+   * 区域 → 本朝设在边地的都护府 / 羁縻机构名（v1.1.0）。
+   * 语义上属于本朝（不是并立政权）：地图用本朝色填充，机构名作副标签，
+   * 与 holders 互斥（同一区域不能既属本朝机构又属并立政权）。
+   */
+  offices?: Record<string, string>
   foreignLabels: { name: string; at: string }[]
   world: { name: string; note: string }[]
 }
+
+/** 某时代某区域的实际政权名；无有效控制（none）时返回 null */
+export function eraRegionHolder(era: Era, regionId: string): string | null {
+  const type = era.control[regionId]
+  if (!type || type === 'none') return null
+  return era.holders?.[regionId] ?? era.name
+}
+
+/** 某时代某区域的羁縻 / 都护机构名（属于本朝），无则 null */
+export function eraRegionOffice(era: Era, regionId: string): string | null {
+  const type = era.control[regionId]
+  if (!type || type === 'none') return null
+  return era.offices?.[regionId] ?? null
+}
+
+export interface EraHolderGroup {
+  name: string
+  /** 政权色序号 1–8，对应 CSS 变量 --pol-1 … --pol-8 */
+  colorIndex: number
+  /** 辖区 id，按 mapRegions 顺序 */
+  regionIds: string[]
+  /** 其中直辖（core）的区域数 */
+  coreCount: number
+}
+
+/**
+ * 某时代的政权分区：按辖区数降序（本朝主体在前），同数时按区域出现顺序。
+ * 颜色序号即数组下标 % 8 + 1，保证同一时代内政权配色稳定。
+ */
+export function eraHolderGroups(era: Era): EraHolderGroup[] {
+  const map = new Map<string, EraHolderGroup>()
+  for (const r of mapRegions) {
+    const name = eraRegionHolder(era, r.id)
+    if (!name) continue
+    let g = map.get(name)
+    if (!g) {
+      g = { name, colorIndex: 0, regionIds: [], coreCount: 0 }
+      map.set(name, g)
+    }
+    g.regionIds.push(r.id)
+    if (era.control[r.id] === 'core') g.coreCount += 1
+  }
+  return [...map.values()]
+    .sort((a, b) => b.regionIds.length - a.regionIds.length || b.coreCount - a.coreCount)
+    .map((g, i) => ({ ...g, colorIndex: (i % 8) + 1 }))
+}
+
+/** 政权色（CSS 变量名）：供图例与地图同源取色 */
+export function eraHolderColor(index: number): string {
+  return `var(--pol-${index})`
+}
+
 
 /* ================= 全球史地（地球仪 / 平面世界图） ================= */
 
@@ -736,7 +924,7 @@ export function getEra(id: string): Era | undefined {
 }
 
 export interface SearchHit {
-  kind: 'golden' | 'technode' | 'medical' | 'survival' | 'dynasty' | 'era' | 'global' | 'mineral'
+  kind: 'golden' | 'technode' | 'medical' | 'survival' | 'dynasty' | 'era' | 'global' | 'mineral' | 'culture'
   id: string
   title: string
   subtitle: string
@@ -866,6 +1054,106 @@ export function searchAll(query: string): SearchHit[] {
       }
     }
     if (score > 0) hits.push({ kind: 'medical', id: m.id, title: m.title, subtitle: m.subtitle, score, snippet })
+  }
+
+  for (const c of cultureGuides) {
+    let score = 0
+    let snippet: SearchHit['snippet']
+    const fields: [number, string, string][] = [
+      [10, c.title, '标题'],
+      [6, cultureCategoryName(c.category), '门类'],
+      [5, c.subtitle, '副题'],
+      [5, c.tags.join(' '), '标签'],
+      [3, c.scene, '场景'],
+      [2, c.sections.map((x) => `${x.heading} ${x.body}`).join('\n'), '正文'],
+    ]
+    for (const [w, text, field] of fields) {
+      if (text.toLowerCase().includes(q)) {
+        score += w
+        if (!snippet) snippet = makeSnippet(text, q, field)
+      }
+    }
+    if (score > 0) hits.push({ kind: 'culture', id: c.id, title: c.title, subtitle: c.subtitle, score, snippet })
+  }
+
+  for (const m of cultureMoney) {
+    let score = 0
+    let snippet: SearchHit['snippet']
+    const fields: [number, string, string][] = [
+      [10, `${m.name} ${m.main}`, '币制'],
+      [7, m.era, '年代'],
+      [6, m.region, '地区'],
+      [5, m.anchor, '购买力'],
+      [4, `${m.sub ?? ''} ${m.fineness ?? ''}`, '成色'],
+      [3, m.note, '说明'],
+    ]
+    for (const [w, text, field] of fields) {
+      if (text.toLowerCase().includes(q)) {
+        score += w
+        if (!snippet) snippet = makeSnippet(text, q, field)
+      }
+    }
+    if (score > 0) {
+      hits.push({ kind: 'culture', id: m.id, title: `${m.name}`, subtitle: `${m.era} · ${m.region} · ${m.main}`, score, snippet })
+    }
+  }
+
+  for (const p of culturePrices) {
+    let score = 0
+    let snippet: SearchHit['snippet']
+    const fields: [number, string, string][] = [
+      [10, p.good, '商品'],
+      [6, `${p.origin} ${p.dest}`, '产销地'],
+      [5, p.era, '年代'],
+      [5, p.note, '说明'],
+      [4, `${p.bulk} ${p.risk}`, '运费与风险'],
+      [3, `${p.fromPrice} ${p.toPrice}`, '价格'],
+    ]
+    for (const [w, text, field] of fields) {
+      if (text.toLowerCase().includes(q)) {
+        score += w
+        if (!snippet) snippet = makeSnippet(text, q, field)
+      }
+    }
+    if (score > 0) {
+      hits.push({
+        kind: 'culture',
+        id: p.id,
+        title: `${p.good} · 跨区价差`,
+        subtitle: `${p.origin} → ${p.dest} · ${culturePriceMultiple(p)}（${p.era}）`,
+        score,
+        snippet,
+      })
+    }
+  }
+
+  for (const r of cultureRoutes) {
+    let score = 0
+    let snippet: SearchHit['snippet']
+    const fields: [number, string, string][] = [
+      [10, r.name, '路线'],
+      [7, r.origin, '起点'],
+      [7, r.dest, '终点'],
+      [5, r.goods, '主要货'],
+      [4, r.season, '季节'],
+      [3, `${r.days} ${r.risk} ${r.note}`, '说明'],
+    ]
+    for (const [w, text, field] of fields) {
+      if (text.toLowerCase().includes(q)) {
+        score += w
+        if (!snippet) snippet = makeSnippet(text, q, field)
+      }
+    }
+    if (score > 0) {
+      hits.push({
+        kind: 'culture',
+        id: r.id,
+        title: r.name,
+        subtitle: `${r.origin} → ${r.dest} · ${r.km} km · ${r.days}`,
+        score,
+        snippet,
+      })
+    }
   }
 
   for (const s of survivalGuides) {

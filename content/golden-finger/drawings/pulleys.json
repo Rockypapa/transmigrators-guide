@@ -1,0 +1,30 @@
+{
+  "id": "pulleys",
+  "order": 61,
+  "title": "滑轮组 · 定滑轮与动滑轮",
+  "scale": "单位 cm · 侧视示意，二绳段省力一半",
+  "intro": "定滑轮只改方向，不省力；动滑轮随载荷升降，两段绳各承担一半重量。绳的一端固定，另一端绕过动滑轮与定滑轮后接到绞盘，就能用较小的力吊起较重的载荷。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='376' x2='720' y2='376'/><rect class='td-p td-paper-fill' x='140' y='72' width='340' height='18' rx='4'/><line class='td-p' x1='300' y1='90' x2='300' y2='98'/><circle class='td-p' cx='300' cy='140' r='44'/><circle class='td-t' cx='300' cy='140' r='30'/><circle class='td-p td-paper-fill' cx='300' cy='140' r='8'/><circle class='td-p' cx='300' cy='282' r='38'/><circle class='td-t' cx='300' cy='282' r='24'/><circle class='td-p td-paper-fill' cx='300' cy='282' r='7'/><line class='td-p' x1='256' y1='140' x2='262' y2='282'/><line class='td-p' x1='344' y1='140' x2='338' y2='282'/><line class='td-p' x1='262' y1='282' x2='262' y2='318'/><rect class='td-p td-paper-fill' x='220' y='318' width='160' height='48' rx='4'/><line class='td-p' x1='300' y1='282' x2='300' y2='318'/><line class='td-p' x1='344' y1='140' x2='520' y2='140'/><line class='td-p' x1='520' y1='140' x2='520' y2='180'/><circle class='td-p' cx='566' cy='220' r='46'/><circle class='td-t' cx='566' cy='220' r='30'/><circle class='td-p td-paper-fill' cx='566' cy='220' r='8'/><path class='td-hid' d='M520 180 C520 190 530 196 540 202'/><line class='td-p' x1='566' y1='174' x2='566' y2='146'/><line class='td-p' x1='566' y1='146' x2='612' y2='126'/><circle class='td-p td-paper-fill' cx='612' cy='126' r='8'/><path class='td-p td-paper-fill' d='M596 178 L626 168 L626 184 L600 194 Z'/><text class='td-txt td-txt-s' x='300' y='392' text-anchor='middle'>载荷 W，绳端拉力约 W/2</text>",
+  "callouts": [
+    { "no": 1, "x": 300, "y": 116, "tx": 180, "ty": 120 },
+    { "no": 2, "x": 300, "y": 258, "tx": 180, "ty": 264 },
+    { "no": 3, "x": 330, "y": 200, "tx": 430, "ty": 200 },
+    { "no": 4, "x": 300, "y": 340, "tx": 180, "ty": 340 },
+    { "no": 5, "x": 566, "y": 196, "tx": 650, "ty": 200 },
+    { "no": 6, "x": 612, "y": 126, "tx": 680, "ty": 86 }
+  ],
+  "parts": [
+    { "no": 1, "name": "定滑轮", "spec": "固定在横梁或屋架，只改变绳的方向，不省力" },
+    { "no": 2, "name": "动滑轮", "spec": "随载荷升降，两段绳分担重量，理论省力一半" },
+    { "no": 3, "name": "麻绳或皮绳", "spec": "绳径按载荷，安全系数 ≥6；绳槽要圆滑，不磨绳" },
+    { "no": 4, "name": "载荷", "spec": "吊装物绑扎牢固，重心在吊点正下方，防止摆动" },
+    { "no": 5, "name": "绞盘", "spec": "卷筒加手柄，手柄比 3–10:1，可接棘轮防倒转" },
+    { "no": 6, "name": "手摇柄", "spec": "曲柄加木握把，手柄比 3–5:1；卷筒应另加棘轮防倒转" }
+  ],
+  "notes": [
+    "动滑轮越多越省力，但绳长与摩擦也增加，实际省力小于理论值。",
+    "绳结与吊钩是薄弱点，起吊前先低高度试拉。",
+    "绞盘卷筒上的绳要排齐，叠绳会造成突然卡顿与冲击。"
+  ]
+}

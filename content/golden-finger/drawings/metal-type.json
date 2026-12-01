@@ -1,0 +1,30 @@
+{
+  "id": "metal-type",
+  "order": 73,
+  "title": "金属活字与压印机 · 剖面",
+  "scale": "单位 cm · 侧视示意，螺旋压印",
+  "intro": "活字按字面高度一致地铸出，排成印版锁在印版台上；墨辊把油墨匀到字面，铺纸后压下压板，油墨转印到纸上。压力要匀，字面高低差一点，印出来就会有的深有的浅。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='376' x2='720' y2='376'/><line class='td-p' x1='200' y1='120' x2='200' y2='360'/><line class='td-p' x1='560' y1='120' x2='560' y2='360'/><rect class='td-p td-paper-fill' x='190' y='110' width='380' height='22' rx='4'/><rect class='td-p td-soft' x='350' y='106' width='80' height='30' rx='4'/><line class='td-p' x1='390' y1='106' x2='390' y2='58'/><line class='td-p' x1='390' y1='58' x2='470' y2='42'/><circle class='td-p td-paper-fill' cx='474' cy='42' r='9'/><path class='td-p' d='M376 84 L404 84 L404 208 L376 208 Z'/><path class='td-t' d='M376 98 L404 94 M376 114 L404 110 M376 130 L404 126 M376 146 L404 142 M376 162 L404 158 M376 178 L404 174 M376 194 L404 190'/><rect class='td-p td-paper-fill' x='300' y='208' width='180' height='22' rx='3'/><rect class='td-p td-soft' x='310' y='246' width='160' height='18' rx='2'/><rect class='td-p td-paper-fill' x='280' y='264' width='220' height='18' rx='2'/><rect class='td-p td-paper-fill' x='300' y='230' width='180' height='16'/><line class='td-p' x1='200' y1='282' x2='280' y2='282'/><line class='td-p' x1='500' y1='282' x2='560' y2='282'/><rect class='td-p td-paper-fill' x='150' y='180' width='34' height='70' rx='4'/><circle class='td-p' cx='167' cy='162' r='18'/><line class='td-p' x1='150' y1='230' x2='120' y2='250'/><path class='td-w' d='M250 232 L300 232 M250 240 L300 240'/><text class='td-txt td-txt-s' x='380' y='340' text-anchor='middle'>压印行程 5–15</text><rect class='td-p td-paper-fill' x='620' y='300' width='52' height='44' rx='3'/><text class='td-txt td-txt-s' x='646' y='330' text-anchor='middle'>字</text>",
+  "callouts": [
+    { "no": 1, "x": 390, "y": 96, "tx": 500, "ty": 148 },
+    { "no": 2, "x": 390, "y": 216, "tx": 300, "ty": 160 },
+    { "no": 3, "x": 390, "y": 252, "tx": 520, "ty": 232 },
+    { "no": 4, "x": 390, "y": 272, "tx": 520, "ty": 304 },
+    { "no": 5, "x": 167, "y": 200, "tx": 90, "ty": 170 },
+    { "no": 6, "x": 390, "y": 234, "tx": 300, "ty": 310 }
+  ],
+  "parts": [
+    { "no": 1, "name": "螺杆", "spec": "方牙或梯形牙，手柄旋转产生压力，行程 5–15 cm" },
+    { "no": 2, "name": "压板", "spec": "厚木板或铁板，下行时与印版台平行，压力均匀" },
+    { "no": 3, "name": "活字版", "spec": "活字按行排紧，用木楔或铁框锁版，字面高度一致" },
+    { "no": 4, "name": "印版台", "spec": "平整台面，可前后滑动进出处；台面不平会造成压力不均" },
+    { "no": 5, "name": "墨辊/墨刷", "spec": "皮革或毛毡辊，蘸油墨后在字面上来回滚匀" },
+    { "no": 6, "name": "纸张", "spec": "铺在字面上，压印后揭起；纸要微湿，吸墨更好" }
+  ],
+  "notes": [
+    "活字字面高低差不超过 0.1 mm，否则印出来深浅不一。",
+    "油墨太稠会糊版，太稀会渗纸；先小批量试印调墨。",
+    "铅合金熔铸要通风，避免铅蒸气与铅尘。"
+  ]
+}

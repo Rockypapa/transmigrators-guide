@@ -1,0 +1,30 @@
+{
+  "id": "wire-drawing",
+  "order": 49,
+  "title": "拉丝凳 · 模具与卷筒",
+  "scale": "单位 cm · 侧视示意，线径逐道缩小",
+  "intro": "拉丝凳把线坯从放线盘拉过拉丝模，再由卷筒收卷。每过一道模，线径缩小一成到两成；加工硬化后要退火，否则一拉就断。拉丝模的孔形与润滑决定线是否圆、是否起毛。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='366' x2='720' y2='366'/><rect class='td-p td-paper-fill' x='84' y='262' width='110' height='96' rx='6'/><circle class='td-p' cx='139' cy='310' r='30'/><circle class='td-t' cx='139' cy='310' r='10'/><line class='td-p' x1='169' y1='310' x2='286' y2='310'/><rect class='td-p td-soft' x='286' y='244' width='20' height='132' rx='3'/><circle class='td-p td-paper-fill' cx='296' cy='310' r='6'/><line class='td-p' x1='306' y1='310' x2='506' y2='310'/><circle class='td-p' cx='548' cy='310' r='46'/><circle class='td-t' cx='548' cy='310' r='26'/><circle class='td-p td-paper-fill' cx='548' cy='310' r='8'/><path class='td-p' d='M548 264 L548 236 L580 236 L580 264'/><circle class='td-p td-paper-fill' cx='580' cy='228' r='10'/><path class='td-p td-paper-fill' d='M312 296 L506 296 L506 324 L312 324 Z'/><rect class='td-p td-paper-fill' x='274' y='190' width='44' height='38' rx='4'/><path class='td-w' d='M284 200 C292 192 300 208 308 200'/><line class='td-p' x1='296' y1='228' x2='296' y2='244'/><line class='td-dim' x1='296' y1='244' x2='296' y2='218'/><line class='td-dim' x1='139' y1='342' x2='139' y2='386'/><line class='td-dim' x1='548' y1='356' x2='548' y2='386'/><line class='td-dim' x1='139' y1='386' x2='548' y2='386' marker-start='url(#__A__)' marker-end='url(#__A__)'/><text class='td-txt td-txt-s' x='344' y='408' text-anchor='middle'>拉拔方向</text>",
+  "callouts": [
+    { "no": 1, "x": 139, "y": 280, "tx": 106, "ty": 184 },
+    { "no": 2, "x": 296, "y": 296, "tx": 316, "ty": 176 },
+    { "no": 3, "x": 286, "y": 330, "tx": 214, "ty": 236 },
+    { "no": 4, "x": 548, "y": 280, "tx": 620, "ty": 196 },
+    { "no": 5, "x": 506, "y": 310, "tx": 620, "ty": 288 },
+    { "no": 6, "x": 296, "y": 200, "tx": 470, "ty": 150 }
+  ],
+  "parts": [
+    { "no": 1, "name": "放线盘", "spec": "木盘或铁盘，线坯缠在上面，放线时加轻微阻力防乱" },
+    { "no": 2, "name": "拉丝模", "spec": "硬钢、硬木或宝石钻孔，入口锥角 20–30°，出口短圆柱定径" },
+    { "no": 3, "name": "模座", "spec": "固定模具的铁板或木架，模孔中心对准拉拔线" },
+    { "no": 4, "name": "卷筒", "spec": "木或铁卷筒，直径 30–60 cm，表面光滑，由手摇或水力驱动" },
+    { "no": 5, "name": "牵引段", "spec": "卷筒前的线要涂脂润滑，张力均匀，避免抖动" },
+    { "no": 6, "name": "润滑杯与油槽", "spec": "模口上方挂油杯或油槽，线坯进模前浸动物脂或肥皂水" }
+  ],
+  "notes": [
+    "每道缩径控制在 10–20%，超过 20% 容易断线或模具开裂。",
+    "线材发硬拉不动时先退火，退火后自然冷却，不要急冷。",
+    "模具孔要用细砂与木棒抛光，孔壁有毛刺会在线上留下划痕。"
+  ]
+}

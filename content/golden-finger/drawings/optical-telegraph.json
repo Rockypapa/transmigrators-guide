@@ -1,0 +1,30 @@
+{
+  "id": "optical-telegraph",
+  "order": 76,
+  "title": "光学信号塔 · 摆臂与望远镜",
+  "scale": "单位 cm · 侧视示意，站距 10–30 km",
+  "intro": "塔顶的摆臂按约定角度组合表示字符，下一座塔用望远镜读取后再原样转发。不需要电与导线，但依赖通视与天气；雨雾、夜间与地形遮挡都会让线路中断。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='376' x2='720' y2='376'/><path class='td-p' d='M120 360 L160 140 L200 360 Z'/><line class='td-p' x1='120' y1='240' x2='200' y2='240'/><line class='td-p' x1='160' y1='140' x2='160' y2='96'/><line class='td-p' x1='160' y1='118' x2='92' y2='88'/><line class='td-p' x1='160' y1='118' x2='228' y2='88'/><circle class='td-p td-paper-fill' cx='160' cy='118' r='7'/><path class='td-p' d='M500 360 L540 140 L580 360 Z'/><line class='td-p' x1='500' y1='240' x2='580' y2='240'/><line class='td-p' x1='540' y1='140' x2='540' y2='96'/><line class='td-p' x1='540' y1='118' x2='472' y2='88'/><line class='td-p' x1='540' y1='118' x2='608' y2='88'/><circle class='td-p td-paper-fill' cx='540' cy='118' r='7'/><path class='td-hid' d='M540 100 L640 96'/><rect class='td-p td-paper-fill' x='620' y='70' width='42' height='14' rx='6'/><line class='td-p' x1='620' y1='77' x2='590' y2='96'/><path class='td-w' d='M228 88 L472 88'/><path class='td-w' d='M228 82 L472 82'/><path class='td-p td-paper-fill' d='M300 300 L420 300 L420 360 L300 360 Z'/><line class='td-t' x1='316' y1='316' x2='404' y2='316'/><line class='td-t' x1='316' y1='332' x2='404' y2='332'/><line class='td-t' x1='316' y1='348' x2='404' y2='348'/><path class='td-p td-soft' d='M330 196 L380 184 L388 202 L338 214 Z'/><line class='td-p' x1='340' y1='214' x2='340' y2='300'/><text class='td-txt td-txt-s' x='360' y='382' text-anchor='middle'>编码表</text>",
+  "callouts": [
+    { "no": 1, "x": 160, "y": 280, "tx": 96, "ty": 300 },
+    { "no": 2, "x": 228, "y": 88, "tx": 286, "ty": 56 },
+    { "no": 3, "x": 200, "y": 240, "tx": 250, "ty": 262 },
+    { "no": 4, "x": 640, "y": 77, "tx": 700, "ty": 54 },
+    { "no": 5, "x": 360, "y": 330, "tx": 430, "ty": 250 },
+    { "no": 6, "x": 580, "y": 300, "tx": 646, "ty": 330 }
+  ],
+  "parts": [
+    { "no": 1, "name": "塔身", "spec": "木塔或砖石台，高 10–30 m，顶部平台装摆臂与望远镜" },
+    { "no": 2, "name": "摆臂", "spec": "两根横臂可绕塔頂枢轴转动，按角度组合编码字符" },
+    { "no": 3, "name": "滑轮与绳索", "spec": "从塔底操控摆臂，绳索要防雨伸长，定期张紧" },
+    { "no": 4, "name": "望远镜", "spec": "10–20 倍，读取相邻塔的摆臂角度；镜筒要遮光" },
+    { "no": 5, "name": "编码表", "spec": "约定每个字符对应的摆臂角度组合，双塔各自持一份" },
+    { "no": 6, "name": "中继塔", "spec": "沿线每隔 10–30 km 设塔，保证相邻塔通视" }
+  ],
+  "notes": [
+    "塔址要选高地或加高塔身，视线不能被树、山脊挡住。",
+    "读数误差 1–2° 就会串码，编码要留冗余位或重复发送。",
+    "雨雾天用旗语或等天晴，不要强行传报。"
+  ]
+}

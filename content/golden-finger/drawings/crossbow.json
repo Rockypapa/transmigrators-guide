@@ -1,0 +1,30 @@
+{
+  "id": "crossbow",
+  "order": 81,
+  "title": "弩 · 弩机与弦",
+  "scale": "单位 cm · 俯视示意，单兵弩",
+  "intro": "弩把弓横装在木臂上，弦拉过弩机挂住，扣扳机释放。弩机把拉力锁住，射手不必持续用力，训练成本远低于弓；但上弦慢，床弩要借助绞盘。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='376' x2='720' y2='376'/><rect class='td-p td-paper-fill' x='170' y='202' width='470' height='18' rx='3'/><path class='td-p' d='M240 210 C198 166 198 84 252 60'/><path class='td-p' d='M240 210 C198 254 198 336 252 360'/><line class='td-p' x1='252' y1='60' x2='420' y2='210'/><line class='td-p' x1='252' y1='360' x2='420' y2='210'/><circle class='td-p' cx='420' cy='210' r='14'/><circle class='td-t' cx='420' cy='210' r='6'/><line class='td-p' x1='252' y1='210' x2='548' y2='210'/><path class='td-p td-paper-fill' d='M548 200 L588 210 L548 220 Z'/><path class='td-p' d='M330 198 L352 210 L330 222 Z'/><line class='td-p' x1='420' y1='224' x2='420' y2='286'/><path class='td-p' d='M420 286 L456 296'/><rect class='td-p td-soft' x='452' y='182' width='8' height='20'/><rect class='td-p td-paper-fill' x='440' y='188' width='6' height='8'/><line class='td-p' x1='240' y1='210' x2='200' y2='210'/><path class='td-p' d='M200 202 L200 218'/><text class='td-txt td-txt-s' x='300' y='330' text-anchor='middle'>弩臂长 60–120</text>",
+  "callouts": [
+    { "no": 1, "x": 252, "y": 60, "tx": 300, "ty": 40 },
+    { "no": 2, "x": 336, "y": 135, "tx": 360, "ty": 96 },
+    { "no": 3, "x": 420, "y": 210, "tx": 470, "ty": 152 },
+    { "no": 4, "x": 436, "y": 290, "tx": 540, "ty": 320 },
+    { "no": 5, "x": 500, "y": 210, "tx": 560, "ty": 252 },
+    { "no": 6, "x": 456, "y": 182, "tx": 380, "ty": 120 }
+  ],
+  "parts": [
+    { "no": 1, "name": "弩臂", "spec": "硬木、复合弓臂或钢片，长 60–120 cm，两侧对称" },
+    { "no": 2, "name": "弦", "spec": "麻、丝或牛筋绞成，拉力 50–200 kg，定期上蜡" },
+    { "no": 3, "name": "弩机", "spec": "青铜或铁制，含牙、悬刀与望山，锁住弦并释放" },
+    { "no": 4, "name": "扳机", "spec": "悬刀杠杆，扣动后牙下沉放弦，行程 5–10 cm" },
+    { "no": 5, "name": "箭槽", "spec": "弩臂上方的直槽，保证箭/弩矢沿轴线飞出" },
+    { "no": 6, "name": "望山", "spec": "弩机上的准星，可按距离调整瞄准线" }
+  ],
+  "notes": [
+    "上弦前确认弩机卡牢，手指不要放在弦的行程内。",
+    "弦受潮会伸长，拉力下降；不用时卸弦保存。",
+    "床弩要用绞盘上弦，几个人合力，别让单个人硬拉。"
+  ]
+}

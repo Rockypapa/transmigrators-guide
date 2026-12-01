@@ -1,0 +1,30 @@
+{
+  "id": "piston-pump",
+  "order": 60,
+  "title": "活塞泵 · 缸体与单向阀",
+  "scale": "单位 cm · 剖面示意，手柄驱动",
+  "intro": "活塞上行时缸内形成负压，进水阀打开、出水阀关闭，水被吸上来；活塞下行时进水阀关闭、出水阀打开，水被压出去。两个单向阀一开一关，就把往复运动变成单向水流。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='376' x2='720' y2='376'/><path class='td-w' d='M210 340 C250 330 290 350 330 340'/><rect class='td-p td-paper-fill' x='300' y='104' width='150' height='204' rx='4'/><rect class='td-p td-paper-fill' x='316' y='120' width='118' height='172'/><rect class='td-p td-paper-fill' x='312' y='176' width='126' height='22'/><path class='td-p td-paper-fill' d='M312 198 L312 214 L332 198 Z'/><path class='td-p td-paper-fill' d='M438 198 L438 214 L418 198 Z'/><path class='td-p td-paper-fill' d='M312 198 L312 214 L332 198 Z'/><line class='td-p' x1='375' y1='176' x2='375' y2='104'/><line class='td-p' x1='430' y1='104' x2='430' y2='220'/><circle class='td-p td-paper-fill' cx='430' cy='104' r='10'/><line class='td-p' x1='430' y1='94' x2='560' y2='62'/><line class='td-p' x1='430' y1='94' x2='390' y2='74'/><path class='td-w' d='M320 290 C350 282 390 302 420 290'/><path class='td-p td-paper-fill' d='M336 300 L364 300 L364 312 L336 312 Z'/><path class='td-p' d='M340 300 L360 300 L356 288 L344 288 Z'/><path class='td-p' d='M350 312 L350 348 L250 348'/><path class='td-w' d='M250 348 C280 338 310 358 340 348'/><path class='td-p td-paper-fill' d='M440 246 L466 246 L466 270 L440 270 Z'/><path class='td-p' d='M466 258 L560 258'/><path class='td-p' d='M446 246 L446 236 L460 236 L460 246'/><path class='td-w' d='M470 258 C500 250 530 266 558 258'/><line class='td-dim' x1='300' y1='94' x2='450' y2='94'/><text class='td-txt td-txt-s' x='375' y='86' text-anchor='middle'>缸径 15–30</text>",
+  "callouts": [
+    { "no": 1, "x": 310, "y": 150, "tx": 218, "ty": 128 },
+    { "no": 2, "x": 360, "y": 188, "tx": 230, "ty": 188 },
+    { "no": 3, "x": 426, "y": 204, "tx": 520, "ty": 142 },
+    { "no": 4, "x": 350, "y": 304, "tx": 262, "ty": 260 },
+    { "no": 5, "x": 452, "y": 258, "tx": 550, "ty": 210 },
+    { "no": 6, "x": 540, "y": 66, "tx": 628, "ty": 74 }
+  ],
+  "parts": [
+    { "no": 1, "name": "缸体", "spec": "木、铜或铸铁圆筒，内壁镗圆，壁厚按扬程定" },
+    { "no": 2, "name": "活塞", "spec": "木盘或金属盘，与缸壁间隙 0.1–0.3 mm，靠皮碗密封" },
+    { "no": 3, "name": "皮碗", "spec": "浸油牛皮或麻绳盘根，唇口朝压力侧，磨损后可更换" },
+    { "no": 4, "name": "进水阀", "spec": "皮革或木片单向阀，只许水进不许回；阀座要平整" },
+    { "no": 5, "name": "出水阀", "spec": "同进水阀，方向相反；出水管可接高处或灭火龙头" },
+    { "no": 6, "name": "手柄与连杆", "spec": "杠杆比 3–6:1，手柄端行程 30–50 cm，销轴可拆" }
+  ],
+  "notes": [
+    "吸程不要超过 7–8 m，超过后缸内负压不足，水根本上不来。",
+    "第一次使用前要灌引水，干泵吸不上气。",
+    "皮碗定期浸油，干裂后密封失效；阀片变形要换，不要用石头压。"
+  ]
+}

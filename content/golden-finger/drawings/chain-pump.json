@@ -1,0 +1,30 @@
+{
+  "id": "chain-pump",
+  "order": 47,
+  "title": "翻车 · 龙骨水车侧视",
+  "scale": "单位 cm · 侧视示意，槽体剖开显示刮板链",
+  "intro": "翻车是一条斜置的长木槽，槽内循环的刮板链把水一级一级刮上去。上端主动链轮由脚踏或畜力驱动，下端从动链轮浸在水里；槽体越长扬程越高，但阻力也越大。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='366' x2='720' y2='366'/><path class='td-w' d='M60 344 C120 336 170 352 230 344 C290 336 340 352 400 344'/><path class='td-p td-paper-fill' d='M180 344 L588 198 L606 218 L202 366 Z'/><circle class='td-p' cx='597' cy='208' r='28'/><circle class='td-t' cx='597' cy='208' r='10'/><circle class='td-p' cx='192' cy='356' r='18'/><circle class='td-t' cx='192' cy='356' r='6'/><path class='td-hid' d='M192 338 L597 180'/><path class='td-hid' d='M192 374 L597 236'/><g transform='rotate(-34 250 334)'><rect class='td-p td-paper-fill' x='244' y='322' width='12' height='24' rx='2'/></g><g transform='rotate(-34 330 302)'><rect class='td-p td-paper-fill' x='324' y='290' width='12' height='24' rx='2'/></g><g transform='rotate(-34 410 270)'><rect class='td-p td-paper-fill' x='404' y='258' width='12' height='24' rx='2'/></g><g transform='rotate(-34 490 238)'><rect class='td-p td-paper-fill' x='484' y='226' width='12' height='24' rx='2'/></g><g transform='rotate(-34 570 206)'><rect class='td-p td-paper-fill' x='564' y='194' width='12' height='24' rx='2'/></g><circle class='td-p' cx='625' cy='208' r='36'/><circle class='td-t' cx='625' cy='208' r='14'/><line class='td-p' x1='625' y1='172' x2='625' y2='144'/><line class='td-p' x1='625' y1='144' x2='668' y2='128'/><circle class='td-p td-paper-fill' cx='668' cy='128' r='8'/><path class='td-p td-paper-fill' d='M588 194 L640 176 L640 196 L600 210 Z'/><line class='td-dim' x1='192' y1='356' x2='192' y2='392'/><line class='td-dim' x1='597' y1='208' x2='597' y2='392'/><line class='td-dim' x1='192' y1='392' x2='597' y2='392' marker-start='url(#__A__)' marker-end='url(#__A__)'/><text class='td-txt td-txt-s' x='394' y='414' text-anchor='middle'>槽长 3–6 m</text>",
+  "callouts": [
+    { "no": 1, "x": 300, "y": 318, "tx": 230, "ty": 150 },
+    { "no": 2, "x": 410, "y": 276, "tx": 420, "ty": 132 },
+    { "no": 3, "x": 597, "y": 208, "tx": 704, "ty": 186 },
+    { "no": 4, "x": 625, "y": 208, "tx": 690, "ty": 262 },
+    { "no": 5, "x": 668, "y": 128, "tx": 704, "ty": 92 },
+    { "no": 6, "x": 192, "y": 356, "tx": 112, "ty": 330 }
+  ],
+  "parts": [
+    { "no": 1, "name": "长木槽", "spec": "木板拼槽，槽宽 15–25 cm，接缝用桐油灰或麻絮填塞" },
+    { "no": 2, "name": "刮板", "spec": "薄木板或铁片，间距 20–30 cm，与槽壁留 1–2 mm" },
+    { "no": 3, "name": "主动链轮", "spec": "上端大木轮，轮缘刻齿或包铁，由脚踏、畜力或水轮驱动" },
+    { "no": 4, "name": "传动齿轮", "spec": "木齿轮或铁齿轮，把脚踏转速降到链轮所需转速" },
+    { "no": 5, "name": "曲柄", "spec": "硬木包铁曲柄，柄长 20–30 cm，可接脚踏杆" },
+    { "no": 6, "name": "从动链轮", "spec": "下端小木轮，浸在水里，轴承用硬木或青铜套" }
+  ],
+  "notes": [
+    "槽体斜度越陡，单级扬程越高，但刮板漏水也越严重；一般单级 1–3 m。",
+    "下端链轮要略浸入水中，太浅吸不上水，太深阻力大。",
+    "链条张紧靠上端轴承座加减垫片，不要用绳子硬拉。"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "electromagnet",
+  "order": 74,
+  "title": "电磁铁 · 线圈与铁芯",
+  "scale": "单位 cm · 侧视示意，丝包铜线绕制",
+  "intro": "电流通过线圈产生磁场，软铁芯把磁场集中并放大。线圈匝数越多、电流越大，吸力越强；但导线发热与电池内阻会限制连续工作时间。衔铁要用软铁，断电后剩磁小，才能可靠释放。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='376' x2='720' y2='376'/><rect class='td-p td-paper-fill' x='280' y='220' width='200' height='40' rx='4'/><rect class='td-p td-soft' x='296' y='204' width='18' height='72' rx='2'/><rect class='td-p td-soft' x='324' y='204' width='18' height='72' rx='2'/><rect class='td-p td-soft' x='352' y='204' width='18' height='72' rx='2'/><rect class='td-p td-soft' x='380' y='204' width='18' height='72' rx='2'/><rect class='td-p td-soft' x='408' y='204' width='18' height='72' rx='2'/><rect class='td-p td-soft' x='436' y='204' width='18' height='72' rx='2'/><rect class='td-p td-paper-fill' x='310' y='148' width='140' height='16' rx='3'/><line class='td-p' x1='330' y1='164' x2='330' y2='184'/><line class='td-p' x1='360' y1='164' x2='360' y2='192'/><line class='td-p' x1='390' y1='164' x2='390' y2='184'/><line class='td-p' x1='420' y1='164' x2='420' y2='192'/><path class='td-t' d='M240 180 C220 210 220 260 240 290'/><path class='td-t' d='M520 180 C540 210 540 260 520 290'/><rect class='td-p td-paper-fill' x='110' y='318' width='110' height='54' rx='4'/><text class='td-txt td-txt-s' x='132' y='344'>+</text><text class='td-txt td-txt-s' x='196' y='344'>−</text><line class='td-p' x1='220' y1='336' x2='260' y2='336'/><line class='td-p' x1='260' y1='336' x2='292' y2='336'/><line class='td-p' x1='276' y1='326' x2='292' y2='346'/><line class='td-p' x1='292' y1='326' x2='276' y2='346'/><path class='td-p' d='M220 336 L220 260 L280 260'/><path class='td-p' d='M450 240 L500 240 L500 336 L292 336'/><line class='td-dim' x1='280' y1='290' x2='480' y2='290'/><text class='td-txt td-txt-s' x='380' y='312' text-anchor='middle'>铁芯 10–30 cm</text>",
+  "callouts": [
+    { "no": 1, "x": 470, "y": 240, "tx": 560, "ty": 220 },
+    { "no": 2, "x": 316, "y": 210, "tx": 300, "ty": 120 },
+    { "no": 3, "x": 400, "y": 204, "tx": 470, "ty": 140 },
+    { "no": 4, "x": 165, "y": 318, "tx": 120, "ty": 270 },
+    { "no": 5, "x": 284, "y": 336, "tx": 360, "ty": 372 },
+    { "no": 6, "x": 380, "y": 148, "tx": 480, "ty": 96 }
+  ],
+  "parts": [
+    { "no": 1, "name": "铁芯", "spec": "退火软铁棒或铁片束，直径 2–5 cm，断电后剩磁小" },
+    { "no": 2, "name": "线圈", "spec": "丝包或漆包铜线绕 100–1000 匝，层间绝缘，绕向一致" },
+    { "no": 3, "name": "绝缘层", "spec": "丝、棉或漆层，防止匝间短路；受潮后绝缘下降会发热" },
+    { "no": 4, "name": "电池", "spec": "伏打电堆或酸液电池，0.1–1 A；内阻大时连续工作会迅速衰减" },
+    { "no": 5, "name": "开关", "spec": "铜片或水银开关，控制通断；断开时线圈会产生反电动势火花" },
+    { "no": 6, "name": "衔铁", "spec": "软铁片或铁块，被磁力吸合；重量与吸力要匹配" }
+  ],
+  "notes": [
+    "线圈连续通电会发热，摸到烫手就断电冷却，不要烧坏绝缘。",
+    "电池极性反接会改变磁极，电报与电铃的接法要一致。",
+    "铁芯要退火，硬钢剩磁大，断电后衔铁可能不释放。"
+  ]
+}

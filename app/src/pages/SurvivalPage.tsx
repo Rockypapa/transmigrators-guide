@@ -122,7 +122,7 @@ export function SurvivalPage({
     <>
       <div className="card">
         <div className="row" style={{ justifyContent: 'space-between', alignItems: 'baseline' }}>
-          <div className="setting-label">求生指南</div>
+          <div className="setting-label">生存基座</div>
           <span className="tiny muted">{survivalCategories.length} 个门类 · {survivalGuides.length} 篇</span>
         </div>
         <p className="setting-desc mt8">{survivalNote}</p>
@@ -167,7 +167,7 @@ export function SurvivalPage({
             value={filter.q}
             onChange={(e) => onFilterChange({ ...filter, q: e.target.value })}
             placeholder="页内检索：名称 / 门类 / 标签 / 场景"
-            aria-label="按名称、门类、标签、场景检索求生指南"
+            aria-label="按名称、门类、标签、场景检索生存基座条目"
           />
         </div>
         <div className="count-row">

@@ -1,0 +1,30 @@
+{
+  "id": "thermometer",
+  "order": 53,
+  "title": "玻璃温度计 · 定标与刻度",
+  "scale": "单位 cm · 侧视示意，冰点与沸点定标",
+  "intro": "玻璃泡内的工作液随温度膨胀，沿毛细管上升。把温度计插入冰水混合物定 0℃，插入沸水定 100℃（按当地气压修正），再把两点之间等分。毛细管越细，同样膨胀量对应的液柱越长，读数越灵敏。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='380' x2='720' y2='380'/><rect class='td-p td-paper-fill' x='300' y='82' width='96' height='292' rx='8'/><rect class='td-p td-paper-fill' x='242' y='108' width='18' height='230' rx='9'/><circle class='td-p td-paper-fill' cx='251' cy='352' r='28'/><path class='td-p td-soft' d='M247 352 L247 182 L255 182 L255 352 Z'/><circle class='td-p td-soft' cx='251' cy='352' r='22'/><path class='td-p' d='M238 100 L264 100 L260 88 L242 88 Z'/><line class='td-t' x1='300' y1='122' x2='326' y2='122'/><line class='td-t' x1='300' y1='190' x2='318' y2='190'/><line class='td-t' x1='300' y1='258' x2='326' y2='258'/><line class='td-t' x1='300' y1='326' x2='318' y2='326'/><line class='td-t' x1='300' y1='122' x2='300' y2='352'/><text class='td-txt td-txt-s' x='336' y='128'>100℃</text><text class='td-txt td-txt-s' x='336' y='196'>75</text><text class='td-txt td-txt-s' x='336' y='264'>50</text><text class='td-txt td-txt-s' x='336' y='332'>0℃</text><line class='td-dim' x1='220' y1='122' x2='220' y2='352' marker-start='url(#__A__)' marker-end='url(#__A__)'/><text class='td-txt td-txt-s' x='196' y='242' text-anchor='end'>量程</text>",
+  "callouts": [
+    { "no": 1, "x": 251, "y": 352, "tx": 150, "ty": 372 },
+    { "no": 2, "x": 251, "y": 190, "tx": 150, "ty": 170 },
+    { "no": 3, "x": 251, "y": 260, "tx": 150, "ty": 266 },
+    { "no": 4, "x": 348, "y": 220, "tx": 500, "ty": 222 },
+    { "no": 5, "x": 300, "y": 330, "tx": 520, "ty": 330 },
+    { "no": 6, "x": 300, "y": 122, "tx": 520, "ty": 120 }
+  ],
+  "parts": [
+    { "no": 1, "name": "玻璃泡", "spec": "薄壁圆泡，容积决定感温灵敏度；壁太厚响应慢" },
+    { "no": 2, "name": "毛细管", "spec": "内径 0.5–1.5 mm，越细液柱越长，但越容易断柱" },
+    { "no": 3, "name": "工作液", "spec": "水银或染色酒精；汞有毒但线性好，酒精量程宽" },
+    { "no": 4, "name": "刻度板", "spec": "木、骨或瓷板，刻线等分，0℃与 100℃之间按比例细分" },
+    { "no": 5, "name": "0℃ 冰点", "spec": "冰水混合物中液柱稳定位置，定标时按当地大气压修正沸点" },
+    { "no": 6, "name": "100℃ 沸点", "spec": "纯水沸腾时液柱位置；高原沸点低，需查气压表换算" }
+  ],
+  "notes": [
+    "灌液时把泡加热排气，再插入液体冷却吸入，可减少气泡。",
+    "水银温度计一旦打碎要立即通风，用硫粉或锌粉处理散落汞珠。",
+    "读数时视线与液柱顶端齐平，不要捏泡，手温会改变读数。"
+  ]
+}

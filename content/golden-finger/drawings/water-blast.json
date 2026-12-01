@@ -1,0 +1,30 @@
+{
+  "id": "water-blast",
+  "order": 54,
+  "title": "水排 · 水力鼓风",
+  "scale": "单位 cm · 侧视示意，曲柄连杆推拉风箱",
+  "intro": "水轮带动主轴旋转，主轴上的曲柄通过连杆推拉风箱活塞，把风连续送入冶铁炉。水排把水力从磨面、舂米扩展到冶金，是水轮与高炉之间的关键连接。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='376' x2='720' y2='376'/><path class='td-w' d='M60 336 C110 326 160 348 210 336 C260 324 300 346 330 336'/><circle class='td-p' cx='180' cy='248' r='92'/><circle class='td-t' cx='180' cy='248' r='78'/><circle class='td-p td-paper-fill' cx='180' cy='248' r='14'/><line class='td-t' x1='180' y1='156' x2='180' y2='340'/><line class='td-t' x1='88' y1='248' x2='272' y2='248'/><line class='td-t' x1='115' y1='183' x2='245' y2='313'/><line class='td-t' x1='245' y1='183' x2='115' y2='313'/><g transform='rotate(30 180 248)'><rect class='td-p td-paper-fill' x='174' y='160' width='12' height='18'/></g><g transform='rotate(90 180 248)'><rect class='td-p td-paper-fill' x='174' y='160' width='12' height='18'/></g><g transform='rotate(150 180 248)'><rect class='td-p td-paper-fill' x='174' y='160' width='12' height='18'/></g><g transform='rotate(210 180 248)'><rect class='td-p td-paper-fill' x='174' y='160' width='12' height='18'/></g><g transform='rotate(270 180 248)'><rect class='td-p td-paper-fill' x='174' y='160' width='12' height='18'/></g><g transform='rotate(330 180 248)'><rect class='td-p td-paper-fill' x='174' y='160' width='12' height='18'/></g><line class='td-p' x1='180' y1='248' x2='330' y2='248'/><circle class='td-p' cx='330' cy='248' r='24'/><circle class='td-t' cx='330' cy='248' r='8'/><circle class='td-p td-paper-fill' cx='346' cy='248' r='7'/><line class='td-p' x1='346' y1='248' x2='430' y2='292'/><rect class='td-p td-paper-fill' x='430' y='270' width='136' height='66' rx='8'/><line class='td-p' x1='430' y1='292' x2='566' y2='292'/><line class='td-p' x1='466' y1='270' x2='466' y2='336'/><path class='td-p' d='M566 292 L632 292'/><path class='td-p td-paper-fill' d='M632 268 L700 268 L700 336 L632 336 Z'/><path class='td-w' d='M646 300 C652 284 668 284 674 300 C680 316 664 322 654 312'/><path class='td-w' d='M654 312 C646 320 650 330 660 330'/><line class='td-dim' x1='88' y1='356' x2='272' y2='356'/><text class='td-txt td-txt-s' x='180' y='404' text-anchor='middle'>水轮直径 2–4 m</text>",
+  "callouts": [
+    { "no": 1, "x": 180, "y": 156, "tx": 120, "ty": 108 },
+    { "no": 2, "x": 260, "y": 248, "tx": 300, "ty": 176 },
+    { "no": 3, "x": 330, "y": 248, "tx": 388, "ty": 186 },
+    { "no": 4, "x": 388, "y": 270, "tx": 390, "ty": 338 },
+    { "no": 5, "x": 500, "y": 270, "tx": 520, "ty": 206 },
+    { "no": 6, "x": 666, "y": 300, "tx": 666, "ty": 230 }
+  ],
+  "parts": [
+    { "no": 1, "name": "水轮", "spec": "立式或卧式，直径 2–4 m，水头 1–5 m，功率随流量增" },
+    { "no": 2, "name": "主轴", "spec": "硬木或包铁木轴，把水轮扭矩传到曲柄，轴承需持续润滑" },
+    { "no": 3, "name": "曲柄", "spec": "偏心销或曲柄盘，把旋转转成往复，行程 20–40 cm" },
+    { "no": 4, "name": "连杆", "spec": "硬木包铁，连接曲柄与风箱拉杆，销轴可换" },
+    { "no": 5, "name": "风箱", "spec": "木箱加皮碗活塞与单向阀，推拉两程都送风" },
+    { "no": 6, "name": "风管与炉", "spec": "陶管或铁管接炉腹，风口对准燃烧层，炉温可稳定 1200℃ 以上" }
+  ],
+  "notes": [
+    "水轮转速不宜过高，曲柄每分钟 20–40 转即可，太快风箱阀片来不及闭合。",
+    "风管越短越直，风压损失越小；弯头处用泥封严。",
+    "洪水期要能提起水轮或关闸，否则传动机构会被冲坏。"
+  ]
+}

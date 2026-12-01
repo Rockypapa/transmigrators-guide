@@ -1,0 +1,30 @@
+{
+  "id": "cotton-gin",
+  "order": 63,
+  "title": "轧棉机 · 双轴与曲柄",
+  "scale": "单位 cm · 侧视示意，两轴反向转动",
+  "intro": "两轴并排、间隙略小于棉籽，棉花从间隙中拉过，棉籽被挤在轴外落下。一木一铁或两根硬木轴反向转动，摇曲柄即可连续作业；弹弓再把纤维打松，才能纺出均匀的纱。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='376' x2='720' y2='376'/><rect class='td-p td-paper-fill' x='210' y='196' width='300' height='116' rx='4'/><rect class='td-p td-paper-fill' x='250' y='220' width='250' height='20' rx='10'/><rect class='td-p td-paper-fill' x='250' y='256' width='250' height='20' rx='10'/><line class='td-t' x1='250' y1='230' x2='500' y2='230'/><line class='td-t' x1='250' y1='266' x2='500' y2='266'/><circle class='td-p' cx='500' cy='230' r='12'/><circle class='td-p' cx='500' cy='266' r='12'/><line class='td-p' x1='500' y1='230' x2='560' y2='230'/><line class='td-p' x1='560' y1='230' x2='560' y2='188'/><circle class='td-p td-paper-fill' cx='560' cy='180' r='8'/><line class='td-p' x1='500' y1='266' x2='586' y2='266'/><line class='td-p' x1='586' y1='266' x2='586' y2='306'/><circle class='td-p td-paper-fill' cx='586' cy='314' r='8'/><path class='td-p td-paper-fill' d='M160 196 L250 214 L250 236 L160 230 Z'/><path class='td-p td-paper-fill' d='M310 276 L390 276 L380 306 L320 306 Z'/><path class='td-w' d='M170 212 C200 204 220 220 244 212'/><path class='td-p' d='M300 276 L300 306'/><path class='td-p' d='M398 306 L398 276'/><path class='td-p' d='M398 276 L390 276'/><path class='td-p' d='M620 160 C684 168 684 268 620 276'/><path class='td-w' d='M620 160 L620 276'/><line class='td-p' x1='620' y1='218' x2='660' y2='218'/><path class='td-w' d='M160 340 C200 330 240 350 280 340'/><text class='td-txt td-txt-s' x='375' y='366' text-anchor='middle'>轴间隙 3–5 mm</text>",
+  "callouts": [
+    { "no": 1, "x": 300, "y": 230, "tx": 220, "ty": 148 },
+    { "no": 2, "x": 340, "y": 266, "tx": 400, "ty": 148 },
+    { "no": 3, "x": 560, "y": 188, "tx": 640, "ty": 130 },
+    { "no": 4, "x": 190, "y": 210, "tx": 120, "ty": 166 },
+    { "no": 5, "x": 350, "y": 300, "tx": 270, "ty": 330 },
+    { "no": 6, "x": 650, "y": 218, "tx": 700, "ty": 250 }
+  ],
+  "parts": [
+    { "no": 1, "name": "木轴", "spec": "硬木车圆，直径 8–15 cm，表面光滑，两端装轴承" },
+    { "no": 2, "name": "铁轴/硬木轴", "spec": "与木轴配对，间隙 3–5 mm，略小于棉籽宽度" },
+    { "no": 3, "name": "曲柄", "spec": "两轴各装曲柄，转向相反；可加飞轮使转动平稳" },
+    { "no": 4, "name": "喂棉口", "spec": "斜置木槽，把籽棉导向两轴间隙，防止手直接靠近" },
+    { "no": 5, "name": "棉籽出口", "spec": "轴下方斜槽，棉籽被挤落后滑出，皮棉从另一侧带出" },
+    { "no": 6, "name": "弹弓", "spec": "竹弓加牛筋弦，木槌弹打使纤维松散，便于纺纱" }
+  ],
+  "notes": [
+    "两轴必须反向转动，同向会把棉花整团卷进去。",
+    "喂棉要匀，厚薄不匀会卡轴；卡住先停手再反转退出。",
+    "弹棉时戴口罩，棉尘长期吸入伤肺。"
+  ]
+}

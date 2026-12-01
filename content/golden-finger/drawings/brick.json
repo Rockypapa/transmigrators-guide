@@ -1,0 +1,30 @@
+{
+  "id": "brick",
+  "order": 48,
+  "title": "砖窑 · 倒焰窑剖面",
+  "scale": "单位 cm · 剖面示意，窑室装砖坯",
+  "intro": "砖窑由火膛、窑室、烟道三部分组成。燃料在火膛燃烧，火焰越过窑室顶部再向下穿过砖垛，从底部烟道排出；这种倒焰走法让窑温更均匀。青砖靠烧透后封窑闷水还原，红砖则是氧化气氛烧成。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='366' x2='720' y2='366'/><path class='td-p td-paper-fill' d='M150 360 L150 206 C150 126 590 126 590 206 L590 360 Z'/><path class='td-p' d='M150 206 C150 126 590 126 590 206'/><path class='td-p td-soft' d='M150 360 L150 318 L92 318 L92 360 Z'/><path class='td-p td-soft' d='M150 318 L150 300 L120 300 L120 318 Z'/><path class='td-p' d='M210 300 L530 300 L530 318 L210 318 Z'/><path class='td-p' d='M210 336 L530 336 L530 352 L210 352 Z'/><path class='td-p td-soft' d='M530 156 L560 156 L560 238 L530 238 Z'/><path class='td-p' d='M548 156 L548 108 L582 108 L582 156 Z'/><path class='td-hid' d='M536 150 C520 170 520 210 536 232'/><path class='td-hid' d='M536 232 L400 318'/><rect class='td-p td-paper-fill' x='200' y='196' width='36' height='18'/><rect class='td-p td-paper-fill' x='248' y='196' width='36' height='18'/><rect class='td-p td-paper-fill' x='296' y='196' width='36' height='18'/><rect class='td-p td-paper-fill' x='344' y='196' width='36' height='18'/><rect class='td-p td-paper-fill' x='392' y='196' width='36' height='18'/><rect class='td-p td-paper-fill' x='440' y='196' width='36' height='18'/><rect class='td-p td-paper-fill' x='200' y='226' width='36' height='18'/><rect class='td-p td-paper-fill' x='248' y='226' width='36' height='18'/><rect class='td-p td-paper-fill' x='296' y='226' width='36' height='18'/><rect class='td-p td-paper-fill' x='344' y='226' width='36' height='18'/><rect class='td-p td-paper-fill' x='392' y='226' width='36' height='18'/><rect class='td-p td-paper-fill' x='440' y='226' width='36' height='18'/><rect class='td-p td-paper-fill' x='200' y='256' width='36' height='18'/><rect class='td-p td-paper-fill' x='248' y='256' width='36' height='18'/><rect class='td-p td-paper-fill' x='296' y='256' width='36' height='18'/><rect class='td-p td-paper-fill' x='344' y='256' width='36' height='18'/><rect class='td-p td-paper-fill' x='392' y='256' width='36' height='18'/><rect class='td-p td-paper-fill' x='440' y='256' width='36' height='18'/><path class='td-w' d='M560 96 C575 84 590 104 604 92'/><path class='td-w' d='M566 118 C582 106 596 126 612 114'/><line class='td-dim' x1='150' y1='376' x2='590' y2='376'/><text class='td-txt td-txt-s' x='370' y='400' text-anchor='middle'>窑室宽 2–4 m</text>",
+  "callouts": [
+    { "no": 1, "x": 296, "y": 226, "tx": 250, "ty": 154 },
+    { "no": 2, "x": 370, "y": 196, "tx": 470, "ty": 154 },
+    { "no": 3, "x": 120, "y": 330, "tx": 70, "ty": 292 },
+    { "no": 4, "x": 120, "y": 300, "tx": 60, "ty": 250 },
+    { "no": 5, "x": 565, "y": 108, "tx": 634, "ty": 82 },
+    { "no": 6, "x": 370, "y": 344, "tx": 470, "ty": 392 }
+  ],
+  "parts": [
+    { "no": 1, "name": "窑室", "spec": "装砖垛的空间，宽 2–4 m，壁用耐火土掺砂夯筑" },
+    { "no": 2, "name": "砖坯", "spec": "码放留火道，坯间 2–5 cm，垛高不超过窑顶三分之二" },
+    { "no": 3, "name": "火膛", "spec": "燃料燃烧处，低于窑室，格栅下留落灰坑" },
+    { "no": 4, "name": "窑门", "spec": "装窑与出砖口，烧成时用砖封堵，留观火孔" },
+    { "no": 5, "name": "烟囱", "spec": "高 3–6 m，提供抽力；倒焰窑的烟道从窑底绕行" },
+    { "no": 6, "name": "烟道", "spec": "窑底支烟道汇入主烟道，砖垛下留吸火孔" }
+  ],
+  "notes": [
+    "新窑先小火烘 1–2 天去潮，再逐步升温，升温过快窑体开裂。",
+    "青砖在烧透后封窑，从窑顶淋水形成还原气氛；水量与封窑时机决定颜色。",
+    "装窑时砖坯不能贴窑壁，留 5–10 cm 火道，否则局部生烧。"
+  ]
+}

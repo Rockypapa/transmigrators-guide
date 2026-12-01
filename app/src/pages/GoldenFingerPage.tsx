@@ -366,15 +366,18 @@ function NodeList({
   items,
   ordered,
   danger,
+  note,
 }: {
   title: string
   items: string[]
   ordered?: boolean
   danger?: boolean
+  note?: string
 }) {
   return (
     <section className="card">
       <h3 className={`tech-node-h${danger ? ' tech-node-h-danger' : ''}`}>{title}</h3>
+      {note && <p className="tiny muted mt4">{note}</p>}
       {ordered ? (
         <ol className={`tech-node-list${danger ? ' tech-node-danger' : ''}`}>
           {items.map((x, i) => <li key={i}>{x}</li>)}
@@ -478,7 +481,18 @@ export function TechNodeDetail({
         )}
 
         {item.obtain.length > 0 && <NodeList title="就地取材 · 替代方案" items={item.obtain} ordered />}
-        {item.steps.length > 0 && <NodeList title="制作步骤" items={item.steps} ordered />}
+        {item.steps.length > 0 && (
+          <NodeList
+            title={item.feasibility === 'industrial' ? '工艺概览 · 理解门槛' : '制作步骤'}
+            items={item.steps}
+            ordered
+            note={
+              item.feasibility === 'industrial'
+                ? '以下流程只用于理解工艺门槛与前置条件；普通穿越者无法小规模复现，不要照此尝试。'
+                : undefined
+            }
+          />
+        )}
         {item.params.length > 0 && <NodeList title="关键参数" items={item.params} />}
         {item.risks.length > 0 && <NodeList title="风险与失败排查" items={item.risks} danger />}
 

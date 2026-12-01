@@ -2,7 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { App as CapacitorApp } from '@capacitor/app'
 import { Capacitor } from '@capacitor/core'
 import { ThemeProvider } from './theme'
-import { IconBack, IconFlame, IconGlobe, IconHome, IconLibrary, IconSearch, IconSettings, IconTimeline, SideRail, TabBar, TopBar } from './components/Layout'
+import { IconBack, IconGlobe, IconHome, IconLibrary, IconSearch, IconSettings, IconTimeline, SideRail, TabBar, TopBar } from './components/Layout'
 import type { TabDef } from './components/Layout'
 import { ToastHost, toast } from './components/Toast'
 import { HomePage } from './pages/HomePage'
@@ -11,18 +11,19 @@ import { MapPage } from './pages/MapPage'
 import { GoldenFingerDetail, GoldenFingerPage, TechNodeDetail } from './pages/GoldenFingerPage'
 import { SurvivalDetail, SurvivalPage } from './pages/SurvivalPage'
 import { MedicalDetail, MedicalPage } from './pages/MedicalPage'
+import { CultureDetail, CulturePage } from './pages/CulturePage'
 import { MineralPage } from './pages/MineralPage'
 import { BoardBar, LibrarySelect } from './pages/LibraryPage'
 import { SearchPage } from './pages/SearchPage'
 import { SettingsPage } from './pages/SettingsPage'
-import { BOARD_NAMES, getDynasty, getEra, getGoldenFinger, getMedical, getMineralSite, getSurvival, getTechCatalogItem, timelineMeta } from './data/access'
+import { ThemePage } from './pages/ThemePage'
+import { BOARD_NAMES, cultureSearchTarget, getCulture, getDynasty, getEra, getGoldenFinger, getMedical, getMineralSite, getSurvival, getTechCatalogItem, timelineMeta } from './data/access'
 import type { LibraryBoard } from './data/access'
 
 const TABS: TabDef[] = [
   { id: 'home', label: '首页', icon: () => <IconHome /> },
   { id: 'timeline', label: '王朝', icon: () => <IconTimeline /> },
   { id: 'map', label: '疆域图', icon: () => <IconGlobe /> },
-  { id: 'survival', label: '求生', icon: () => <IconFlame /> },
   { id: 'library', label: '百科', icon: () => <IconLibrary /> },
   { id: 'settings', label: '设置', icon: () => <IconSettings /> },
 ]
@@ -31,20 +32,47 @@ const TAB_TITLES: Record<string, string> = {
   home: '穿越者指南',
   timeline: '王朝知识库',
   map: '疆域格局图',
-  survival: '求生指南',
   library: '知识百科',
   settings: '设置',
 }
 
-/** 详情栈：大板块 / 科技条目 / 医学条目 / 求生条目 / 政权 / 时代（推入栈，TabBar 保留） */
+/** 详情栈：大板块 / 科技条目 / 医学条目 / 文化条目 / 求生条目 / 政权 / 时代 / 外观主题（推入栈，TabBar 保留） */
 type StackEntry =
   | { kind: 'board'; id: LibraryBoard }
   | { kind: 'golden'; id: string }
   | { kind: 'technode'; id: string }
   | { kind: 'medical'; id: string }
+  | { kind: 'culture'; id: string }
   | { kind: 'survival'; id: string }
   | { kind: 'dynasty'; id: string }
   | { kind: 'era'; id: string }
+  | { kind: 'theme' }
+
+/** 每种栈层归属哪个一级 tab（求生条目并入「百科」，主题页归属「设置」） */
+const TAB_OF_KIND: Record<StackEntry['kind'], string> = {
+  board: 'library',
+  golden: 'library',
+  technode: 'library',
+  medical: 'library',
+  culture: 'library',
+  survival: 'library',
+  dynasty: 'timeline',
+  era: 'map',
+  theme: 'settings',
+}
+
+/** 面包屑上一级：条目归属的板块 / 大板块 */
+const PARENT_OF_KIND: Record<StackEntry['kind'], string> = {
+  board: TAB_TITLES.library,
+  golden: BOARD_NAMES.tech,
+  technode: BOARD_NAMES.tech,
+  medical: BOARD_NAMES.medical,
+  culture: BOARD_NAMES.culture,
+  survival: BOARD_NAMES.survival,
+  dynasty: TAB_TITLES.timeline,
+  era: TAB_TITLES.map,
+  theme: TAB_TITLES.settings,
+}
 
 /** 各 tab 的页内筛选状态（切 tab 不丢，02-体验规范 §2.4） */
 export interface TimelineFilterState {
@@ -53,6 +81,12 @@ export interface TimelineFilterState {
   q: string
   from: number
   to: number
+  /**
+   * 时间区间的匹配方式：
+   * contain = 政权起止完全落在区间内（默认，v1.1.0 起）
+   * overlap = 存续期与区间有交集即可
+   */
+  match: 'contain' | 'overlap'
 }
 export interface GoldenFilterState {
   domain: string
@@ -71,6 +105,12 @@ export interface SurvivalFilterState {
 export interface MedicalFilterState {
   category: string
   q: string
+}
+export interface CultureFilterState {
+  category: string
+  q: string
+  /** 视图：八节条目 / 币制档案 / 跨时空价差 / 贸易路线 */
+  view: 'list' | 'money' | 'prices' | 'routes'
 }
 export interface MineralFilterState {
   category: string
@@ -94,6 +134,7 @@ function Shell() {
     q: '',
     from: timelineMeta.range.start,
     to: timelineMeta.range.end,
+    match: 'contain',
   })
   const [goldenFilter, setGoldenFilter] = useState<GoldenFilterState>({
     domain: 'all',
@@ -104,6 +145,7 @@ function Shell() {
   })
   const [survivalFilter, setSurvivalFilter] = useState<SurvivalFilterState>({ category: 'all', q: '' })
   const [medicalFilter, setMedicalFilter] = useState<MedicalFilterState>({ category: 'all', q: '' })
+  const [cultureFilter, setCultureFilter] = useState<CultureFilterState>({ category: 'all', q: '', view: 'list' })
   const [mineralFilter, setMineralFilter] = useState<MineralFilterState>({ category: 'all', q: '', showLater: false })
   /** 矿藏定位请求（来自搜索或矿点清单），nonce 保证重复点击同一矿点也触发 */
   const [mineralFocus, setMineralFocus] = useState<{ id: string; nonce: number } | null>(null)
@@ -129,18 +171,10 @@ function Shell() {
   const pageKey = inSearch
     ? 'search'
     : top
-      ? `${top.kind}:${top.id}`
+      ? `${top.kind}:${'id' in top ? top.id : ''}`
       : `tab:${tab}`
 
-  const activeTab = top
-    ? top.kind === 'golden' || top.kind === 'technode' || top.kind === 'medical' || top.kind === 'board'
-      ? 'library'
-      : top.kind === 'survival'
-        ? 'survival'
-        : top.kind === 'dynasty'
-          ? 'timeline'
-          : 'map'
-    : tab
+  const activeTab = top ? TAB_OF_KIND[top.kind] : tab
 
   /* ---------- 历史栈：推入时 pushState，UI 关闭时回退一格 ---------- */
   const pushDetail = useCallback((entry: StackEntry) => {
@@ -303,7 +337,17 @@ function Shell() {
   const openGolden = useCallback((id: string) => pushDetail({ kind: 'golden', id }), [pushDetail])
   const openTechNode = useCallback((id: string) => pushDetail({ kind: 'technode', id }), [pushDetail])
   const openMedical = useCallback((id: string) => pushDetail({ kind: 'medical', id }), [pushDetail])
-  const openSurvival = useCallback((id: string) => pushDetail({ kind: 'survival', id }), [pushDetail])
+  const openCulture = useCallback((id: string) => pushDetail({ kind: 'culture', id }), [pushDetail])
+  const openSurvival = useCallback((id: string) => {
+    /* 求生已并入「百科」：打开条目时把一级 tab 切到百科，返回时落在板块选择页 */
+    setTab('library')
+    pushDetail({ kind: 'survival', id })
+  }, [pushDetail])
+  /** 外观主题是设置下的独立页：从首页 chip 进来也能原路返回 */
+  const openTheme = useCallback(() => {
+    setTab('settings')
+    pushDetail({ kind: 'theme' })
+  }, [pushDetail])
   const openDynasty = useCallback((id: string) => pushDetail({ kind: 'dynasty', id }), [pushDetail])
   const openEra = useCallback((id: string) => pushDetail({ kind: 'era', id }), [pushDetail])
 
@@ -333,6 +377,24 @@ function Shell() {
     pushDetail({ kind: 'board', id: 'mineral' })
   }, [pushDetail])
 
+  /** 搜索命中文化经商：八节条目直接进详情；币制 / 价差 / 路线回到对应视图 */
+  const openCultureHit = useCallback((id: string) => {
+    const target = cultureSearchTarget(id)
+    if (target?.kind === 'guide') {
+      setTab('library')
+      pushDetail({ kind: 'culture', id })
+      return
+    }
+    setCultureFilter({
+      category: 'all',
+      q: '',
+      view: target?.kind === 'money' ? 'money' : target?.kind === 'route' ? 'routes' : 'prices',
+    })
+    setTab('library')
+    setGoldenView('list')
+    pushDetail({ kind: 'board', id: 'culture' })
+  }, [pushDetail])
+
   /** 从科技详情跳知识图谱：详情页那条历史记录由图谱接管，不再额外压栈 */
   const openKnowledge = useCallback((nodeId: string) => {
     const reuse = stack.length > 0
@@ -360,21 +422,7 @@ function Shell() {
   }, [searchOpen, searchDraft, uiClose])
 
   /* ---------- 标题 / 面包屑 ---------- */
-  const parentTitle = top
-    ? top.kind === 'golden' || top.kind === 'technode'
-      ? BOARD_NAMES.tech
-      : top.kind === 'medical'
-        ? BOARD_NAMES.medical
-        : top.kind === 'board'
-          ? TAB_TITLES.library
-          : TAB_TITLES[
-              top.kind === 'survival'
-                ? 'survival'
-                : top.kind === 'dynasty'
-                  ? 'timeline'
-                  : 'map'
-            ]
-    : ''
+  const parentTitle = top ? PARENT_OF_KIND[top.kind] : ''
   const currentName = top
     ? top.kind === 'board'
       ? BOARD_NAMES[top.id]
@@ -384,11 +432,15 @@ function Shell() {
           ? getTechCatalogItem(top.id)?.name ?? '科技节点'
           : top.kind === 'medical'
           ? getMedical(top.id)?.title ?? '医学条目'
-          : top.kind === 'survival'
-            ? getSurvival(top.id)?.title ?? '求生条目'
+          : top.kind === 'culture'
+            ? getCulture(top.id)?.title ?? '文化经商条目'
+            : top.kind === 'survival'
+            ? getSurvival(top.id)?.title ?? '生存条目'
             : top.kind === 'dynasty'
               ? getDynasty(top.id)?.name ?? '政权档案'
-              : getEra(top.id)?.name ?? '疆域图'
+              : top.kind === 'theme'
+                ? '外观主题'
+                : getEra(top.id)?.name ?? '疆域图'
     : ''
   const title = inSearch
     ? '搜索'
@@ -441,7 +493,7 @@ function Shell() {
                   onClick={openSearch}
                 >
                   <IconSearch />
-                  <span>搜索求生 / 科技 / 医学 / 矿藏…</span>
+                  <span>搜索生存 / 科技 / 医学 / 矿藏…</span>
                 </button>
                 <button
                   ref={searchBtnRef}
@@ -475,6 +527,7 @@ function Shell() {
                 onGolden={(id) => { setSearchOpen(false); openGolden(id) }}
                 onTechNode={(id) => { setSearchOpen(false); openTechNode(id) }}
                 onMedical={(id) => { setSearchOpen(false); openMedical(id) }}
+                onCulture={(id) => { setSearchOpen(false); openCultureHit(id) }}
                 onMineral={(id) => { setSearchOpen(false); openMineralSite(id) }}
                 onSurvival={(id) => { setSearchOpen(false); openSurvival(id) }}
                 onDynasty={(id) => { setSearchOpen(false); openDynasty(id) }}
@@ -517,6 +570,16 @@ function Shell() {
             </div>
           )}
 
+          {!inSearch && top?.kind === 'culture' && (
+            <div className="page-anim">
+              <CultureDetail
+                id={top.id}
+                onBack={() => uiClose(closeTop)}
+                onCulture={withTrigger(openCulture)}
+              />
+            </div>
+          )}
+
           {!inSearch && top?.kind === 'board' && (
             <div className="page-anim">
               <BoardBar
@@ -541,6 +604,20 @@ function Shell() {
                   onFilterChange={setMedicalFilter}
                   onSelect={withTrigger(openMedical)}
                   onFirst={withTrigger(openMedical)}
+                />
+              ) : top.id === 'survival' ? (
+                <SurvivalPage
+                  filter={survivalFilter}
+                  onFilterChange={setSurvivalFilter}
+                  onSelect={withTrigger(openSurvival)}
+                  onChain={withTrigger(openSurvival)}
+                />
+              ) : top.id === 'culture' ? (
+                <CulturePage
+                  filter={cultureFilter}
+                  onFilterChange={setCultureFilter}
+                  onSelect={withTrigger(openCulture)}
+                  onFirst={withTrigger(openCulture)}
                 />
               ) : (
                 <MineralPage
@@ -587,6 +664,12 @@ function Shell() {
             </div>
           )}
 
+          {!inSearch && top?.kind === 'theme' && (
+            <div className="page-anim">
+              <ThemePage onBack={() => uiClose(closeTop)} />
+            </div>
+          )}
+
           {!inSearch && !top && tab === 'home' && (
             <div className="page-anim page-anim-tab">
               <HomePage
@@ -594,9 +677,11 @@ function Shell() {
               onGolden={withTrigger(openGolden)}
               onTechNode={withTrigger(openTechNode)}
               onMedical={withTrigger(openMedical)}
+              onCulture={withTrigger(openCulture)}
               onSurvival={withTrigger(openSurvival)}
               onBoard={openBoard}
               onSearch={openSearch}
+              onTheme={openTheme}
               onRoadmap={() => {
                 goTab('settings')
                 setRoadmapSignal((n) => n + 1)
@@ -624,16 +709,6 @@ function Shell() {
               />
             </div>
           )}
-          {!inSearch && !top && tab === 'survival' && (
-            <div className="page-anim page-anim-tab">
-              <SurvivalPage
-                filter={survivalFilter}
-                onFilterChange={setSurvivalFilter}
-                onSelect={withTrigger(openSurvival)}
-                onChain={withTrigger(openSurvival)}
-              />
-            </div>
-          )}
           {!inSearch && !top && tab === 'library' && (
             <div className="page-anim page-anim-tab">
               <LibrarySelect onOpenBoard={openBoard} />
@@ -641,7 +716,7 @@ function Shell() {
           )}
           {!inSearch && !top && tab === 'settings' && (
             <div className="page-anim page-anim-tab">
-              <SettingsPage roadmapSignal={roadmapSignal} />
+              <SettingsPage roadmapSignal={roadmapSignal} onOpenTheme={openTheme} />
             </div>
           )}
         </main>

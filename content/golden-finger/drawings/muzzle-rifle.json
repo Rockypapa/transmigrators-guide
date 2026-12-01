@@ -1,0 +1,30 @@
+{
+  "id": "muzzle-rifle",
+  "order": 79,
+  "title": "前装线膛枪 · 枪管与膛线",
+  "scale": "单位 cm · 侧视与膛口断面",
+  "intro": "线膛枪在枪管内壁拉出螺旋细槽，弹丸嵌入膛线后被强制旋转，飞行稳定、精度提高。前装线膛枪仍从枪口装药装弹，装填慢；枪管壁厚、膛线深度与弹丸配合决定安全。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='376' x2='720' y2='376'/><rect class='td-p td-paper-fill' x='130' y='196' width='380' height='18' rx='3'/><rect class='td-p td-soft' x='140' y='184' width='10' height='12'/><rect class='td-p td-soft' x='430' y='184' width='10' height='12'/><path class='td-p td-paper-fill' d='M500 196 L520 196 L680 236 L680 306 L560 262 L500 224 Z'/><path class='td-p' d='M500 224 L560 262 L680 306'/><path class='td-p td-soft' d='M498 198 L530 200 L548 220 L516 218 Z'/><line class='td-p' x1='510' y1='202' x2='540' y2='220'/><path class='td-p' d='M528 224 L536 234 L548 232'/><path class='td-p' d='M548 232 L560 244'/><line class='td-p' x1='140' y1='226' x2='490' y2='226'/><circle class='td-p td-paper-fill' cx='650' cy='112' r='58'/><circle class='td-t' cx='650' cy='112' r='42'/><g transform='rotate(0 650 112)'><rect class='td-p td-soft' x='646' y='56' width='8' height='14'/></g><g transform='rotate(60 650 112)'><rect class='td-p td-soft' x='646' y='56' width='8' height='14'/></g><g transform='rotate(120 650 112)'><rect class='td-p td-soft' x='646' y='56' width='8' height='14'/></g><g transform='rotate(180 650 112)'><rect class='td-p td-soft' x='646' y='56' width='8' height='14'/></g><g transform='rotate(240 650 112)'><rect class='td-p td-soft' x='646' y='56' width='8' height='14'/></g><g transform='rotate(300 650 112)'><rect class='td-p td-soft' x='646' y='56' width='8' height='14'/></g><circle class='td-p td-paper-fill' cx='650' cy='112' r='28'/><line class='td-dim' x1='130' y1='240' x2='510' y2='240'/><text class='td-txt td-txt-s' x='320' y='262' text-anchor='middle'>枪管长 90–130</text><text class='td-txt td-txt-s' x='650' y='196' text-anchor='middle'>膛口断面</text>",
+  "callouts": [
+    { "no": 1, "x": 300, "y": 196, "tx": 280, "ty": 120 },
+    { "no": 2, "x": 650, "y": 70, "tx": 710, "ty": 62 },
+    { "no": 3, "x": 650, "y": 112, "tx": 560, "ty": 130 },
+    { "no": 4, "x": 300, "y": 226, "tx": 360, "ty": 300 },
+    { "no": 5, "x": 520, "y": 216, "tx": 500, "ty": 320 },
+    { "no": 6, "x": 640, "y": 270, "tx": 700, "ty": 290 }
+  ],
+  "parts": [
+    { "no": 1, "name": "枪管", "spec": "锻铁或钢，壁厚 3–5 mm，外缠铁箍或锻焊加固" },
+    { "no": 2, "name": "膛线", "spec": "6–8 条螺旋细槽，深 0.2–0.4 mm，缠距 1:1.2–1.8 m" },
+    { "no": 3, "name": "弹丸", "spec": "铅弹，直径略大于阳线、小于阴线，装填时挤入膛线" },
+    { "no": 4, "name": "通条", "spec": "铁杆木柄，前端装铜刷或螺旋，用于清膛与推弹" },
+    { "no": 5, "name": "击发机构", "spec": "燧发或火帽击发，火门对准药池，弹簧力要稳" },
+    { "no": 6, "name": "枪托", "spec": "硬木整料，托底与贴腮处按人体修形，固定枪管与机件" }
+  ],
+  "notes": [
+    "膛线要用钩形刀逐条拉，日产量以根计，无法批量。",
+    "弹丸与膛线配合太紧会卡弹，太松会失稳；先做小样试射。",
+    "前装枪每次装填都要清膛，残留火星可能引燃下一发火药。"
+  ]
+}

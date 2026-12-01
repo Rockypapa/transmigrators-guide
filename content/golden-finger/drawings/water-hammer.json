@@ -1,0 +1,30 @@
+{
+  "id": "water-hammer",
+  "order": 55,
+  "title": "水碓 · 凸轮与碓杆",
+  "scale": "单位 cm · 侧视示意，凸轮拨杆抬锤",
+  "intro": "水轮轴上的凸轮每转一圈拨起碓杆尾端，碓杆绕支点转动，锤头被抬起；凸轮脱开后锤头自由落下，砸进石臼。调整凸轮相位与锤重，就能改变冲击频率与力度。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='376' x2='720' y2='376'/><path class='td-w' d='M50 340 C100 330 150 350 200 340 C250 330 290 352 330 340'/><circle class='td-p' cx='160' cy='252' r='84'/><circle class='td-t' cx='160' cy='252' r='70'/><circle class='td-p td-paper-fill' cx='160' cy='252' r='12'/><line class='td-t' x1='160' y1='168' x2='160' y2='336'/><line class='td-t' x1='76' y1='252' x2='244' y2='252'/><line class='td-t' x1='99' y1='192' x2='221' y2='312'/><line class='td-t' x1='221' y1='192' x2='99' y2='312'/><line class='td-p' x1='160' y1='252' x2='292' y2='252'/><circle class='td-p' cx='300' cy='252' r='26'/><path class='td-p td-soft' d='M300 252 L300 226 L326 226 L326 252 Z'/><line class='td-p' x1='416' y1='190' x2='560' y2='206'/><circle class='td-p td-paper-fill' cx='416' cy='190' r='8'/><path class='td-p' d='M416 190 L330 206 L340 224 L416 202 Z'/><path class='td-p td-soft' d='M540 200 L570 206 L570 330 L540 330 Z'/><path class='td-p' d='M540 330 L570 330 L570 344 L540 344 Z'/><path class='td-p td-paper-fill' d='M500 344 L610 344 L596 376 L514 376 Z'/><path class='td-w' d='M330 232 L416 210'/><path class='td-hid' d='M416 190 L540 206'/><line class='td-dim' x1='300' y1='278' x2='300' y2='356'/><line class='td-dim' x1='416' y1='222' x2='416' y2='356'/><line class='td-dim' x1='300' y1='356' x2='416' y2='356' marker-start='url(#__A__)' marker-end='url(#__A__)'/><text class='td-txt td-txt-s' x='358' y='382' text-anchor='middle'>凸轮行程</text>",
+  "callouts": [
+    { "no": 1, "x": 160, "y": 168, "tx": 110, "ty": 118 },
+    { "no": 2, "x": 300, "y": 238, "tx": 358, "ty": 174 },
+    { "no": 3, "x": 370, "y": 208, "tx": 460, "ty": 148 },
+    { "no": 4, "x": 416, "y": 190, "tx": 640, "ty": 140 },
+    { "no": 5, "x": 556, "y": 360, "tx": 640, "ty": 372 },
+    { "no": 6, "x": 240, "y": 300, "tx": 250, "ty": 350 }
+  ],
+  "parts": [
+    { "no": 1, "name": "水轮", "spec": "卧式水轮，直径 2–4 m，转速由水头与流量决定" },
+    { "no": 2, "name": "凸轮", "spec": "装在主轴上，轮缘拨块每转拨杆一次，相位可调" },
+    { "no": 3, "name": "碓杆", "spec": "硬木长杆，支点靠近锤头端，杆长比 3–5:1" },
+    { "no": 4, "name": "支点", "spec": "硬木轴或铁轴，固定在框座上，承受反复冲击" },
+    { "no": 5, "name": "石臼", "spec": "整块青石凿成，口大底小，埋入土中稳定" },
+    { "no": 6, "name": "水渠与闸门", "spec": "引水冲击水轮，闸门控制流量与转速" }
+  ],
+  "notes": [
+    "凸轮拨块与碓杆接触面要包铁皮，否则木料很快被磨凹。",
+    "锤头重量与落距要匹配石臼，太轻捣不碎，太重会把臼砸裂。",
+    "支点附近加铁箍，反复冲击下木杆最容易从这里劈开。"
+  ]
+}

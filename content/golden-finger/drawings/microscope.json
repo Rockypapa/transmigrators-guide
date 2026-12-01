@@ -1,0 +1,30 @@
+{
+  "id": "microscope",
+  "order": 52,
+  "title": "显微镜 · 单透镜结构",
+  "scale": "单位 cm · 侧视示意，放大 20–30 倍",
+  "intro": "单透镜显微镜由短焦物镜、镜筒、载物台与反光镜组成。烛光或日光经反光镜照到标本上，物镜在镜筒内成放大虚像。物镜焦距越短，放大倍数越高，但工作距离也越短。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='380' x2='720' y2='380'/><path class='td-p td-paper-fill' d='M286 356 L470 356 L446 380 L310 380 Z'/><path class='td-p' d='M318 356 L318 210 C318 168 350 150 386 150 L412 150'/><rect class='td-p td-paper-fill' x='388' y='130' width='30' height='140' rx='4'/><ellipse class='td-p td-paper-fill' cx='403' cy='128' rx='24' ry='9'/><ellipse class='td-p td-paper-fill' cx='403' cy='268' rx='16' ry='6'/><path class='td-p td-paper-fill' d='M330 286 L478 286 L478 304 L330 304 Z'/><rect class='td-p td-paper-fill' x='382' y='276' width='42' height='10'/><circle class='td-p' cx='340' cy='226' r='15'/><circle class='td-t' cx='340' cy='226' r='6'/><line class='td-p' x1='340' y1='226' x2='318' y2='226'/><path class='td-p td-paper-fill' d='M350 336 L410 336 L440 366 L320 366 Z'/><line class='td-p' x1='380' y1='304' x2='380' y2='336'/><line class='td-hid' x1='380' y1='336' x2='380' y2='304'/><line class='td-w' x1='230' y1='352' x2='318' y2='336'/><line class='td-w' x1='230' y1='388' x2='320' y2='366'/><line class='td-w' x1='230' y1='368' x2='380' y2='320'/><line class='td-dim' x1='418' y1='268' x2='520' y2='268'/><line class='td-dim' x1='418' y1='304' x2='520' y2='304'/><line class='td-dim' x1='520' y1='268' x2='520' y2='304' marker-start='url(#__A__)' marker-end='url(#__A__)'/><text class='td-txt td-txt-s' x='532' y='290'>工作距离</text>",
+  "callouts": [
+    { "no": 1, "x": 403, "y": 128, "tx": 500, "ty": 104 },
+    { "no": 2, "x": 418, "y": 180, "tx": 540, "ty": 168 },
+    { "no": 3, "x": 403, "y": 268, "tx": 520, "ty": 232 },
+    { "no": 4, "x": 440, "y": 296, "tx": 580, "ty": 318 },
+    { "no": 5, "x": 380, "y": 352, "tx": 300, "ty": 396 },
+    { "no": 6, "x": 340, "y": 226, "tx": 214, "ty": 206 }
+  ],
+  "parts": [
+    { "no": 1, "name": "目镜", "spec": "靠近眼睛的小透镜，可省略；单式显微镜直接用物镜观察" },
+    { "no": 2, "name": "镜筒", "spec": "木或铜筒，内壁涂黑，长度按物镜焦距定" },
+    { "no": 3, "name": "物镜", "spec": "短焦小透镜，焦距 2–10 mm，决定放大倍数" },
+    { "no": 4, "name": "载物台", "spec": "放置标本的平板，中央开孔透光，可上下微调" },
+    { "no": 5, "name": "反光镜", "spec": "凹面镜或平面镜，把烛光、窗光反射到标本上" },
+    { "no": 6, "name": "调焦螺旋", "spec": "齿条或螺杆机构，升降镜筒或载物台，行程 0.1 mm 级" }
+  ],
+  "notes": [
+    "先调反光镜把光斑对准标本，再调焦，否则视野一片黑。",
+    "物镜离标本太近容易压碎盖玻片，调焦时从低往高慢慢升。",
+    "单透镜像差大，边缘看不清是正常现象，把标本移到视野中心观察。"
+  ]
+}

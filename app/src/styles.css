@@ -110,15 +110,24 @@
   --ctl-sphere: rgba(224, 163, 62, 0.12);
   --ctl-foreign: #4a4550;
   --ctl-none: #1c1f27;
+  /* 政权色板（v1.1.0）：填充=哪个政权，透明度/描边=控制方式 */
+  --pol-1: #d69a35;
+  --pol-2: #3f9488;
+  --pol-3: #7f6fc4;
+  --pol-4: #b8503f;
+  --pol-5: #4c7fae;
+  --pol-6: #8d9a4a;
+  --pol-7: #b0628d;
+  --pol-8: #7b8798;
   --map-sea: #12141a;
   --map-stroke: #3a3f4c;
   --map-grid: rgba(230, 228, 223, 0.06);
   --map-river-n: #c9a97e;
   --map-river-s: #8fb6cf;
   --map-label-core: #17120a;
-  --map-label-soft: #d8d5ce;
+  --map-label-soft: #e2dfd8;
   --map-label-foreign: #ece9e2;
-  --map-label-halo: rgba(0, 0, 0, 0.45);
+  --map-label-halo: rgba(0, 0, 0, 0.5);
   --map-land: #414c60;
   --map-land-stroke: rgba(226, 232, 240, 0.30);
   /* 地球仪立体层 */
@@ -138,6 +147,14 @@
   --ctl-sphere: rgba(138, 84, 22, 0.14);
   --ctl-foreign: #7a6e5a;
   --ctl-none: #e6dcc2;
+  --pol-1: #8a5416;
+  --pol-2: #3f6f62;
+  --pol-3: #6a5a9e;
+  --pol-4: #a83c2a;
+  --pol-5: #3f6a93;
+  --pol-6: #6d7a35;
+  --pol-7: #9a4a72;
+  --pol-8: #6b6152;
   --map-sea: #e9dfc6;
   --map-stroke: #b3a686;
   --map-grid: rgba(56, 48, 31, 0.07);
@@ -145,7 +162,7 @@
   --map-river-s: #5d8399;
   --map-label-core: #f7f0df;
   --map-label-soft: #4a4030;
-  --map-label-foreign: #f7f0df;
+  --map-label-foreign: #33291a;
   --map-label-halo: rgba(247, 240, 223, 0.75);
   --map-land: #c9b58e;
   --map-land-stroke: rgba(56, 48, 31, 0.36);
@@ -165,6 +182,14 @@
   --ctl-sphere: rgba(42, 98, 201, 0.10);
   --ctl-foreign: #b9bec7;
   --ctl-none: #e9ecf1;
+  --pol-1: #2a62c9;
+  --pol-2: #17786a;
+  --pol-3: #7453c4;
+  --pol-4: #c0332a;
+  --pol-5: #2f7fb8;
+  --pol-6: #6e8a2e;
+  --pol-7: #b04a86;
+  --pol-8: #6b7688;
   --map-sea: #eef1f5;
   --map-stroke: #c3c9d2;
   --map-grid: rgba(27, 30, 36, 0.06);
@@ -653,7 +678,7 @@ a { color: var(--accent); }
 
 .quick-grid {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 10px;
 }
 .quick-item {
@@ -1035,6 +1060,17 @@ a { color: var(--accent); }
 }
 .legend-swatch.dashed { border-style: dashed; }
 .legend-note { font-size: 11px; color: var(--text-3); margin-top: var(--sp-1); }
+
+/* 政权图例（v1.1.0）：色块 = 政权，附辖区数 */
+.holder-legend { gap: var(--sp-2) 16px; }
+.holder-legend .legend-item { font-size: 12px; color: var(--text-2); }
+.holder-legend .legend-item[aria-pressed='true'] { color: var(--accent); }
+.holder-count {
+  font-size: 10.5px;
+  color: var(--text-3);
+  font-variant-numeric: tabular-nums;
+}
+.holder-legend .legend-item[aria-pressed='true'] .holder-count { color: var(--accent); }
 
 .world-scroll {
   display: flex;
@@ -1491,6 +1527,19 @@ a { color: var(--accent); }
 .history-item .h-del svg { width: 12px; height: 12px; }
 
 /* ---------- 设置 ---------- */
+/* 路线图说明里的行内图标：svg 无宽高属性，缺约束会被撑满整行 */
+.roadmap-note svg { width: 14px; height: 14px; vertical-align: -2px; color: var(--accent); flex: none; }
+.theme-entry { width: 100%; text-align: left; }
+.theme-entry .setting-label,
+.theme-entry .setting-desc { display: block; }
+.theme-entry svg { width: 18px; height: 18px; color: var(--text-3); flex: none; }
+.theme-entry-swatch {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  flex: none;
+}
 .theme-cards { display: flex; flex-direction: column; gap: 10px; }
 .theme-card {
   display: flex;
@@ -1750,6 +1799,20 @@ a { color: var(--accent); }
 .mode-switch { margin-bottom: var(--sp-3, 12px); }
 
 .power-list { display: flex; flex-direction: column; gap: 2px; max-height: 320px; overflow-y: auto; }
+
+/* v1.1.0：本期势力按控制方式分组，分组头带计数，便于横向扫读 */
+.power-group { display: flex; flex-direction: column; gap: 2px; }
+.power-group + .power-group { margin-top: 6px; }
+.power-group-head {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 8px;
+  font-size: 11px;
+  color: var(--text-3);
+}
+.power-group-head > span:nth-child(2) { flex: 1; }
+.power-group-count { font-variant-numeric: tabular-nums; }
 .power-row {
   display: flex;
   align-items: center;
@@ -2115,10 +2178,42 @@ a { color: var(--accent); }
   --mn-alloy: #b9a7ff;
 }
 
+.kb-mark-sv {
+  background: linear-gradient(135deg, rgba(77, 182, 168, 0.22), rgba(224, 163, 62, 0.16));
+  color: var(--teal);
+}
+
 .kb-mark-min {
   background: linear-gradient(135deg, rgba(232, 194, 90, 0.22), rgba(70, 183, 159, 0.18));
   color: var(--mn-gold);
 }
+
+/* ---------- 文化经商：天平印章 + 币制/价差/路线对照卡 ---------- */
+.kb-mark-cul {
+  background: linear-gradient(135deg, rgba(224, 163, 62, 0.22), rgba(77, 182, 168, 0.16));
+  color: var(--accent);
+}
+.cul-hero-mark {
+  background: linear-gradient(135deg, rgba(224, 163, 62, 0.2), rgba(77, 182, 168, 0.14));
+  color: var(--accent);
+}
+.cul-record { display: flex; flex-direction: column; gap: 8px; }
+.cul-record-head { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.cul-record-head b { font-size: 15px; font-weight: 500; }
+.cul-kv { display: grid; gap: 4px; margin: 0; }
+.cul-kv > div { display: grid; grid-template-columns: 84px 1fr; gap: 8px; align-items: start; }
+.cul-kv dt { font-size: 11px; color: var(--text-3); }
+.cul-kv dd { margin: 0; font-size: 12.5px; line-height: 1.6; color: var(--text-2); }
+.cul-note { margin: 0; font-size: 12.5px; line-height: 1.65; color: var(--text-2); }
+.cul-route-line { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: 12.5px; }
+.cul-place {
+  padding: 2px 8px;
+  border-radius: var(--pill);
+  background: var(--card-2);
+  color: var(--text);
+  font-size: 12px;
+}
+.cul-arrow { color: var(--text-3); }
 .mn-hero-mark {
   background: linear-gradient(135deg, rgba(232, 194, 90, 0.2), rgba(70, 183, 159, 0.16));
   color: var(--mn-gold);
@@ -2497,3 +2592,17 @@ a { color: var(--accent); }
 }
 .tech-node-list li { font-size: 13px; line-height: 1.65; color: var(--text-2); }
 .tech-node-danger li::marker { color: var(--red); }
+
+/* 时间轴区间匹配方式（v1.1.0）：与双滑块同处一块，说明紧跟按钮 */
+.range-mode {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.range-mode .chip-btn { height: 28px; font-size: 11px; }
+.range-hint { flex: 1 1 100%; line-height: 1.5; }
+
+/* 政权档案「据地」行（v1.1.0）：与疆域图的政权分区同源 */
+.held-row { display: block; line-height: 1.6; }
+.held-row + .held-row { margin-top: 2px; }

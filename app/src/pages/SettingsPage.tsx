@@ -1,22 +1,21 @@
 import { useEffect, useRef } from 'react'
 import { THEMES, useTheme } from '../theme'
-import { builtAt, dynasties, eras, mapRegions, medicalGuides, mineralCategories, mineralSites, seedVersion, survivalCategories, survivalGuides, techCatalogMeta } from '../data/access'
-import { IconBattery, IconRoadmap } from '../components/Layout'
+import { builtAt, cultureCategories, cultureGuides, cultureMoney, culturePrices, cultureRoutes, dynasties, eras, mapRegions, medicalGuides, mineralCategories, mineralSites, polities, seedVersion, survivalCategories, survivalGuides, techCatalogMeta, timelineMeta } from '../data/access'
+import { IconBattery, IconChevR, IconRoadmap } from '../components/Layout'
 import { prefersReducedMotion } from '../motion'
 
 const ROADMAP = [
-  { name: 'M1 求生指南', plan: `${survivalGuides.length} 篇 / ${survivalCategories.length} 类：取火 / 净水 / 寻向 / 天气预警 / 采集 / 急救 / 极端环境 / 手机供电`, phase: '已上线' },
-  { name: 'M1 生存基座', plan: '电力自持 / 语言速成 / 身份伪装', phase: 'P1' },
-  { name: 'M2 历史时间线', plan: `中国 ${dynasties.length} 政权已上线；其他大洲筹备中`, phase: '已上线' },
+  { name: 'M1 生存基座', plan: `${survivalGuides.length} 篇 / ${survivalCategories.length} 类：A 活过 72 小时（取火 / 净水 / 寻向 / 天气 / 采集 / 急救 / 极端环境）+ B 电与器（手机供电）；C 落地立足（语言 / 身份伪装 / 应急预案）、D 第一年路线图、E 换算工具规划中`, phase: '部分上线' },
+  { name: 'M2 历史时间线', plan: `${polities.length} 个政权 / ${timelineMeta.counts.monarchs} 位君主（中国 ${dynasties.length} 个 + 六大洲）`, phase: '已上线' },
   { name: 'M3+M5 科技总目录', plan: `${techCatalogMeta.total} 项：${techCatalogMeta.entries} 篇八节详解 + ${techCatalogMeta.nodes} 个科技节点；10 大门类，按制造难度排序并标注可行性，芯片等现代技术明确为「仅参考」`, phase: '已上线' },
   { name: 'M4 疾病医学', plan: `${medicalGuides.length} 篇已上线：急救 / 感染 / 瘟疫 / 妇幼营养 / 公共卫生 / 草药 / 行医伦理`, phase: '已上线' },
   { name: 'M6 矿藏图鉴', plan: `${mineralSites.length} 处矿点 / ${mineralCategories.length} 类：可旋转卫星风地球仪、分类标记、古今地名对照、开采方法与找矿安全；矿区尺度约 1:100 万`, phase: '已上线' },
-  { name: 'M7 文化经商', plan: '礼仪禁忌 / 货币 / 套利', phase: 'P3' },
-  { name: 'M8 出发准备', plan: '装备清单 / 应急预案', phase: 'P3' },
+  { name: 'M7 文化经商', plan: `${cultureGuides.length} 篇 / ${cultureCategories.length} 门类：礼仪禁忌 / 宗教风险 / 货币金融 / 贸易路线 / 商品套利 / 经商模式 / 政治站队；附 ${cultureMoney.length} 条币制、${culturePrices.length} 类跨时空价差、${cultureRoutes.length} 条贸易路线`, phase: '已上线' },
 ]
 
-export function SettingsPage({ roadmapSignal }: { roadmapSignal: number }) {
-  const { theme, setTheme, battery, setBattery } = useTheme()
+export function SettingsPage({ roadmapSignal, onOpenTheme }: { roadmapSignal: number; onOpenTheme: () => void }) {
+  const { theme, battery, setBattery } = useTheme()
+  const themeName = THEMES.find((t) => t.id === theme)?.name ?? '暗色省电'
   const roadmapRef = useRef<HTMLDivElement>(null)
 
   /* 首页「规划中入口条」跳入：滚动到路线图区块并高亮 */
@@ -31,24 +30,17 @@ export function SettingsPage({ roadmapSignal }: { roadmapSignal: number }) {
   return (
     <>
       <div className="section-title">外观主题</div>
-      <div className="theme-cards">
-        {THEMES.map((t) => (
-          <button
-            key={t.id}
-            className={`theme-card${theme === t.id ? ' selected' : ''}`}
-            aria-pressed={theme === t.id}
-            onClick={() => setTheme(t.id)}
-          >
-            <span className="theme-dot" style={{ background: t.swatch }} />
-            <span style={{ flex: 1 }}>
-              <span className="theme-name">{t.name}</span>
-              <br />
-              <span className="theme-desc">{t.desc}</span>
-            </span>
-            {theme === t.id && <span className="chip chip-accent">使用中</span>}
-          </button>
-        ))}
-      </div>
+      <button className="setting-row theme-entry" onClick={onOpenTheme}>
+        <span style={{ flex: 1 }}>
+          <span className="setting-label">主题与阅读观感</span>
+          <span className="setting-desc">当前：{themeName}{battery ? '（省电模式强制暗色）' : ''}</span>
+        </span>
+        <span className="theme-entry-swatch" style={{ background: THEMES.find((t) => t.id === theme)?.swatch }} aria-hidden="true" />
+        <IconChevR />
+      </button>
+      <p className="map-note mt8" style={{ margin: '8px 0 0' }}>
+        三套主题（暗色省电 / 复古纸质 / 现代极简）在独立页面里选择，切换立即生效。
+      </p>
 
       <div className="section-title">省电</div>
       <div className="setting-row">
@@ -78,15 +70,15 @@ export function SettingsPage({ roadmapSignal }: { roadmapSignal: number }) {
         <div className="event-item wider-year">
           <div className="event-year">内容统计</div>
           <div style={{ fontSize: 12 }}>
-            求生 {survivalGuides.length} 篇 · 科技 {techCatalogMeta.total} 项（详解 {techCatalogMeta.entries}）· 医学 {medicalGuides.length} 篇 · 矿藏 {mineralSites.length} 处 · 政权 {dynasties.length} 个 · 时代 {eras.length} 期 · 地图区域 {mapRegions.length} 块
+            生存 {survivalGuides.length} 篇 · 科技 {techCatalogMeta.total} 项（详解 {techCatalogMeta.entries}）· 医学 {medicalGuides.length} 篇 · 矿藏 {mineralSites.length} 处 · 文化经商 {cultureGuides.length} 篇 · 政权 {dynasties.length} 个 · 时代 {eras.length} 期 · 地图区域 {mapRegions.length} 块
           </div>
         </div>
       </div>
 
       <div className="section-title" id="roadmap-section" ref={roadmapRef}>路线图</div>
       <div className="card">
-        <p className="setting-desc" style={{ marginBottom: 8 }}>
-          <IconRoadmap /> 规划中的模块上线后，会自动出现在首页与搜索中。
+        <p className="setting-desc roadmap-note" style={{ marginBottom: 8 }}>
+          <IconRoadmap /> 路线图按模块列出；已上线模块在首页与搜索里可直接进入。
         </p>
         {ROADMAP.map((r) => (
           <div className="event-item" key={r.name} style={{ gridTemplateColumns: '110px 1fr' }}>

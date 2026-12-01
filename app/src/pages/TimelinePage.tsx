@@ -2,11 +2,13 @@ import { useMemo, useState } from 'react'
 import {
   continentName,
   continents,
+  eraHolderGroups,
   fmtRange,
   fmtYear,
   findEraByYear,
   getEra,
   getPolity,
+  mapRegions,
   polities,
   polityTypeName,
   regionName,
@@ -94,30 +96,45 @@ export function TimelinePage({
   const activeContinent = continents.find((c) => c.id === filter.continent)
   const regionOptions = activeContinent?.regions ?? []
 
-  const visible = useMemo(() => {
+  /** 选了单一年份（起止同值）时按「该年存续」匹配，否则完全包含会必然为空 */
+  const isPoint = filter.from === filter.to
+  const mode: 'contain' | 'overlap' = isPoint ? 'overlap' : filter.match
+
+  const { visible, crossing } = useMemo(() => {
     const q = filter.q.trim().toLowerCase()
-    return polities.filter((p) => {
-      if (filter.continent !== 'all' && p.continent !== filter.continent) return false
-      if (filter.region !== 'all' && p.region !== filter.region) return false
-      /* 与所选年代区间有交集即保留（政权存续跨越区间边界也算） */
-      if (p.end < filter.from || p.start > filter.to) return false
-      if (!q) return true
-      const haystack = [
-        p.name,
-        p.fullName ?? '',
-        p.nameEn ?? '',
-        (p.aliases ?? []).join(' '),
-        p.capital,
-        p.founder,
-        p.royal ?? '',
-        p.summary,
-        ...p.monarchs.map((m) => `${m.title ?? ''} ${m.name} ${(m.eraNames ?? []).map((e) => e.name).join(' ')}`),
-      ]
-        .join(' ')
-        .toLowerCase()
-      return haystack.includes(q)
-    })
-  }, [filter])
+    const kept: Dynasty[] = []
+    /** 存续期跨越区间边界、因此被「完全落在区间内」排除的政权数 */
+    let crossed = 0
+    for (const p of polities) {
+      if (filter.continent !== 'all' && p.continent !== filter.continent) continue
+      if (filter.region !== 'all' && p.region !== filter.region) continue
+      const intersects = p.end >= filter.from && p.start <= filter.to
+      const contained = p.start >= filter.from && p.end <= filter.to
+      /* v1.1.0：默认要求起止时间都落在所选区间内；跨界的政权单独计数提示 */
+      if (mode === 'contain' ? !contained : !intersects) {
+        if (contained || intersects) crossed += 1
+        continue
+      }
+      if (q) {
+        const haystack = [
+          p.name,
+          p.fullName ?? '',
+          p.nameEn ?? '',
+          (p.aliases ?? []).join(' '),
+          p.capital,
+          p.founder,
+          p.royal ?? '',
+          p.summary,
+          ...p.monarchs.map((m) => `${m.title ?? ''} ${m.name} ${(m.eraNames ?? []).map((e) => e.name).join(' ')}`),
+        ]
+          .join(' ')
+          .toLowerCase()
+        if (!haystack.includes(q)) continue
+      }
+      kept.push(p)
+    }
+    return { visible: kept, crossing: crossed }
+  }, [filter, mode])
 
   /** 按「大洲 → 子区域」分组；选中大洲时按子区域分组，否则按大洲分组 */
   const groupMap = new Map<string, { key: string; label: string; items: Dynasty[] }>()
@@ -136,7 +153,8 @@ export function TimelinePage({
     filter.region !== 'all' ||
     filter.q.trim() !== '' ||
     filter.from !== timelineMeta.range.start ||
-    filter.to !== timelineMeta.range.end
+    filter.to !== timelineMeta.range.end ||
+    filter.match !== 'contain'
   const clear = () =>
     onFilterChange({
       continent: 'all',
@@ -144,6 +162,7 @@ export function TimelinePage({
       q: '',
       from: timelineMeta.range.start,
       to: timelineMeta.range.end,
+      match: 'contain',
     })
 
   return (
@@ -220,6 +239,30 @@ export function TimelinePage({
           onChange={(from, to) => onFilterChange({ ...filter, from, to })}
         />
 
+        <div className="range-mode" role="group" aria-label="时间区间匹配方式">
+          <button
+            className="chip chip-btn"
+            aria-pressed={mode === 'contain'}
+            onClick={() => onFilterChange({ ...filter, match: 'contain' })}
+          >
+            完全落在区间内
+          </button>
+          <button
+            className="chip chip-btn"
+            aria-pressed={mode === 'overlap'}
+            onClick={() => onFilterChange({ ...filter, match: 'overlap' })}
+          >
+            与区间有交集
+          </button>
+          <span className="tiny muted range-hint">
+            {isPoint
+              ? `区间已收窄为单一年份 ${fmtYear(filter.from)}，显示该年存续的政权`
+              : mode === 'contain'
+                ? `只显示起止都落在 ${fmtRange(filter.from, filter.to)} 内的政权${crossing > 0 ? `，另有 ${crossing} 个跨越边界未列出` : ''}`
+                : '显示与区间有交集的政权（含跨越边界者）'}
+          </span>
+        </div>
+
         <div className="filter-chips" role="group" aria-label="年代快捷筛选">
           {PERIOD_PRESETS.map((p) => (
             <button
@@ -245,7 +288,8 @@ export function TimelinePage({
 
         <div className="count-row">
           <span>
-            {timelineMeta.counts.polities} 个政权{filtering ? ` · 筛选后 ${visible.length} 个` : ''}
+            {timelineMeta.counts.polities} 个政权
+            {filtering ? ` · 筛选后 ${visible.length} 个${mode === 'contain' && !isPoint ? '（区间内完整存续）' : ''}` : ''}
           </span>
           {filtering && (
             <button className="link-btn" onClick={clear}>
@@ -291,7 +335,16 @@ export function TimelinePage({
 
       {visible.length === 0 && (
         <div className="empty">
-          <span>没有匹配的政权</span>
+          <span>
+            {mode === 'contain'
+              ? '所选区间内没有完整存续的政权'
+              : '没有匹配的政权'}
+          </span>
+          {mode === 'contain' && !isPoint && (
+            <button className="btn btn-ghost mt8" onClick={() => onFilterChange({ ...filter, match: 'overlap' })}>
+              改为「与区间有交集」再看看
+            </button>
+          )}
           <button className="btn btn-ghost" onClick={clear}>
             清除筛选
           </button>
@@ -416,6 +469,20 @@ export function DynastyDetail({
   const hasSubPolities = monarchGroups.some(([k]) => k !== '')
   /** 同期疆域：仅中国政权有对应时代；世界政权隐藏该入口 */
   const targetEra = d.scope === 'china' ? getEra(d.id) ?? findEraByYear(d.start) : null
+  /** 该政权在同期疆域图里实际据有的区域（按政权分组，与地图上的颜色一一对应） */
+  const heldGroups = targetEra
+    ? eraHolderGroups(targetEra).map((g) => ({
+        name: g.name,
+        regions: g.regionIds.map((id) => mapRegions.find((r) => r.id === id)?.name.replace('（华北）', '') ?? id),
+      }))
+    : []
+  /** 本朝设在边地的都护府 / 羁縻机构（属于本朝，不是并立政权） */
+  const officeList = targetEra
+    ? Object.entries(targetEra.offices ?? {}).map(([regionId, name]) => ({
+        name,
+        region: mapRegions.find((r) => r.id === regionId)?.name.replace('（华北）', '') ?? regionId,
+      }))
+    : []
 
   return (
     <div className="detail-cols">
@@ -541,6 +608,28 @@ export function DynastyDetail({
                 <div className="event-year">君主数</div>
                 <div>{d.monarchs.length} 位</div>
               </div>
+              {heldGroups.length > 0 && targetEra && (
+                <div className="event-item wide-year">
+                  <div className="event-year">据地</div>
+                  <div>
+                    {heldGroups.map((g) => (
+                      <div key={g.name} className="held-row">
+                        <strong>{g.name}</strong>
+                        <span className="muted">：{g.regions.join('、')}</span>
+                      </div>
+                    ))}
+                    {officeList.length > 0 && (
+                      <div className="held-row">
+                        <strong>羁縻机构</strong>
+                        <span className="muted">
+                          ：{officeList.map((o) => `${o.name}（${o.region}）`).join('、')}
+                        </span>
+                      </div>
+                    )}
+                    <span className="tiny muted">按「{targetEra.name}」疆域时代的区域归属整理</span>
+                  </div>
+                </div>
+              )}
               {d.sources && d.sources.length > 0 && (
                 <div className="event-item wide-year">
                   <div className="event-year">来源</div>

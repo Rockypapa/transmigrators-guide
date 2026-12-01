@@ -1,0 +1,30 @@
+{
+  "id": "minie-ball",
+  "order": 80,
+  "title": "米涅弹 · 中空锥底与膛线",
+  "scale": "单位 mm · 剖面示意，弹径略小于膛径",
+  "intro": "米涅弹的锥形中空底部在火药燃气压力下膨胀，裙部挤进膛线，使前装线膛枪也能快速装填。弹径略小于膛径，装填时不用硬砸；发射时靠燃气把裙部撑开密封。",
+  "view": "0 0 760 420",
+  "body": "<rect class='td-p td-paper-fill' x='196' y='60' width='54' height='300'/><rect class='td-p td-paper-fill' x='510' y='60' width='54' height='300'/><path class='td-p td-soft' d='M250 120 L250 160 L268 160 L268 120 Z'/><path class='td-p td-soft' d='M250 200 L250 240 L268 240 L268 200 Z'/><path class='td-p td-soft' d='M250 280 L250 320 L268 320 L268 280 Z'/><path class='td-p td-soft' d='M492 120 L492 160 L510 160 L510 120 Z'/><path class='td-p td-soft' d='M492 200 L492 240 L510 240 L510 200 Z'/><path class='td-p td-soft' d='M492 280 L492 320 L510 320 L510 280 Z'/><path class='td-p td-paper-fill' d='M342 300 L342 182 C342 142 360 116 380 104 C400 116 418 142 418 182 L418 300 L404 318 L380 296 L356 318 Z'/><path class='td-p td-paper-fill' d='M356 300 C364 286 372 280 380 278 C388 280 396 286 404 300 L404 288 C396 278 388 274 380 274 C372 274 364 278 356 288 Z'/><path class='td-t' d='M356 300 L380 330 L404 300'/><rect class='td-p td-soft' x='342' y='208' width='76' height='12'/><rect class='td-p td-soft' x='342' y='236' width='76' height='12'/><path class='td-w' d='M380 360 L380 340'/><path class='td-w' d='M366 360 L366 344'/><path class='td-w' d='M394 360 L394 344'/><path class='td-w' d='M352 360 L352 348'/><path class='td-w' d='M408 360 L408 348'/><line class='td-dim' x1='342' y1='92' x2='418' y2='92'/><text class='td-txt td-txt-s' x='380' y='82' text-anchor='middle'>弹径 14–18 mm</text><line class='td-dim' x1='490' y1='250' x2='510' y2='250'/><text class='td-txt td-txt-s' x='520' y='240'>膛线深 0.2–0.4</text>",
+  "callouts": [
+    { "no": 1, "x": 380, "y": 120, "tx": 470, "ty": 82 },
+    { "no": 2, "x": 380, "y": 310, "tx": 470, "ty": 340 },
+    { "no": 3, "x": 356, "y": 300, "tx": 300, "ty": 360 },
+    { "no": 4, "x": 380, "y": 214, "tx": 300, "ty": 200 },
+    { "no": 5, "x": 250, "y": 220, "tx": 160, "ty": 220 },
+    { "no": 6, "x": 380, "y": 352, "tx": 300, "ty": 390 }
+  ],
+  "parts": [
+    { "no": 1, "name": "弹头", "spec": "铅铸，锥形或圆头，长度约为弹径的 1.5–2 倍" },
+    { "no": 2, "name": "中空锥底", "spec": "底部锥形空腔，燃气进入后把裙部撑开" },
+    { "no": 3, "name": "裙部", "spec": "薄壁 1–2 mm，受压后挤入膛线，密封并带动旋转" },
+    { "no": 4, "name": "润滑槽", "spec": "1–3 道环槽，涂脂减少挂铅与积碳" },
+    { "no": 5, "name": "膛线", "spec": "阳线与阴线交替，弹径略小于阴线，装填顺畅" },
+    { "no": 6, "name": "火药燃气", "spec": "发射药燃烧产生高压，推动弹丸并撑开裙部" }
+  ],
+  "notes": [
+    "弹径要略小于膛径，能自由落到底；靠燃气膨胀密封，不能硬砸。",
+    "铸弹模要留排气孔，缩孔会让弹丸重心偏移。",
+    "熔铅与修边要通风，铅尘与铅烟有毒。"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "stone-bridge",
+  "order": 65,
+  "title": "石拱桥 · 拱券与桥台",
+  "scale": "单位 cm · 侧视示意，半圆拱",
+  "intro": "石拱把桥面荷载传给拱券，再沿拱轴压到两岸桥台。拱石要错缝、砂浆饱满，合龙必须对称加载；施工时先用木拱架托住拱石，合龙后拆架。拱脚一旦外移，整座桥就会失去稳定。",
+  "view": "0 0 760 420",
+  "body": "<line class='td-gnd' x1='40' y1='376' x2='720' y2='376'/><path class='td-w' d='M60 352 C130 342 200 362 270 352 C340 342 410 362 480 352 C550 342 620 362 690 352'/><rect class='td-p td-paper-fill' x='90' y='300' width='140' height='60'/><rect class='td-p td-paper-fill' x='530' y='300' width='140' height='60'/><path class='td-p td-paper-fill' d='M230 300 A 150 150 0 0 1 530 300 L 530 138 L 230 138 Z'/><path class='td-p td-paper-fill' d='M230 300 A 150 150 0 0 1 530 300 L500 300 A 120 120 0 0 0 260 300 Z'/><line class='td-t' x1='380' y1='180' x2='380' y2='150'/><line class='td-t' x1='276' y1='240' x2='250' y2='225'/><line class='td-t' x1='484' y1='240' x2='510' y2='225'/><line class='td-t' x1='260' y1='300' x2='230' y2='300'/><line class='td-t' x1='500' y1='300' x2='530' y2='300'/><rect class='td-p td-paper-fill' x='150' y='120' width='460' height='18'/><line class='td-p' x1='150' y1='95' x2='610' y2='95'/><line class='td-p' x1='180' y1='95' x2='180' y2='120'/><line class='td-p' x1='260' y1='95' x2='260' y2='120'/><line class='td-p' x1='340' y1='95' x2='340' y2='120'/><line class='td-p' x1='420' y1='95' x2='420' y2='120'/><line class='td-p' x1='500' y1='95' x2='500' y2='120'/><line class='td-p' x1='580' y1='95' x2='580' y2='120'/><path class='td-hid' d='M270 300 A 110 110 0 0 1 490 300'/><line class='td-dim' x1='230' y1='322' x2='530' y2='322' marker-start='url(#__A__)' marker-end='url(#__A__)'/><text class='td-txt td-txt-s' x='380' y='316' text-anchor='middle'>拱跨 10–40 m</text><line class='td-dim' x1='690' y1='150' x2='690' y2='300'/><line class='td-dim' x1='670' y1='300' x2='690' y2='300'/><line class='td-dim' x1='670' y1='150' x2='690' y2='150'/><text class='td-txt td-txt-s' x='700' y='230'>矢高</text>",
+  "callouts": [
+    { "no": 1, "x": 380, "y": 150, "tx": 460, "ty": 106 },
+    { "no": 2, "x": 300, "y": 238, "tx": 214, "ty": 170 },
+    { "no": 3, "x": 150, "y": 330, "tx": 74, "ty": 330 },
+    { "no": 4, "x": 240, "y": 129, "tx": 240, "ty": 68 },
+    { "no": 5, "x": 500, "y": 107, "tx": 548, "ty": 64 },
+    { "no": 6, "x": 380, "y": 275, "tx": 560, "ty": 262 }
+  ],
+  "parts": [
+    { "no": 1, "name": "拱券", "spec": "半圆或圆弧拱，拱石沿拱轴排列，把荷载转为压力" },
+    { "no": 2, "name": "拱石", "spec": "块石错缝砌筑，砂浆饱满；合龙石在拱顶居中" },
+    { "no": 3, "name": "桥台", "spec": "两岸石砌基础，承受拱脚水平推力，必须坐落在硬土或岩层上" },
+    { "no": 4, "name": "桥面", "spec": "石板或夯土面层，横坡排水，两侧做沿石" },
+    { "no": 5, "name": "栏杆", "spec": "望柱加栏板，高度 80–100 cm，兼作桥面边缘压重" },
+    { "no": 6, "name": "拱架", "spec": "木拱架或土牛拱胎，施工时托住拱石，合龙后拆除" }
+  ],
+  "notes": [
+    "拱架要按拱线放样，拆架前必须等砂浆达到强度。",
+    "合龙从拱脚向拱顶对称砌筑，单侧加载会让拱架偏斜。",
+    "拱脚外移、桥台沉降是石拱桥最常见的破坏，排水与地基比石材更重要。"
+  ]
+}

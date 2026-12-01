@@ -1,0 +1,30 @@
+{
+  "id": "bastion",
+  "order": 68,
+  "title": "棱堡 · 星形要塞平面",
+  "scale": "平面示意 · 非等比，虚线为壕沟",
+  "intro": "棱堡把低厚城墙折成多边形，每个角做成突出的棱堡，相邻棱堡的炮火能扫过墙脚，消除死角。夯土墙吃弹不碎，壕沟阻止云梯与挖掘；代价是工期长、占地大、需要大量人力。",
+  "view": "0 0 760 420",
+  "body": "<path class='td-p td-soft' d='M210 190 L300 128 L460 128 L550 190 L600 272 L550 354 L460 400 L300 400 L210 354 L160 272 Z'/><path class='td-p' d='M240 208 L320 154 L440 154 L520 208 L562 276 L520 344 L440 380 L320 380 L240 344 L198 276 Z'/><path class='td-hid' d='M180 170 L290 104 L470 104 L580 170 L636 270 L580 370 L470 418 L290 418 L180 370 L124 270 Z'/><rect class='td-p td-paper-fill' x='300' y='236' width='160' height='86' rx='4'/><path class='td-p' d='M300 322 L380 380 L380 322 Z'/><path class='td-p' d='M460 322 L380 380 L460 380 Z'/><line class='td-t' x1='240' y1='208' x2='320' y2='154'/><line class='td-t' x1='440' y1='154' x2='520' y2='208'/><line class='td-t' x1='520' y1='344' x2='462' y2='378'/><line class='td-t' x1='298' y1='378' x2='240' y2='344'/><circle class='td-p td-paper-fill' cx='238' cy='204' r='10'/><circle class='td-p td-paper-fill' cx='522' cy='204' r='10'/><circle class='td-p td-paper-fill' cx='522' cy='348' r='10'/><circle class='td-p td-paper-fill' cx='238' cy='348' r='10'/><path class='td-w' d='M238 204 L330 210'/><path class='td-w' d='M238 204 L250 300'/><path class='td-w' d='M522 204 L430 210'/><path class='td-w' d='M522 204 L510 300'/><path class='td-w' d='M238 348 L330 342'/><path class='td-w' d='M522 348 L430 342'/><path class='td-p' d='M360 236 L400 236 L400 250 L360 250 Z'/><text class='td-txt td-txt-s' x='380' y='218' text-anchor='middle'>中央堡</text><text class='td-txt td-txt-s' x='380' y='342' text-anchor='middle'>入口</text>",
+  "callouts": [
+    { "no": 1, "x": 300, "y": 128, "tx": 306, "ty": 82 },
+    { "no": 2, "x": 280, "y": 182, "tx": 190, "ty": 158 },
+    { "no": 3, "x": 150, "y": 270, "tx": 88, "ty": 230 },
+    { "no": 4, "x": 522, "y": 204, "tx": 610, "ty": 180 },
+    { "no": 5, "x": 300, "y": 240, "tx": 300, "ty": 298 },
+    { "no": 6, "x": 380, "y": 380, "tx": 560, "ty": 396 }
+  ],
+  "parts": [
+    { "no": 1, "name": "棱堡", "spec": "突出的多边形炮台，相邻棱堡可交叉射击墙脚" },
+    { "no": 2, "name": "城墙", "spec": "低而厚的夯土或砖石墙，厚 3–8 m，能吸收炮弹冲击" },
+    { "no": 3, "name": "壕沟", "spec": "宽 15–30 m 的干壕或水壕，阻止云梯、挖掘与冲锋" },
+    { "no": 4, "name": "炮位", "spec": "棱堡顶部的火炮平台，可布置多层火力" },
+    { "no": 5, "name": "交叉火力", "spec": "相邻棱堡的火炮覆盖同一段墙脚，形成无死角杀伤区" },
+    { "no": 6, "name": "入口", "spec": "通常开在棱堡侧翼，设吊桥、闸门与瓮城，避免直射" }
+  ],
+  "notes": [
+    "棱堡的角度与间距要按火炮射程设计，不是随便画星形。",
+    "夯土墙外可包砖或加草皮，防雨水冲刷；墙脚最容易被炮火掏空。",
+    "全尺寸棱堡是国家级工程，个人只能做设计或小段施工，不能凭图硬建。"
+  ]
+}
