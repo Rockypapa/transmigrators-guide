@@ -43,7 +43,7 @@ const MODULES: { id: string; name: string; desc: string; live: boolean; board?: 
   { id: 'survival', name: '生存基座', desc: `${SURVIVAL_CAT_TOTAL} 类 · ${SURVIVAL_TOTAL} 篇 · 取火/净水/寻向/供电/求救`, live: true, board: 'survival' },
   { id: 'golden', name: '科技板块', desc: `${TECH_DOMAIN_TOTAL} 大门类 · ${GOLDEN_TOTAL} 项（详解 ${techCatalogMeta.entries}）· 图谱 ${KG_NODE_TOTAL} 节点`, live: true, board: 'tech' },
   { id: 'medical', name: '疾病医学', desc: `${MEDICAL_CAT_TOTAL} 门类 · ${MEDICAL_TOTAL} 篇 · 急救/瘟疫/草药`, live: true, board: 'medical' },
-  { id: 'mines', name: '矿藏图鉴', desc: `${MINERAL_CAT_TOTAL} 类 · ${MINERAL_TOTAL} 处矿点 · 卫星地球仪 / 古今地名`, live: true, board: 'mineral' },
+  { id: 'mines', name: '矿藏图鉴', desc: `${MINERAL_CAT_TOTAL} 类 · ${MINERAL_TOTAL} 处矿点 · 矢量地球仪 / 古今地名`, live: true, board: 'mineral' },
   { id: 'culture', name: '文化经商', desc: `${CULTURE_CAT_TOTAL} 门类 · ${CULTURE_TOTAL} 篇 · 礼仪/货币/路线/套利`, live: true, board: 'culture' },
 ]
 const PLANNED_MODULES = MODULES.filter((m) => !m.live)

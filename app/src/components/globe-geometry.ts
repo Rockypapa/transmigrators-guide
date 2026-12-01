@@ -440,6 +440,37 @@ function hiddenSweep(a0: number, a1: number, tail: Ring, view: FillView): number
   return sum
 }
 
+/** 球缘上屏幕角 a 对应的经纬度（精确地平圈，避免用略靠内的点近似） */
+function horizonLonLat(a: number, view: FillView): [number, number] {
+  const p0 = rad(view.lat0)
+  const sinP0 = Math.sin(p0)
+  const cosP0 = Math.cos(p0)
+  const lat = deg(Math.asin(Math.max(-1, Math.min(1, -cosP0 * Math.sin(a)))))
+  const lon = wrapLon(view.lon0 + deg(Math.atan2(Math.cos(a), sinP0 * Math.sin(a))))
+  return [lon, lat]
+}
+
+/**
+ * 球缘补弧是否整体落在环内。
+ *
+ * 可见区域 = 圆盘 ∩ 多边形，其圆盘边界段必然位于多边形内部；
+ * 因此两条候选弧中只有一条会整体落在环内。这个判据是全局的，
+ * 不依赖隐藏尾巴的投影方向——欧亚大陆在太平洋视角下恰好会让
+ * hiddenSweep 失效（尾巴接近对跖点），旧代码会把整片太平洋填成陆地。
+ *
+ * 两者相切时两条弧都可能只部分在环内，此时返回 false，
+ * 由 hiddenSweep 与短弧作为兜底。
+ */
+function arcInside(ring: Ring, box: Box, view: FillView, a0: number, d: number): boolean {
+  const N = 6
+  for (let k = 1; k <= N; k++) {
+    const a = a0 + (d * k) / (N + 1)
+    const [lon, lat] = horizonLonLat(a, view)
+    if (!ringContains(lon, lat, ring, box)) return false
+  }
+  return true
+}
+
 /**
  * 构造一个已预处理子环在球面模式下的填充路径。
  *
@@ -478,8 +509,16 @@ export function fillPath(ring: Ring, box: Box, view: FillView): FillPath {
     const a1 = Math.atan2(chainPts[j][1] - view.cy, chainPts[j][0] - view.cx)
     const dPos = ((a1 - a0) % TAU + TAU) % TAU
     const dNeg = dPos - TAU
-    const sweep = hiddenSweep(a0, a1, useTails[i] ?? [], view)
-    const d = sweep === null ? (Math.abs(dPos) <= Math.abs(dNeg) ? dPos : dNeg) : sweep >= 0 ? dPos : dNeg
+    /* 优先用「补弧整体在环内」判定方向；相切时退回隐藏尾巴/短弧 */
+    const posInside = arcInside(ring, box, view, a0, dPos)
+    const negInside = arcInside(ring, box, view, a0, dNeg)
+    let d: number
+    if (posInside !== negInside) {
+      d = posInside ? dPos : dNeg
+    } else {
+      const sweep = hiddenSweep(a0, a1, useTails[i] ?? [], view)
+      d = sweep === null ? (Math.abs(dPos) <= Math.abs(dNeg) ? dPos : dNeg) : sweep >= 0 ? dPos : dNeg
+    }
     pts.push(...arcPoints(a0, d, view.cx, view.cy, view.R))
   }
   return { disc: false, pts }

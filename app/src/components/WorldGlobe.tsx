@@ -3,19 +3,12 @@ import type { PointerEvent as ReactPointerEvent } from 'react'
 import { globalControlLabels, polygonCentroid, worldLand } from '../data/access'
 import type { GlobalPeriod, GlobalPower } from '../data/access'
 import { useTheme } from '../theme'
-import {
-  TAU,
-  clipChains,
-  deg,
-  fillPath,
-  makeVisibility,
-  pointInPolygon,
-  prepareRing,
-  rad,
-  unwrapRing,
-  wrapLon,
-} from './globe-geometry'
-import type { Chain, FillView, PreparedRing, Ring } from './globe-geometry'
+import { TAU, deg, makeVisibility, pointInPolygon, rad, unwrapRing, wrapLon } from './globe-geometry'
+import type { PreparedRing } from './globe-geometry'
+import { fillPrepared, prep, strokeChain, strokePrepared } from './globe-render'
+import type { GlobePoint } from './globe-render'
+import { readMapColors } from './map-colors'
+import type { MapColors } from './map-colors'
 
 /* ================= 投影数学 ================= */
 
@@ -25,15 +18,6 @@ const clamp = (v: number, a: number, b: number) => Math.min(b, Math.max(a, v))
 function globeRadius(w: number, h: number, zoom: number): number {
   const base = Math.min(w, h) / 2
   return base * 0.94 * (1 + (Math.min(zoom, FLAT_AT) - 1) * 0.26)
-}
-
-interface GlobePoint {
-  x: number
-  y: number
-  /** 球面模式下是否位于可见半球 */
-  visible: boolean
-  /** 朝向观察者的程度（1=正对，0=球缘，<0=背面） */
-  depth: number
 }
 
 interface ViewState {
@@ -49,61 +33,6 @@ const ZOOM_MAX = 8
 const FLAT_AT = 2.2
 /** 默认/重置视角：东亚居中，第一次打开就能看见中国 */
 const HOME: ViewState = { lon: 104, lat: 26, zoom: 1 }
-
-/* ================= 颜色（跟随主题的 CSS 变量） ================= */
-
-interface MapColors {
-  sea: string
-  grid: string
-  gridStrong: string
-  land: string
-  landStroke: string
-  core: string
-  vassal: string
-  sphere: string
-  contested: string
-  none: string
-  label: string
-  halo: string
-  accent: string
-  red: string
-  text3: string
-  /* 球体 */
-  space1: string
-  space2: string
-  oceanHi: string
-  oceanLo: string
-  rim: string
-  star: string
-  sheen: string
-  vignette: string
-}
-
-const FALLBACK: MapColors = {
-  sea: '#131a26',
-  grid: 'rgba(255,255,255,.07)',
-  gridStrong: 'rgba(255,255,255,.16)',
-  land: '#2b3242',
-  landStroke: 'rgba(255,255,255,.22)',
-  core: 'rgba(224,163,62,.82)',
-  vassal: 'rgba(224,163,62,.38)',
-  sphere: 'rgba(224,163,62,.12)',
-  contested: 'rgba(217,97,75,.55)',
-  none: 'rgba(255,255,255,.03)',
-  label: '#e6e4df',
-  halo: 'rgba(0,0,0,.65)',
-  accent: '#e0a33e',
-  red: '#d9614b',
-  text3: '#8a877f',
-  space1: '#0a0f18',
-  space2: '#03050a',
-  oceanHi: '#1d2b41',
-  oceanLo: '#0b1017',
-  rim: 'rgba(126,170,255,.42)',
-  star: 'rgba(255,255,255,.65)',
-  sheen: 'rgba(255,255,255,.07)',
-  vignette: 'rgba(0,0,0,.46)',
-}
 
 /* ================= 组件 ================= */
 
@@ -185,36 +114,7 @@ export function WorldGlobe({
   )
 
   /* 颜色：主题/省电模式变化时重读 CSS 变量（SSR 安全） */
-  const colors = useMemo<MapColors>(() => {
-    if (typeof document === 'undefined' || typeof getComputedStyle === 'undefined') return { ...FALLBACK }
-    const s = getComputedStyle(document.documentElement)
-    const v = (n: string, f: string) => s.getPropertyValue(n).trim() || f
-    return {
-      sea: v('--map-sea', FALLBACK.sea),
-      grid: v('--map-grid', FALLBACK.grid),
-      gridStrong: v('--map-grid-strong', FALLBACK.gridStrong),
-      land: v('--map-land', FALLBACK.land),
-      landStroke: v('--map-land-stroke', FALLBACK.landStroke),
-      core: v('--ctl-core', FALLBACK.core),
-      vassal: v('--ctl-vassal', FALLBACK.vassal),
-      sphere: v('--ctl-sphere', FALLBACK.sphere),
-      contested: v('--red', FALLBACK.contested),
-      none: v('--ctl-none', FALLBACK.none),
-      label: v('--text', FALLBACK.label),
-      halo: v('--map-label-halo', FALLBACK.halo),
-      accent: v('--accent', FALLBACK.accent),
-      red: v('--red', FALLBACK.red),
-      text3: v('--text-3', FALLBACK.text3),
-      space1: v('--map-space-1', FALLBACK.space1),
-      space2: v('--map-space-2', FALLBACK.space2),
-      oceanHi: v('--map-ocean-hi', FALLBACK.oceanHi),
-      oceanLo: v('--map-ocean-lo', FALLBACK.oceanLo),
-      rim: v('--map-rim', FALLBACK.rim),
-      star: v('--map-star', FALLBACK.star),
-      sheen: v('--map-sheen', FALLBACK.sheen),
-      vignette: v('--map-vignette', FALLBACK.vignette),
-    }
-  }, [theme, battery])
+  const colors = useMemo<MapColors>(() => readMapColors(theme, battery), [theme, battery])
 
   /* 尺寸观察 */
   useEffect(() => {
@@ -760,156 +660,6 @@ export function WorldGlobe({
       </div>
     </div>
   )
-}
-
-/* ================= 绘制辅助 ================= */
-
-type Proj = (lon: number, lat: number, off?: number) => GlobePoint
-
-/** 预处理缓存：环对象稳定（seed 里的数组），同一环只展开/切分一次 */
-const prepCache = new WeakMap<Ring, PreparedRing>()
-function prep(ring: Ring): PreparedRing {
-  let p = prepCache.get(ring)
-  if (!p) {
-    p = prepareRing(ring)
-    prepCache.set(ring, p)
-  }
-  return p
-}
-
-/** 平面模式的三绘偏移；球面模式只画一次 */
-function radialOffset(isGlobe: boolean, off: number): number | null {
-  if (isGlobe) return off === 0 ? 0 : null
-  return off
-}
-
-/**
- * 球面填充：把 geometry 层算好的路径画出来。
- * 所有可见链 + 球缘弧已经串成一条闭合点列（见 globe-geometry.fillPath），
- * 这里只负责投影结果落笔，不再做任何几何决策。
- */
-function fillPrepared(
-  ctx: CanvasRenderingContext2D,
-  pr: PreparedRing,
-  isGlobe: boolean,
-  proj: Proj,
-  vis: (lon: number, lat: number) => boolean,
-  off: number,
-  cx: number,
-  cy: number,
-  R: number,
-  lon0: number,
-  lat0: number,
-) {
-  const off0 = radialOffset(isGlobe, off)
-  if (off0 === null) return
-
-  if (!isGlobe) {
-    const pts = pr.flat
-    if (pts.length < 3) return
-    ctx.beginPath()
-    pts.forEach(([lon, lat], i) => {
-      const p = proj(lon, lat, off0)
-      if (i === 0) ctx.moveTo(p.x, p.y)
-      else ctx.lineTo(p.x, p.y)
-    })
-    ctx.closePath()
-    ctx.fill()
-    return
-  }
-
-  const view: FillView = {
-    cx,
-    cy,
-    R,
-    lon0,
-    lat0,
-    project: (lon, lat) => {
-      const p = proj(lon, lat, off0)
-      return [p.x, p.y]
-    },
-    vis,
-  }
-
-  for (let fi = 0; fi < pr.fills.length; fi++) {
-    const path = fillPath(pr.fills[fi], pr.boxes[fi], view)
-    if (path.disc) {
-      ctx.beginPath()
-      ctx.arc(cx, cy, R, 0, TAU)
-      ctx.fill()
-      continue
-    }
-    if (path.pts.length < 6) continue
-    ctx.beginPath()
-    ctx.moveTo(path.pts[0], path.pts[1])
-    for (let i = 2; i < path.pts.length; i += 2) ctx.lineTo(path.pts[i], path.pts[i + 1])
-    ctx.closePath()
-    ctx.fill()
-  }
-}
-
-/** 描边：球面用可见链（弧段不描边），平面用整环（±360° 三绘） */
-function strokePrepared(
-  ctx: CanvasRenderingContext2D,
-  pr: PreparedRing,
-  isGlobe: boolean,
-  proj: Proj,
-  vis: (lon: number, lat: number) => boolean,
-  off: number,
-) {
-  const off0 = radialOffset(isGlobe, off)
-  if (off0 === null) return
-
-  if (!isGlobe) {
-    const pts = pr.flat
-    if (pts.length < 2) return
-    ctx.beginPath()
-    pts.forEach(([lon, lat], i) => {
-      const p = proj(lon, lat, off0)
-      if (i === 0) ctx.moveTo(p.x, p.y)
-      else ctx.lineTo(p.x, p.y)
-    })
-    ctx.closePath()
-    ctx.stroke()
-    return
-  }
-
-  for (const coast of pr.coasts) {
-    const chains: Chain[] = coast.closed ? [{ pts: coast.pts, open: false }] : clipChains(coast.pts, vis)
-    for (const chain of chains) {
-      if (chain.pts.length < 2) continue
-      ctx.beginPath()
-      chain.pts.forEach(([lon, lat], i) => {
-        const p = proj(lon, lat, off0)
-        if (i === 0) ctx.moveTo(p.x, p.y)
-        else ctx.lineTo(p.x, p.y)
-      })
-      if (!chain.open) ctx.closePath()
-      ctx.stroke()
-    }
-  }
-}
-
-/** 经纬网等单条折线：直接用裁剪，不需要球缘闭合 */
-function strokeChain(
-  ctx: CanvasRenderingContext2D,
-  pts: Ring,
-  isGlobe: boolean,
-  proj: Proj,
-  vis: (lon: number, lat: number) => boolean,
-) {
-  for (const chain of isGlobe ? clipChains(pts, vis) : [{ pts, open: false }]) {
-    if (chain.pts.length < 2) continue
-    ctx.beginPath()
-    for (const off of isGlobe ? [0] : [-1, 0, 1]) {
-      chain.pts.forEach(([lon, lat], i) => {
-        const p = proj(lon, lat, off)
-        if (i === 0) ctx.moveTo(p.x, p.y)
-        else ctx.lineTo(p.x, p.y)
-      })
-    }
-    ctx.stroke()
-  }
 }
 
 export { globalControlLabels }

@@ -117,7 +117,7 @@ export function LibrarySelect({ onOpenBoard }: { onOpenBoard: (board: LibraryBoa
             <span className="kb-mark kb-mark-min" aria-hidden="true">矿</span>
             <span className="kb-card-title">
               <span className="kb-name">矿藏图鉴</span>
-              <span className="kb-meta">{mineralCategories.length} 类 · {mineralSites.length} 处矿点 · 卫星地球仪</span>
+              <span className="kb-meta">{mineralCategories.length} 类 · {mineralSites.length} 处矿点 · 矢量地球仪</span>
             </span>
             <IconMineral />
           </span>

@@ -9,7 +9,7 @@ const ROADMAP = [
   { name: 'M2 历史时间线', plan: `${polities.length} 个政权 / ${timelineMeta.counts.monarchs} 位君主（中国 ${dynasties.length} 个 + 六大洲）`, phase: '已上线' },
   { name: 'M3+M5 科技总目录', plan: `${techCatalogMeta.total} 项：${techCatalogMeta.entries} 篇八节详解 + ${techCatalogMeta.nodes} 个科技节点；10 大门类，按制造难度排序并标注可行性，芯片等现代技术明确为「仅参考」`, phase: '已上线' },
   { name: 'M4 疾病医学', plan: `${medicalGuides.length} 篇已上线：急救 / 感染 / 瘟疫 / 妇幼营养 / 公共卫生 / 草药 / 行医伦理`, phase: '已上线' },
-  { name: 'M6 矿藏图鉴', plan: `${mineralSites.length} 处矿点 / ${mineralCategories.length} 类：可旋转卫星风地球仪、分类标记、古今地名对照、开采方法与找矿安全；矿区尺度约 1:100 万`, phase: '已上线' },
+  { name: 'M6 矿藏图鉴', plan: `${mineralSites.length} 处矿点 / ${mineralCategories.length} 类：可旋转矢量地球仪（与疆域图同风格）、分类标记、古今地名对照、开采方法与找矿安全；矿区尺度约 1:100 万`, phase: '已上线' },
   { name: 'M7 文化经商', plan: `${cultureGuides.length} 篇 / ${cultureCategories.length} 门类：礼仪禁忌 / 宗教风险 / 货币金融 / 贸易路线 / 商品套利 / 经商模式 / 政治站队；附 ${cultureMoney.length} 条币制、${culturePrices.length} 类跨时空价差、${cultureRoutes.length} 条贸易路线`, phase: '已上线' },
 ]
 
