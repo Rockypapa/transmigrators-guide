@@ -181,8 +181,21 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
-          gh release create "${GITHUB_REF_NAME}" \
-            --repo "${GITHUB_REPOSITORY}" \
-            --title "穿越者指南 ${GITHUB_REF_NAME}" \
-            --generate-notes \
-            dist/*
+          # tag 是可变指针：重打同一个 tag 时 Release 已存在，直接 create 会报
+          # "a release with the same tag name already exists" 而中断。
+          if gh release view "${GITHUB_REF_NAME}" --repo "${GITHUB_REPOSITORY}" > /dev/null 2>&1; then
+            echo "Release ${GITHUB_REF_NAME} 已存在，改为覆盖附件。"
+            gh release upload "${GITHUB_REF_NAME}" --repo "${GITHUB_REPOSITORY}" --clobber dist/*
+            # 之前以未签名方式出过包时，会残留 *-unsigned.* 附件，一并清掉避免误导
+            gh release view "${GITHUB_REF_NAME}" --repo "${GITHUB_REPOSITORY}" --json assets \
+              -q '.assets[].name | select(test("-unsigned\\."))' \
+              | while read -r name; do
+                  [ -n "$name" ] && gh release delete-asset "${GITHUB_REF_NAME}" "$name" --repo "${GITHUB_REPOSITORY}" -y
+                done
+          else
+            gh release create "${GITHUB_REF_NAME}" \
+              --repo "${GITHUB_REPOSITORY}" \
+              --title "穿越者指南 ${GITHUB_REF_NAME}" \
+              --generate-notes \
+              dist/*
+          fi
